@@ -4,7 +4,9 @@
 	"private": true,
 	"scripts": {
 		"dev": "next dev --turbopack",
-		"build": "if [ \"$VERCEL_ENV\" = \"preview\" ]; then bun run db:migrate; fi && next build",
+		"build": "bun run wiki:index && if [ \"$VERCEL_ENV\" = \"preview\" ]; then bun run db:migrate; fi && next build",
+		"wiki:generate": "bun scripts/wiki/generate.mjs",
+		"wiki:index": "bun scripts/wiki/search-index.mjs",
 		"start": "next start",
 		"test": "bun test",
 		"typecheck": "tsc --noEmit",
