@@ -3,7 +3,7 @@ import { createCanvas } from "@napi-rs/canvas";
 import { declarations, functionBody, label, literal, returnValue, sceneNodes, slug, value } from "./godot.mjs";
 import { addPlayerFacts, addPlayerGuides } from "./guides.mjs";
 import { addHammerPages } from "./hammer-pages.mjs";
-import { voidMetalVisuals } from "./metal-visuals.mjs";
+import { metalVisuals } from "./metal-visuals.mjs";
 import { buildSkillTrees } from "./skill-trees.mjs";
 
 const ROOT = "/wiki/hammerbound";
@@ -258,9 +258,11 @@ export async function generateCatalog({ source, images, revision, crescendo }) {
 	const bladePart = await source("mechanics/forge/sword/blade_part.tscn");
 	const bumpStep = sword.match(/Rect2\(frame_idx \* (\d+), (\d+), (\d+), (\d+)\)/);
 	const hiltTexture = swordSceneText.match(/\[ext_resource type="Texture2D"[^\n]*path="res:\/\/([^"]*hilts\.png)"/)?.[1] ?? "assets/visual/swords/hilts.png";
-	const visuals = await voidMetalVisuals({
+	const steelScene = await source("mechanics/forge/sword/steel_sword.tscn");
+	const visuals = await metalVisuals({
 		images,
-		sheets: Object.fromEntries(await Promise.all(["kingsbane", "nightsilver", "voidstone"].map(async (metal) => [metal, await images.copy(sheetPattern.replace("%s", metal).replace("%s", "basic"))]))),
+		armor: await images.copy(steelScene.match(/\[ext_resource type="Texture2D"[^\n]*path="res:\/\/([^"]*armor[^"]*\.png)"/)[1]),
+		sheets: Object.fromEntries(await Promise.all(Object.values(metalNames).map(async (metal) => [metal, await images.copy(sheetPattern.replace("%s", metal).replace("%s", "basic"))]))),
 		hilts: await images.copy(hiltTexture),
 		regions: { tile: bladePart.match(/region_rect = Rect2\(([^)]+)\)/)[1].split(",").map(Number), point: sceneRegion("PointSprite"), hilt: sceneRegion("HiltSprite"), bump: [0, Number(bumpStep[2]), Number(bumpStep[3]), Number(bumpStep[4])], step: Number(bumpStep[1]), frames: Number(sword.match(/for frame_idx in range\((\d+)\)/)[1]) },
 	});
@@ -437,7 +439,7 @@ export async function generateCatalog({ source, images, revision, crescendo }) {
 		}
 	}
 	await addPlayerGuides(pages, source);
-	await addHammerPages(pages, source, crescendo.art.hammers);
+	await addHammerPages(pages, source, crescendo.art.hammers, images);
 	addPlayerFacts(pages);
 	addHatnotes(pages, sections);
 	const trees = await buildSkillTrees({ source, images, pages });

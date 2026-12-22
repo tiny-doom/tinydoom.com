@@ -11,7 +11,7 @@ function firstOpaqueRow(context, x, y, width, height) {
 	return 0;
 }
 
-function swordPainter(sheet, hilts, regions) {
+function swordPainter(sheet, hilts, regions, armor) {
 	const probe = createCanvas(sheet.width, sheet.height).getContext("2d");
 	probe.drawImage(sheet, 0, 0);
 	const [tileX, tileY, tileWidth, tileHeight] = regions.tile;
@@ -43,6 +43,7 @@ function swordPainter(sheet, hilts, regions) {
 				glowContext.fillRect(0, 0, bumpWidth, bumpHeight);
 				context.drawImage(glow, x, top + (bump.lift ?? 0));
 			}
+			if (armor && bump.armor !== undefined) context.drawImage(armor, 0, bump.armor * bumpHeight, bumpWidth, bumpHeight, x, top + (bump.lift ?? 0), bumpWidth, bumpHeight);
 			if (bump.health !== undefined) {
 				const barX = x + Math.round(bumpWidth / 2) - 9;
 				context.fillStyle = HEALTH[0];
@@ -68,10 +69,18 @@ async function strip(images, name, painter, frames, fps, layers) {
 	return { src: asset.src, frameWidth: painter.width, frameHeight: painter.height, frames: frames.length, fps };
 }
 
-export async function voidMetalVisuals({ images, sheets, hilts, regions }) {
+export async function metalVisuals({ images, sheets, hilts, armor, regions }) {
 	const hilt = await images.load(hilts);
 	const visuals = {};
-	const painterFor = async (metal) => swordPainter(await images.load(sheets[metal]), hilt, regions);
+	const painterFor = async (metal, overlay) => swordPainter(await images.load(sheets[metal]), hilt, regions, overlay);
+	const one = (frames) => frames.map((frame) => ({ bumps: [{ at: 5, frame }] }));
+	visuals.copper = await strip(images, "copper-fix", await painterFor("copper"), one([0, 0, 1, 2, 3, 4, 4, 4]), 4, [sheets.copper, hilts]);
+	const armorSheet = await images.load(armor);
+	const plates = Math.round(armor.height / regions.bump[3]);
+	visuals.steel = await strip(images, "steel-armor", await painterFor("steel", armorSheet), [...Array.from({ length: plates }, (_, plate) => ({ bumps: [{ at: 5, frame: 0, armor: plate }] })), ...one([0, 1, 2, 3, 4, 4, 4])], 4, [sheets.steel, hilts, armor]);
+	visuals.gold = await strip(images, "gold-spring-back", await painterFor("gold"), one([0, 1, 2, 3, 4, 4, 4, 4, 0, 0, 1, 2, 3, 4, 4]), 5, [sheets.gold, hilts]);
+	const seesaw = [[1, 3], [2, 2], [3, 1], [2, 2], [3, 2], [4, 4], [4, 4]];
+	visuals.mithril = await strip(images, "mithril-seesaw", await painterFor("mithril"), seesaw.map(([left, right]) => ({ bumps: [{ at: 2, frame: left }, { at: 8, frame: right }] })), 3, [sheets.mithril, hilts]);
 	const kingsbane = await painterFor("kingsbane");
 	visuals.kingsbane = await strip(images, "kingsbane-evil-bump", kingsbane, [0.25, 0.5, 0.75, 0.5].map((alpha) => ({ bumps: [{ at: 5, frame: 0 }], tint: `rgba(214, 36, 64, ${alpha})` })), 4, [sheets.kingsbane, hilts]);
 	const nightsilver = await painterFor("nightsilver");

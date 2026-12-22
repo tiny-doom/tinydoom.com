@@ -1,3 +1,4 @@
+import { createCanvas } from "@napi-rs/canvas";
 import { functionBody, returnValue, slug, value } from "./godot.mjs";
 
 const HAMMER_METALS = { pennyroyal: 0, crescendo: 1, hex: 2, wildfire: 3, "coup-de-grace": 4, singularity: 6 };
@@ -20,7 +21,88 @@ function stronger(multiplier) {
 	return `${percent(multiplier - 1)} stronger`;
 }
 
-export async function addHammerPages(pages, source, images) {
+async function hexBars(source, images) {
+	const barScene = await source("ui/hex/element_bar.tscn");
+	const forge = await source("levels/forge.gd");
+	const sheet = await images.copy("assets/visual/ui/stamina_bar.png");
+	const frameName = forge.match(/stamina_frame_magic = (\w+)/)[1];
+	const frame = forge.match(new RegExp(`${frameName}\\.region = Rect2\\(([^)]+)\\)`))[1].split(",").map(Number);
+	const region = async (material, shader) => {
+		const own = barScene.match(new RegExp(`id="${material}"\\]\\n(?:[^\\n]+\\n)*?shader_parameter/region = Vector4\\(([^)]+)\\)`));
+		return (own?.[1] ?? (await source(shader)).match(/uniform vec4 region = vec4\(([^)]+)\)/)[1]).split(",").map((part) => Number.parseFloat(part));
+	};
+	const image = await images.load(sheet);
+	const bars = {};
+	const fills = {};
+	for (const [element, material, shader] of [["fire", "ShaderMaterial_fire", "utils/vfx/shaders/StaminaLava.gdshader"], ["frost", "ShaderMaterial_frost", "utils/vfx/shaders/StaminaIce.gdshader"], ["magic", "ShaderMaterial_lightning", "utils/vfx/shaders/StaminaLava.gdshader"]]) {
+		const [x, y, width, height] = await region(material, shader);
+		fills[element] = [x, y, width, height];
+		const canvas = createCanvas(frame[2], frame[3]);
+		const context = canvas.getContext("2d");
+		context.imageSmoothingEnabled = false;
+		context.drawImage(image, ...frame, 0, 0, frame[2], frame[3]);
+		context.drawImage(image, x, y, width, height, (frame[2] - width) / 2, (frame[3] - height) / 2, width, height);
+		const asset = await images.composite(`hex-bar-${element}.png`, canvas, [sheet]);
+		bars[element] = { src: asset.src, width: asset.width, height: asset.height };
+	}
+	const hud = createCanvas(frame[2], frame[3]);
+	const hudContext = hud.getContext("2d");
+	hudContext.imageSmoothingEnabled = false;
+	hudContext.drawImage(image, ...frame, 0, 0, frame[2], frame[3]);
+	const [, , fillWidth, fillHeight] = fills.fire;
+	const left = (frame[2] - fillWidth) / 2;
+	const top = (frame[3] - fillHeight) / 2;
+	const third = Math.round(fillWidth / 3);
+	hudContext.fillStyle = "#1a1a1a";
+	hudContext.fillRect(left, top, fillWidth, fillHeight);
+	hudContext.drawImage(image, fills.fire[0], fills.fire[1], third, fillHeight, left, top, third, fillHeight);
+	hudContext.drawImage(image, fills.magic[0], fills.magic[1], third, fillHeight, left + fillWidth - third, top, third, fillHeight);
+	const hudAsset = await images.composite("bar-hex.png", hud, [sheet]);
+	bars.hud = { src: hudAsset.src, width: hudAsset.width, height: hudAsset.height };
+	return bars;
+}
+
+async function hammerBars(source, images) {
+	const forge = await source("levels/forge.gd");
+	const forgeScene = await source("levels/forge.tscn");
+	const sheet = await images.copy("assets/visual/ui/stamina_bar.png");
+	const image = await images.load(sheet);
+	const frame = (name) => forge.match(new RegExp(`${forge.match(new RegExp(`${name} = (\\w+)\\n`))?.[1] ?? name}\\.region = Rect2\\(([^)]+)\\)`))[1].split(",").map(Number);
+	const offsets = (node) => ["left", "top", "right", "bottom"].map((side) => Number(forgeScene.match(new RegExp(`\\[node name="${node}"[^\\]]*\\]\\n(?:[^\\n]+\\n)*?offset_${side} = ([\\d.]+)`))[1]));
+	const [frameLeft, frameTop] = offsets("StaminaFrame");
+	const [barLeft, barTop, barRight, barBottom] = offsets("StaminaBar");
+	const fill = { x: barLeft - frameLeft, y: barTop - frameTop, width: barRight - barLeft, height: barBottom - barTop };
+	const color = (name) => `#${value(forge, name)[0]}`;
+	const textured = (region) => (context, share) => context.drawImage(image, region[0], region[1], Math.round(region[2] * share), region[3], fill.x, fill.y, Math.round(fill.width * share), fill.height);
+	const flat = (name) => (context, share) => {
+		context.fillStyle = color(name);
+		context.fillRect(fill.x, fill.y, Math.round(fill.width * share), fill.height);
+	};
+	const lava = (await source("utils/vfx/shaders/StaminaLava.gdshader")).match(/uniform vec4 region = vec4\(([^)]+)\)/)[1].split(",").map(Number);
+	const voidBar = (await source("mechanics/forge/hammers/singularity/void_bar.tscn")).match(/region = Rect2\(([^)]+)\)/)[1].split(",").map(Number);
+	const recipes = {
+		pennyroyal: ["stamina_frame_green", flat("STAMINA_COLOR_NORMAL"), 0.75],
+		"coup-de-grace": ["stamina_frame_green", flat("STAMINA_COLOR_NORMAL"), 0.75],
+		wildfire: ["stamina_frame_hot", textured(lava), 0.7],
+		singularity: ["stamina_frame_void", textured(voidBar), 0.8],
+	};
+	const bars = {};
+	for (const [slug, [frameName, paint, share]] of Object.entries(recipes)) {
+		const region = frame(frameName);
+		const canvas = createCanvas(region[2], region[3]);
+		const context = canvas.getContext("2d");
+		context.imageSmoothingEnabled = false;
+		context.drawImage(image, ...region, 0, 0, region[2], region[3]);
+		context.fillStyle = "#1a1a1a";
+		context.fillRect(fill.x, fill.y, fill.width, fill.height);
+		paint(context, share);
+		const asset = await images.composite(`bar-${slug}.png`, canvas, [sheet]);
+		bars[slug] = { src: asset.src, width: asset.width, height: asset.height };
+	}
+	return bars;
+}
+
+export async function addHammerPages(pages, source, images, art) {
 	const selectFile = "levels/hammer_select.gd";
 	const selection = value(await source(selectFile), "HAMMERS");
 	const stateFile = "utils/global/game_state_manager.gd";
@@ -32,6 +114,7 @@ export async function addHammerPages(pages, source, images) {
 	const hammerFile = "mechanics/forge/hammers/hammer.gd";
 	const chargeTime = value(await source(hammerFile), "CHARGE_TIME");
 	const byId = new Map(pages.map((page) => [page.id, page]));
+	const bars = { ...(await hammerBars(source, art)), hex: (await hexBars(source, art)).hud };
 	for (const page of pages) {
 		for (const relation of page.relations) if (relation.id === page.id) throw new Error(`Self-link on ${page.id}`);
 		if (page.section !== "hammers") continue;
@@ -56,10 +139,11 @@ export async function addHammerPages(pages, source, images) {
 				const charges = Number(functionBody(text, "cast").match(/stored_count -= (\d+)/)[1]);
 				const frost = Number(text.match(/element == Element.FROST and stored_count == (\d+)/)[1]);
 				const overload = Number(text.match(/if stored_count == (\d+)/)[1]);
+				const hexBar = await hexBars(source, art);
 				page.sections = [
-					{ title: "Fire spell", stacks: [{ element: "fire", count: charges }], capture: "hammer-hex-fire", text: `Collect ${charges} fire and hold right click. The sword glows and every bump settles flat.` },
-					{ title: "Magic spell", stacks: [{ element: "magic", count: charges }], capture: "hammer-hex-magic", text: `Collect ${charges} magic and hold right click. Lightning strikes every bump and they straighten at once.` },
-					{ title: "Frost shatters", stacks: [{ element: "frost", count: frost }], capture: "hammer-hex-frost", text: `Collect ${frost} frost and the sword freezes solid and shatters. You lose that sword, and the run goes on.` },
+					{ title: "Fire spell", bar: hexBar.fire, stacks: [{ element: "fire", count: charges }], capture: "hammer-hex-fire", text: `Collect ${charges} fire and hold right click. The sword glows and every bump settles flat.` },
+					{ title: "Magic spell", bar: hexBar.magic, stacks: [{ element: "magic", count: charges }], capture: "hammer-hex-magic", text: `Collect ${charges} magic and hold right click. Lightning strikes every bump and they straighten at once.` },
+					{ title: "Frost shatters", bar: hexBar.frost, stacks: [{ element: "frost", count: frost }], capture: "hammer-hex-frost", text: `Collect ${frost} frost and the sword freezes solid and shatters. You lose that sword, and the run goes on.` },
 					{ title: "Too much of a good thing", stacks: [{ element: "fire", count: overload }, { element: "magic", count: overload }], captures: ["hammer-hex-overload-fire", "hammer-hex-overload-magic"], text: `${overload} fire melts the hammer, the sword and the anvil. ${overload} magic blows the hammer apart. Either way, the run ends.` },
 				];
 				stats = [note("A spell needs", `${charges} fire or ${charges} magic`, file, "cast"), friendly("Casting takes", "Cast time", `${fromFact("Cast time").value} seconds`), note("Shatters at", `${frost} frost`, file, "stored_count"), note("Blows up at", `${overload} fire or ${overload} magic`, file, "stored_count")];
@@ -75,6 +159,7 @@ export async function addHammerPages(pages, source, images) {
 		if ([0, 3, 4].includes(metal)) stats.push(note("Wind-up", `${chargeTime} seconds`, hammerFile, "CHARGE_TIME"));
 		page.hammer = {
 			image: images[page.slug],
+			...(bars[page.slug] ? { bar: bars[page.slug] } : {}),
 			flavour: selection.find((entry) => entry.metal === metal).description,
 			playstyle: PLAYSTYLES[page.slug],
 			stats,

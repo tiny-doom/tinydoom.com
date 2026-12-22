@@ -39,6 +39,7 @@ export interface WikiAnimation {
 	frameHeight: number;
 	frames: number;
 	fps: number;
+	vertical?: boolean;
 }
 
 export interface WikiMechanicSection {
@@ -47,6 +48,7 @@ export interface WikiMechanicSection {
 	capture?: string;
 	captures?: string[];
 	stacks?: { element: "frost" | "fire" | "magic"; count: number }[];
+	bar?: { src: string; width: number; height: number };
 }
 
 export interface WikiCapture {
@@ -79,7 +81,8 @@ export interface WikiPage extends WikiTooltip {
 	relations: { id: string; kind: "requires" | "alternative" | "demo-requires" | "unlocked-by" | "related" }[];
 	sources: WikiSource[];
 	guide?: { title: string; paragraphs: string[]; sources: WikiSource[] }[];
-	steps?: string[];
+	paragraphs?: string[];
+	visual?: string;
 	capture?: string;
 	sections?: WikiMechanicSection[];
 	animation?: WikiAnimation;
@@ -88,6 +91,7 @@ export interface WikiPage extends WikiTooltip {
 	gallery?: { title: string; items: { title: string; caption: string; icon: WikiAsset }[] };
 	hammer?: {
 		image: { src: string; width: number; height: number };
+		bar?: { src: string; width: number; height: number };
 		flavour: string;
 		playstyle: string;
 		stats: WikiFact[];

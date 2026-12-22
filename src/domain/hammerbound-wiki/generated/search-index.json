@@ -658,50 +658,50 @@
   {
     "id": "hammers/pennyroyal",
     "title": "Pennyroyal",
-    "summary": "The forgiving starter. Wind up, let go, hit the bump, and keep the sword at a comfy heat.",
+    "summary": "The forgiving starter: wind up, let go, and bring the hammer down on the bump.",
     "section": "Hammers",
     "href": "/wiki/hammerbound/hammers/pennyroyal",
-    "keywords": "pennyroyal pennyroyal hammers the forgiving starter. wind up, let go, hit the bump, and keep the sword at a comfy heat.   point at the bump on the sword. hold the left mouse button to wind up, then let go to strike. each wound-up swing uses some stamina, which refills while you rest. keep the sword warm. right click works the bellows. quick little taps are free and chip off steel armor.  "
+    "keywords": "pennyroyal pennyroyal hammers the forgiving starter: wind up, let go, and bring the hammer down on the bump.   hold the left mouse button to wind up a swing and let go to strike. every wound-up swing takes a bite out of the green stamina bar, and it fills back up while you rest. pennyroyal likes the sword warm, and its comfortable heat range is wide. right click works the bellows. quick little taps are free. they chip steel armor off without touching your stamina.  "
   },
   {
     "id": "hammers/crescendo",
     "title": "Crescendo",
-    "summary": "Hammer to the beat. Four clean strikes in a row land a crescendo, a big finishing hit.",
+    "summary": "Hammer to the beat.",
     "section": "Hammers",
     "href": "/wiki/hammerbound/hammers/crescendo",
-    "keywords": "crescendo crescendo hammers hammer to the beat. four clean strikes in a row land a crescendo, a big finishing hit.   a little sheet shows your next four strikes. a blue note means strike with left click. a red note means right click. point at the bump and strike on the beat. four clean strikes in a row land a crescendo. a wrong button or an off-beat strike starts the four over. the sword is safe as long as you hit the bump.  "
+    "keywords": "crescendo crescendo hammers hammer to the beat.   the little sheet shows your next four strikes. a blue note is a left-click strike and a red note is a right-click strike. hit the bump on the beat with the right button and its note fills in. four clean strikes in a row make a crescendo: the fourth lands a big finishing hit, and a fresh sheet comes up. a wrong button or an off-beat strike starts the four over. as long as you hit the bump, the sword is safe.  "
   },
   {
     "id": "hammers/wildfire",
     "title": "Wildfire",
-    "summary": "Every swing heats the sword, and the hotter it is, the harder you hit. Cool it by aiming the bellows at the sword.",
+    "summary": "Every swing heats the sword, and the hotter it gets, the harder you hit.",
     "section": "Hammers",
     "href": "/wiki/hammerbound/hammers/wildfire",
-    "keywords": "wildfire wildfire hammers every swing heats the sword, and the hotter it is, the harder you hit. cool it by aiming the bellows at the sword.   your stamina bar is a heat meter. every strike heats the sword, and it warms up a little by itself too. the hotter the sword, the more damage each hit does. to cool it, aim the bellows at the sword and pump with right click. if the meter reaches the top, everything melts and the run ends. cooling the sword point the bellows at the sword instead of the furnace and pump. the heat meter drops with every puff. "
+    "keywords": "wildfire wildfire hammers every swing heats the sword, and the hotter it gets, the harder you hit.    hotter hits harder your bar is a heat meter. every strike pushes it up, and it creeps up by itself too. the higher it is, the more damage each hit does, and the best hits sit just below the top. cool it with the bellows heat only comes down when you aim the bellows at the sword itself and pump with right click. each puff knocks the meter back. meltdown let the meter reach the top and the sword, the hammer and the anvil all melt. the run ends right there. "
   },
   {
     "id": "hammers/hex",
     "title": "Hex",
-    "summary": "Spellcasting. Collect fire or magic, then cast a spell that fixes the whole sword at once.",
+    "summary": "Spellcasting: collect fire or magic, then cast a spell that fixes the whole sword at once.",
     "section": "Hammers",
     "href": "/wiki/hammerbound/hammers/hex",
-    "keywords": "hex hex hammers spellcasting. collect fire or magic, then cast a spell that fixes the whole sword at once.   a cursor sweeps across a bar of elements. tap the bump while the cursor is on fire or magic to collect it. the same element again adds to your stack. a different one wipes it. with enough of one kind, hold right click to cast. fire spell collect 3 fire and hold right click. the sword glows and every bump settles flat. magic spell collect 3 magic and hold right click. lightning strikes every bump and they straighten at once. frost shatters collect 2 frost and the sword freezes solid and shatters. you lose that sword, and the run goes on. too much of a good thing 5 fire melts the hammer, the sword and the anvil. 5 magic blows the hammer apart. either way, the run ends. "
+    "keywords": "hex hex hammers spellcasting: collect fire or magic, then cast a spell that fixes the whole sword at once.   a cursor sweeps back and forth over a bar split into elements. tap the bump while the cursor is over fire or magic to collect it. collect the same element again and your stack grows. a different element wipes it. with enough of one kind, hold right click to cast. fire spell collect 3 fire and hold right click. the sword glows and every bump settles flat. magic spell collect 3 magic and hold right click. lightning strikes every bump and they straighten at once. frost shatters collect 2 frost and the sword freezes solid and shatters. you lose that sword, and the run goes on. too much of a good thing 5 fire melts the hammer, the sword and the anvil. 5 magic blows the hammer apart. either way, the run ends. "
   },
   {
     "id": "hammers/coup-de-grace",
     "title": "Coup de Grâce",
-    "summary": "A glass cannon: high risk, high reward. It's Pennyroyal with harder hits, and one mistake breaks the hammer and the sword and ends the run.",
+    "summary": "A glass cannon: high risk, high reward.",
     "section": "Hammers",
     "href": "/wiki/hammerbound/hammers/coup-de-grace",
-    "keywords": "coup de grace coup de grace hammers a glass cannon: high risk, high reward. it's pennyroyal with harder hits, and one mistake breaks the hammer and the sword and ends the run.   wind up and strike just like pennyroyal. every good hit lands harder. one bad strike breaks the hammer and the sword, and the run ends on the spot. it ignores upgrades that forgive mistakes. one mistake a bad strike shatters the hammer and the sword together. "
+    "keywords": "coup de grace coup de grace hammers a glass cannon: high risk, high reward.   coup de grace plays just like pennyroyal: wind up, let go, and keep the sword at the right heat. every good hit lands 30% harder. a single mistake breaks the hammer and the sword at once and ends the run, and upgrades that forgive mistakes are ignored. one mistake a bad strike shatters the hammer and the sword together. "
   },
   {
     "id": "hammers/singularity",
     "title": "Singularity",
-    "summary": "One huge swing at a time. Let go inside the purple zone for a superhit.",
+    "summary": "One huge swing at a time.",
     "section": "Hammers",
     "href": "/wiki/hammerbound/hammers/singularity",
-    "keywords": "singularity singularity hammers one huge swing at a time. let go inside the purple zone for a superhit.   hold left click to fill the charge meter. let go while it's inside the purple zone. that's a superhit: one huge hit that usually fixes the whole sword. let go too early and you fumble. too late and the blade shatters. every superhit in a row raises your streak, up to 100×. a miss resets it. the purple zone shrinks as your streak climbs. the superhit let go with the meter inside the purple zone, and the hammer comes down with everything it has. "
+    "keywords": "singularity singularity hammers one huge swing at a time.   hold left click and the charge meter fills. let go while it's inside the purple zone for a superhit: one huge blow that usually fixes the whole sword in one go. let go too early and the hammer fumbles. hold on too long and the blade shatters. the superhit streak every superhit in a row raises your streak, up to 100×, and the purple zone shrinks as you climb. one miss resets it. "
   },
   {
     "id": "metals/copper",
@@ -714,10 +714,10 @@
   {
     "id": "metals/steel",
     "title": "Steel",
-    "summary": "The bump wears armor. Knock the armor off, then fix the bump underneath.",
+    "summary": "The bump wears armor.",
     "section": "Metals",
     "href": "/wiki/hammerbound/metals/steel",
-    "keywords": "steel steel metals the bump wears armor. knock the armor off, then fix the bump underneath. toughness 50 worth 120 armor 5  each hit knocks off one piece of armor, however hard you swing. 5 hits clear the armor. then the bump is bare. fix it as usual.  "
+    "keywords": "steel steel metals the bump wears armor. toughness 50 worth 120 armor 5  a plate of armor sits over the bump. each hit knocks off one piece, however hard you swing, and it takes 5 hits to clear it. once the armor is gone the bump is bare, and you fix it like any other.  "
   },
   {
     "id": "metals/gold",
@@ -725,31 +725,31 @@
     "summary": "Springy: right when you finish, the bump can pop back up.",
     "section": "Metals",
     "href": "/wiki/hammerbound/metals/gold",
-    "keywords": "gold gold metals springy: right when you finish, the bump can pop back up. toughness 80 worth 500 springs back [0.4,0.1]  fix the bump as usual. on the finishing hit it may pause, then spring back up to full. fix it again. each time, it gets less likely to spring back.  "
+    "keywords": "gold gold metals springy: right when you finish, the bump can pop back up. toughness 80 worth 500 springs back [0.4,0.1]  fix the bump as usual. on the finishing hit it may sit flat for a moment, then spring right back up to full. fix it again. every time it springs back, the next spring gets less likely.  "
   },
   {
     "id": "metals/mithril",
     "title": "Mithril",
-    "summary": "Two bumps on a seesaw: push one down and the other goes up.",
+    "summary": "Two bumps on a seesaw.",
     "section": "Metals",
     "href": "/wiki/hammerbound/metals/mithril",
-    "keywords": "mithril mithril metals two bumps on a seesaw: push one down and the other goes up. toughness 100 worth 1500  hit one bump and it sinks while the other rises. switch sides back and forth. once the other bump is low enough, the finishing hit clears both.  "
+    "keywords": "mithril mithril metals two bumps on a seesaw. toughness 100 worth 1500  hit one bump and it sinks while the other rises, so keep switching sides. once the other bump is low enough, the finishing hit clears both.  "
   },
   {
     "id": "metals/kingsbane",
     "title": "Kingsbane",
-    "summary": "The Evil Bump. A glowing, cursed bump: touch it and your hammer shatters and the run ends. Break the blade around it instead.",
+    "summary": "The Evil Bump. Touch it and your hammer shatters.",
     "section": "Metals",
     "href": "/wiki/hammerbound/metals/kingsbane",
-    "keywords": "kingsbane kingsbane metals the evil bump. a glowing, cursed bump: touch it and your hammer shatters and the run ends. break the blade around it instead. toughness 100 worth 3000  the bump glows with an evil light. stay off it. strike the blade on either side of the bump. touch the bump and your hammer shatters on the spot, and the run is over. one good strike on the blade breaks the sword apart, and that finishes the order. touching the bump one hit on the cursed bump and the hammer flies apart. "
+    "keywords": "kingsbane kingsbane metals the evil bump. touch it and your hammer shatters. toughness 100 worth 3000  the bump glows with a cursed light. hit it and your hammer shatters on the spot, and the run is over. strike the blade beside it instead. one good hit on the blade breaks the sword apart, and that finishes the order. touching the bump one hit on the cursed bump and the hammer flies apart. "
   },
   {
     "id": "metals/nightsilver",
     "title": "Nightsilver",
-    "summary": "The Living Bump. It has its own little health bar, and it ducks under the blade and pops up somewhere else.",
+    "summary": "The Living Bump: it ducks under the blade and pops up somewhere else.",
     "section": "Metals",
     "href": "/wiki/hammerbound/metals/nightsilver",
-    "keywords": "nightsilver nightsilver metals the living bump. it has its own little health bar, and it ducks under the blade and pops up somewhere else. toughness 90 worth 6000  a small health bar shows how much the bump has left. when it's idle, it breathes gently up and down. now and then it ducks under the blade and pops up at a new spot, with the same health. follow it and keep hitting until the bar is empty.  "
+    "keywords": "nightsilver nightsilver metals the living bump: it ducks under the blade and pops up somewhere else. toughness 90 worth 6000  a little health bar shows how much the bump has left. when it's idle, it breathes gently up and down. now and then it ducks under the blade and pops back up at a new spot with the same health. follow it and keep hitting until the bar is empty.  "
   },
   {
     "id": "metals/voidstone",
@@ -757,55 +757,55 @@
     "summary": "Bumpocalypse: five to ten little bumps, one after another. The most valuable metal there is.",
     "section": "Metals",
     "href": "/wiki/hammerbound/metals/voidstone",
-    "keywords": "voidstone voidstone metals bumpocalypse: five to ten little bumps, one after another. the most valuable metal there is. toughness 120 worth 12000  one or two small bumps show up at a time, in random spots. one hit flattens each one. another pops up somewhere else until they're all gone.  "
+    "keywords": "voidstone voidstone metals bumpocalypse: five to ten little bumps, one after another. the most valuable metal there is. toughness 120 worth 12000  one or two small bumps show up at a time, in random spots, and one hit flattens each one. another pops up somewhere else until they're all gone.  "
   },
   {
     "id": "cooksmithing/steak",
     "title": "Steak",
-    "summary": "Toss the steak in the pan to flip it and cook both sides the same, then serve.",
+    "summary": "Flip the steak in the pan and cook both sides the same.",
     "section": "Cooksmithing",
     "href": "/wiki/hammerbound/cooksmithing/steak",
-    "keywords": "steak steak cooksmithing toss the steak in the pan to flip it and cook both sides the same, then serve. tool \"pan\" pays 200 perfect pays 2.5  hold left click to lift the pan, then let go to toss. slide the pan under the steak to catch it. flip it so both sides cook evenly. hold right click while it lies flat to serve. even, at medium rare or well done, is perfect.  how it's cooked the verdict pay [[\"still bleeding, still mooing, raw, blue, a vet could save it\",\"40%\"],[\"lukewarm, rare, barely warm, shown the pan\",\"70%\"],[\"medium rare, pink in the middle, just right, chef's kiss\",\"100%\"],[\"well done, cooked through, no pink, shoe leather, almost\",\"100%\"],[\"lump of coal, charcoal, briquette, cremated, call the fire brigade\",\"15%\"]]"
+    "keywords": "steak steak cooksmithing flip the steak in the pan and cook both sides the same. tool \"pan\" pays 200 perfect pays 2.5  hold left click to lift the pan and let go to toss the steak. slide the pan under it to catch it, and every toss flips it over. each side cooks while it's down. hold right click while it lies flat to serve. even on both sides, at medium rare or well done, is perfect.  how it's cooked the verdict pay [[\"still bleeding, still mooing, raw, blue, a vet could save it\",\"40%\"],[\"lukewarm, rare, barely warm, shown the pan\",\"70%\"],[\"medium rare, pink in the middle, just right, chef's kiss\",\"100%\"],[\"well done, cooked through, no pink, shoe leather, almost\",\"100%\"],[\"lump of coal, charcoal, briquette, cremated, call the fire brigade\",\"15%\"]]"
   },
   {
     "id": "cooksmithing/pancake",
     "title": "Pancake",
-    "summary": "Flip it like the steak, and watch the edge: it lifts when the side in the pan is ready.",
+    "summary": "Flip it when the edge lifts.",
     "section": "Cooksmithing",
     "href": "/wiki/hammerbound/cooksmithing/pancake",
-    "keywords": "pancake pancake cooksmithing flip it like the steak, and watch the edge: it lifts when the side in the pan is ready. tool \"pan\" pays 150 perfect pays 2.5  hold and let go of left click to toss, and catch it with the pan. when the edge lifts, that side is done. flip it. cook both sides golden. hold right click while it lies flat to serve.  how it's cooked the verdict pay [[\"raw batter, still soup, gooey, underdone\",\"40%\"],[\"pale, anaemic, needs a minute, blonde\",\"70%\"],[\"golden, fluffy, just right, sunday morning\",\"100%\"],[\"crispy, toasty, brown edges, grandma style\",\"100%\"],[\"charcoal, frisbee, hockey puck, burnt offering\",\"15%\"]]"
+    "keywords": "pancake pancake cooksmithing flip it when the edge lifts. tool \"pan\" pays 150 perfect pays 2.5  the pancake flips just like the steak. watch its edge: it lifts when the side in the pan is ready, and that's when to flip. cook both sides golden and hold right click to serve.  how it's cooked the verdict pay [[\"raw batter, still soup, gooey, underdone\",\"40%\"],[\"pale, anaemic, needs a minute, blonde\",\"70%\"],[\"golden, fluffy, just right, sunday morning\",\"100%\"],[\"crispy, toasty, brown edges, grandma style\",\"100%\"],[\"charcoal, frisbee, hockey puck, burnt offering\",\"15%\"]]"
   },
   {
     "id": "cooksmithing/banana",
     "title": "Banana",
-    "summary": "A bent banana on the anvil. Four gentle taps straighten it.",
+    "summary": "A bent banana. Four gentle taps straighten it.",
     "section": "Cooksmithing",
     "href": "/wiki/hammerbound/cooksmithing/banana",
-    "keywords": "banana banana cooksmithing a bent banana on the anvil. four gentle taps straighten it. tool \"hammer\" pays 120 perfect pays 2.5  tap the banana gently. each tap straightens it a bit. a real swing squashes it. every tap nudges it along the anvil. keep it on the anvil. the fourth tap serves a perfect banana.  "
+    "keywords": "banana banana cooksmithing a bent banana. four gentle taps straighten it. tool \"hammer\" pays 120 perfect pays 2.5  tap it gently and it straightens a little with every tap. the fourth tap makes it perfect. a real swing squashes it. every tap also nudges it along the anvil, so keep it on.  "
   },
   {
     "id": "cooksmithing/wine",
     "title": "Wine",
-    "summary": "Pour from the jug into the goblet in one go and stop at the line.",
+    "summary": "Pour the wine to the line in one go.",
     "section": "Cooksmithing",
     "href": "/wiki/hammerbound/cooksmithing/wine",
-    "keywords": "wine wine cooksmithing pour from the jug into the goblet in one go and stop at the line. tool \"jug\" pays 180 perfect pays 2.5  hold left click to pour and let go to stop. aim the stream into the goblet. the wine sloshes, so it's judged once it settles. spill over the rim and the order is ruined.  "
+    "keywords": "wine wine cooksmithing pour the wine to the line in one go. tool \"jug\" pays 180 perfect pays 2.5  hold left click to pour and let go to stop. aim the stream into the goblet. the wine sloshes, so it's judged once it settles. spill over the rim and the order is ruined.  "
   },
   {
     "id": "cooksmithing/popcorn",
     "title": "Popcorn",
-    "summary": "Kernels pop out one by one, faster and faster. Catch them with the crucible.",
+    "summary": "Catch the popcorn as it flies.",
     "section": "Cooksmithing",
     "href": "/wiki/hammerbound/cooksmithing/popcorn",
-    "keywords": "popcorn popcorn cooksmithing kernels pop out one by one, faster and faster. catch them with the crucible. tool \"crucible\" pays 220 perfect pays 2.5 kernels 16  move the crucible under each falling kernel. they pop faster and faster. you're paid for how many you catch.  "
+    "keywords": "popcorn popcorn cooksmithing catch the popcorn as it flies. tool \"crucible\" pays 220 perfect pays 2.5 kernels 16  kernels pop out one by one, faster and faster. slide the crucible under each one to catch it. you're paid for how many you catch.  "
   },
   {
     "id": "cooksmithing/roast",
     "title": "Roast",
-    "summary": "Shake salt onto the roast before time runs out.",
+    "summary": "Salt the roast before time runs out.",
     "section": "Cooksmithing",
     "href": "/wiki/hammerbound/cooksmithing/roast",
-    "keywords": "roast roast cooksmithing shake salt onto the roast before time runs out. tool \"salt\" pays 160 perfect pays 2.5 pinches needed 22 time limit 11  wiggle the mouse back and forth fast to shake the salt box. every shake drops a pinch of salt. land enough pinches before the timer ends for a perfect roast.  "
+    "keywords": "roast roast cooksmithing salt the roast before time runs out. tool \"salt\" pays 160 perfect pays 2.5 pinches needed 22 time limit 11  wiggle the mouse back and forth fast to shake the salt box. every shake drops a pinch. land enough pinches before the timer ends for a perfect roast.  "
   },
   {
     "id": "smashing/piggy-bank",
@@ -813,7 +813,7 @@
     "summary": "A piggy bank full of loot that bursts into marbles when it breaks.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/piggy-bank",
-    "keywords": "piggy bank piggy bank blacksmashing a piggy bank full of loot that bursts into marbles when it breaks. toughness 60 pays 1 loot inside true  left click swings and right click pumps the bellows, whatever hammer you brought. every hit knocks the object sideways along the anvil. blow it back toward the middle with the bellows before it falls off the edge. keep hitting until it shatters into marbles.  "
+    "keywords": "piggy bank piggy bank blacksmashing a piggy bank full of loot that bursts into marbles when it breaks. toughness 60 pays 1 loot inside true  left click swings and right click pumps the bellows, whatever hammer you brought. every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge. keep hitting until it shatters into marbles.  "
   },
   {
     "id": "smashing/hourglass",
@@ -821,7 +821,7 @@
     "summary": "An hourglass that spills sand as you smash it.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/hourglass",
-    "keywords": "hourglass hourglass blacksmashing an hourglass that spills sand as you smash it. toughness 40 pays 0.7  left click swings and right click pumps the bellows, whatever hammer you brought. every hit knocks the object sideways along the anvil. blow it back toward the middle with the bellows before it falls off the edge. keep hitting until it shatters into marbles.  "
+    "keywords": "hourglass hourglass blacksmashing an hourglass that spills sand as you smash it. toughness 40 pays 0.7  left click swings and right click pumps the bellows, whatever hammer you brought. every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge. keep hitting until it shatters into marbles.  "
   },
   {
     "id": "smashing/vase",
@@ -829,7 +829,7 @@
     "summary": "A breakable vase. Keep it on the anvil while you smash it.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/vase",
-    "keywords": "vase vase blacksmashing a breakable vase. keep it on the anvil while you smash it. toughness 50 pays 0.8  left click swings and right click pumps the bellows, whatever hammer you brought. every hit knocks the object sideways along the anvil. blow it back toward the middle with the bellows before it falls off the edge. keep hitting until it shatters into marbles.  "
+    "keywords": "vase vase blacksmashing a breakable vase. keep it on the anvil while you smash it. toughness 50 pays 0.8  left click swings and right click pumps the bellows, whatever hammer you brought. every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge. keep hitting until it shatters into marbles.  "
   },
   {
     "id": "smashing/snow-globe",
@@ -837,7 +837,7 @@
     "summary": "A snow globe that spills snow when you hit it.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/snow-globe",
-    "keywords": "snow globe snow globe blacksmashing a snow globe that spills snow when you hit it. toughness 50 pays 0.9  left click swings and right click pumps the bellows, whatever hammer you brought. every hit knocks the object sideways along the anvil. blow it back toward the middle with the bellows before it falls off the edge. keep hitting until it shatters into marbles.  "
+    "keywords": "snow globe snow globe blacksmashing a snow globe that spills snow when you hit it. toughness 50 pays 0.9  left click swings and right click pumps the bellows, whatever hammer you brought. every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge. keep hitting until it shatters into marbles.  "
   },
   {
     "id": "smashing/teapot",
@@ -845,7 +845,7 @@
     "summary": "A teapot that splashes tea when you hit it.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/teapot",
-    "keywords": "teapot teapot blacksmashing a teapot that splashes tea when you hit it. toughness 55 pays 0.9  left click swings and right click pumps the bellows, whatever hammer you brought. every hit knocks the object sideways along the anvil. blow it back toward the middle with the bellows before it falls off the edge. keep hitting until it shatters into marbles.  "
+    "keywords": "teapot teapot blacksmashing a teapot that splashes tea when you hit it. toughness 55 pays 0.9  left click swings and right click pumps the bellows, whatever hammer you brought. every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge. keep hitting until it shatters into marbles.  "
   },
   {
     "id": "smashing/watermelon",
@@ -853,7 +853,7 @@
     "summary": "A heavy watermelon that stays squashed on the anvil after the last hit.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/watermelon",
-    "keywords": "watermelon watermelon blacksmashing a heavy watermelon that stays squashed on the anvil after the last hit. toughness 45 pays 0.5  left click swings and right click pumps the bellows, whatever hammer you brought. every hit knocks the object sideways along the anvil. blow it back toward the middle with the bellows before it falls off the edge. keep hitting until it shatters into marbles.  "
+    "keywords": "watermelon watermelon blacksmashing a heavy watermelon that stays squashed on the anvil after the last hit. toughness 45 pays 0.5  left click swings and right click pumps the bellows, whatever hammer you brought. every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge. keep hitting until it shatters into marbles.  "
   },
   {
     "id": "smashing/rubber-duck",
@@ -861,7 +861,7 @@
     "summary": "A rubber duck that always takes the same number of hits, however hard you swing.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/rubber-duck",
-    "keywords": "rubber duck rubber duck blacksmashing a rubber duck that always takes the same number of hits, however hard you swing. hits to break 4 pays 0.6  left click swings and right click pumps the bellows, whatever hammer you brought. every hit knocks the object sideways along the anvil. blow it back toward the middle with the bellows before it falls off the edge. keep hitting until it shatters into marbles.  "
+    "keywords": "rubber duck rubber duck blacksmashing a rubber duck that always takes the same number of hits, however hard you swing. hits to break 4 pays 0.6  left click swings and right click pumps the bellows, whatever hammer you brought. every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge. keep hitting until it shatters into marbles.  "
   },
   {
     "id": "smashing/jewelry-box",
@@ -869,7 +869,7 @@
     "summary": "A jewelry box full of loot that bursts into marbles when it breaks.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/jewelry-box",
-    "keywords": "jewelry box jewelry box blacksmashing a jewelry box full of loot that bursts into marbles when it breaks. toughness 90 pays 2 loot inside true  left click swings and right click pumps the bellows, whatever hammer you brought. every hit knocks the object sideways along the anvil. blow it back toward the middle with the bellows before it falls off the edge. keep hitting until it shatters into marbles.  "
+    "keywords": "jewelry box jewelry box blacksmashing a jewelry box full of loot that bursts into marbles when it breaks. toughness 90 pays 2 loot inside true  left click swings and right click pumps the bellows, whatever hammer you brought. every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge. keep hitting until it shatters into marbles.  "
   },
   {
     "id": "smashing/lute",
@@ -877,7 +877,7 @@
     "summary": "A light lute that plays musical notes when you hit it.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/lute",
-    "keywords": "lute lute blacksmashing a light lute that plays musical notes when you hit it. toughness 70 pays 1.5  left click swings and right click pumps the bellows, whatever hammer you brought. every hit knocks the object sideways along the anvil. blow it back toward the middle with the bellows before it falls off the edge. keep hitting until it shatters into marbles.  "
+    "keywords": "lute lute blacksmashing a light lute that plays musical notes when you hit it. toughness 70 pays 1.5  left click swings and right click pumps the bellows, whatever hammer you brought. every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge. keep hitting until it shatters into marbles.  "
   },
   {
     "id": "smashing/beehive",
@@ -885,7 +885,7 @@
     "summary": "A beehive that lets loose a swarm of bees when it breaks.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/beehive",
-    "keywords": "beehive beehive blacksmashing a beehive that lets loose a swarm of bees when it breaks. toughness 80 pays 1.5  left click swings and right click pumps the bellows, whatever hammer you brought. every hit knocks the object sideways along the anvil. blow it back toward the middle with the bellows before it falls off the edge. keep hitting until it shatters into marbles.  "
+    "keywords": "beehive beehive blacksmashing a beehive that lets loose a swarm of bees when it breaks. toughness 80 pays 1.5  left click swings and right click pumps the bellows, whatever hammer you brought. every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge. keep hitting until it shatters into marbles.  "
   },
   {
     "id": "smashing/marble-bust",
@@ -893,7 +893,7 @@
     "summary": "A heavy stone bust that takes a lot of hits.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/marble-bust",
-    "keywords": "marble bust marble bust blacksmashing a heavy stone bust that takes a lot of hits. toughness 150 pays 2.5  left click swings and right click pumps the bellows, whatever hammer you brought. every hit knocks the object sideways along the anvil. blow it back toward the middle with the bellows before it falls off the edge. keep hitting until it shatters into marbles.  "
+    "keywords": "marble bust marble bust blacksmashing a heavy stone bust that takes a lot of hits. toughness 150 pays 2.5  left click swings and right click pumps the bellows, whatever hammer you brought. every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge. keep hitting until it shatters into marbles.  "
   },
   {
     "id": "smashing/church-bell",
@@ -901,7 +901,7 @@
     "summary": "A heavy bell that rings when you hit it.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/church-bell",
-    "keywords": "church bell church bell blacksmashing a heavy bell that rings when you hit it. toughness 220 pays 3.5  left click swings and right click pumps the bellows, whatever hammer you brought. every hit knocks the object sideways along the anvil. blow it back toward the middle with the bellows before it falls off the edge. keep hitting until it shatters into marbles.  "
+    "keywords": "church bell church bell blacksmashing a heavy bell that rings when you hit it. toughness 220 pays 3.5  left click swings and right click pumps the bellows, whatever hammer you brought. every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge. keep hitting until it shatters into marbles.  "
   },
   {
     "id": "smashing/safe",
@@ -909,7 +909,7 @@
     "summary": "A tough safe full of loot that pays very well.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/safe",
-    "keywords": "safe safe blacksmashing a tough safe full of loot that pays very well. toughness 200 pays 5 loot inside true  left click swings and right click pumps the bellows, whatever hammer you brought. every hit knocks the object sideways along the anvil. blow it back toward the middle with the bellows before it falls off the edge. keep hitting until it shatters into marbles.  "
+    "keywords": "safe safe blacksmashing a tough safe full of loot that pays very well. toughness 200 pays 5 loot inside true  left click swings and right click pumps the bellows, whatever hammer you brought. every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge. keep hitting until it shatters into marbles.  "
   },
   {
     "id": "streak-and-stamina/streak",

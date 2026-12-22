@@ -1651,6 +1651,21 @@
       "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
     },
     {
+      "src": "/wiki/hammerbound/assets/game/swords/sword_armor_basic.png",
+      "source": "assets/visual/swords/sword_armor_basic.png",
+      "width": 34,
+      "height": 128,
+      "sha256": "b1e2f4818c32ac756a32172c885fbdaaa438874be8df9afcbde940532b422672",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "07e07a625207fd365724af6bce173d0cd7abf652",
+        "author": "Lemonsaurus",
+        "message": "Add Steel armored swords",
+        "order": 76
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
       "src": "/wiki/hammerbound/assets/game/swords/hilts.png",
       "source": "assets/visual/swords/hilts.png",
       "width": 128,

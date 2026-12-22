@@ -19901,7 +19901,7 @@
       "slug": "pennyroyal",
       "href": "/wiki/hammerbound/hammers/pennyroyal",
       "title": "Pennyroyal",
-      "summary": "The forgiving starter. Wind up, let go, hit the bump, and keep the sword at a comfy heat.",
+      "summary": "The forgiving starter: wind up, let go, and bring the hammer down on the bump.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/hammer_copper.png",
@@ -19943,12 +19943,10 @@
           "symbol": "AMPLIFIED_HAMMERS"
         }
       ],
-      "steps": [
-        "Point at the bump on the sword.",
-        "Hold the left mouse button to wind up, then let go to strike.",
-        "Each wound-up swing uses some stamina, which refills while you rest.",
-        "Keep the sword warm. Right click works the bellows.",
-        "Quick little taps are free and chip off Steel armor."
+      "paragraphs": [
+        "Hold the left mouse button to wind up a swing and let go to strike. Every wound-up swing takes a bite out of the green stamina bar, and it fills back up while you rest.",
+        "Pennyroyal likes the sword warm, and its comfortable heat range is wide. Right click works the bellows.",
+        "Quick little taps are free. They chip Steel armor off without touching your stamina."
       ],
       "capture": "hammer-pennyroyal",
       "hammer": {
@@ -19956,6 +19954,11 @@
           "src": "/wiki/hammerbound/assets/hammer-pennyroyal.png",
           "width": 89,
           "height": 46
+        },
+        "bar": {
+          "src": "/wiki/hammerbound/assets/bar-pennyroyal.png",
+          "width": 107,
+          "height": 16
         },
         "flavour": "Your trusty companion.",
         "playstyle": "Stamina and heat",
@@ -20029,7 +20032,7 @@
       "slug": "crescendo",
       "href": "/wiki/hammerbound/hammers/crescendo",
       "title": "Crescendo",
-      "summary": "Hammer to the beat. Four clean strikes in a row land a crescendo, a big finishing hit.",
+      "summary": "Hammer to the beat.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/hammer_steel.png",
@@ -20071,13 +20074,12 @@
           "symbol": "AMPLIFIED_HAMMERS"
         }
       ],
-      "steps": [
-        "A little sheet shows your next four strikes.",
-        "A blue note means strike with left click. A red note means right click.",
-        "Point at the bump and strike on the beat.",
-        "Four clean strikes in a row land a crescendo.",
-        "A wrong button or an off-beat strike starts the four over. The sword is safe as long as you hit the bump."
+      "paragraphs": [
+        "The little sheet shows your next four strikes. A blue note is a left-click strike and a red note is a right-click strike. Hit the bump on the beat with the right button and its note fills in.",
+        "Four clean strikes in a row make a crescendo: the fourth lands a big finishing hit, and a fresh sheet comes up.",
+        "A wrong button or an off-beat strike starts the four over. As long as you hit the bump, the sword is safe."
       ],
+      "visual": "sheet",
       "capture": "hammer-crescendo",
       "hammer": {
         "image": {
@@ -20132,7 +20134,7 @@
       "slug": "wildfire",
       "href": "/wiki/hammerbound/hammers/wildfire",
       "title": "Wildfire",
-      "summary": "Every swing heats the sword, and the hotter it is, the harder you hit. Cool it by aiming the bellows at the sword.",
+      "summary": "Every swing heats the sword, and the hotter it gets, the harder you hit.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/hammer_mithril.png",
@@ -20174,19 +20176,21 @@
           "symbol": "AMPLIFIED_HAMMERS"
         }
       ],
-      "steps": [
-        "Your stamina bar is a heat meter.",
-        "Every strike heats the sword, and it warms up a little by itself too.",
-        "The hotter the sword, the more damage each hit does.",
-        "To cool it, aim the bellows at the sword and pump with right click.",
-        "If the meter reaches the top, everything melts and the run ends."
-      ],
+      "paragraphs": [],
       "capture": "hammer-wildfire",
       "sections": [
         {
-          "title": "Cooling the sword",
+          "title": "Hotter hits harder",
+          "text": "Your bar is a heat meter. Every strike pushes it up, and it creeps up by itself too. The higher it is, the more damage each hit does, and the best hits sit just below the top."
+        },
+        {
+          "title": "Cool it with the bellows",
           "capture": "hammer-wildfire-bellows",
-          "text": "Point the bellows at the sword instead of the furnace and pump. The heat meter drops with every puff."
+          "text": "Heat only comes down when you aim the bellows at the sword itself and pump with right click. Each puff knocks the meter back."
+        },
+        {
+          "title": "Meltdown",
+          "text": "Let the meter reach the top and the sword, the hammer and the anvil all melt. The run ends right there."
         }
       ],
       "hammer": {
@@ -20194,6 +20198,11 @@
           "src": "/wiki/hammerbound/assets/hammer-wildfire.png",
           "width": 89,
           "height": 46
+        },
+        "bar": {
+          "src": "/wiki/hammerbound/assets/bar-wildfire.png",
+          "width": 107,
+          "height": 16
         },
         "flavour": "Keep it hot, but don't melt it!",
         "playstyle": "Heat meter",
@@ -20287,7 +20296,7 @@
       "slug": "hex",
       "href": "/wiki/hammerbound/hammers/hex",
       "title": "Hex",
-      "summary": "Spellcasting. Collect fire or magic, then cast a spell that fixes the whole sword at once.",
+      "summary": "Spellcasting: collect fire or magic, then cast a spell that fixes the whole sword at once.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/hammer_nightsilver.png",
@@ -20329,16 +20338,19 @@
           "symbol": "AMPLIFIED_HAMMERS"
         }
       ],
-      "steps": [
-        "A cursor sweeps across a bar of elements.",
-        "Tap the bump while the cursor is on fire or magic to collect it.",
-        "The same element again adds to your stack. A different one wipes it.",
-        "With enough of one kind, hold right click to cast."
+      "paragraphs": [
+        "A cursor sweeps back and forth over a bar split into elements. Tap the bump while the cursor is over fire or magic to collect it.",
+        "Collect the same element again and your stack grows. A different element wipes it. With enough of one kind, hold right click to cast."
       ],
       "capture": "hammer-hex",
       "sections": [
         {
           "title": "Fire spell",
+          "bar": {
+            "src": "/wiki/hammerbound/assets/hex-bar-fire.png",
+            "width": 107,
+            "height": 16
+          },
           "stacks": [
             {
               "element": "fire",
@@ -20350,6 +20362,11 @@
         },
         {
           "title": "Magic spell",
+          "bar": {
+            "src": "/wiki/hammerbound/assets/hex-bar-magic.png",
+            "width": 107,
+            "height": 16
+          },
           "stacks": [
             {
               "element": "magic",
@@ -20361,6 +20378,11 @@
         },
         {
           "title": "Frost shatters",
+          "bar": {
+            "src": "/wiki/hammerbound/assets/hex-bar-frost.png",
+            "width": 107,
+            "height": 16
+          },
           "stacks": [
             {
               "element": "frost",
@@ -20394,6 +20416,11 @@
           "src": "/wiki/hammerbound/assets/hammer-hex.png",
           "width": 89,
           "height": 46
+        },
+        "bar": {
+          "src": "/wiki/hammerbound/assets/bar-hex.png",
+          "width": 107,
+          "height": 16
         },
         "flavour": "Collect matching elements. Hold to cast a spell.",
         "playstyle": "Elements and spells",
@@ -20474,7 +20501,7 @@
       "slug": "coup-de-grace",
       "href": "/wiki/hammerbound/hammers/coup-de-grace",
       "title": "Coup de Grâce",
-      "summary": "A glass cannon: high risk, high reward. It's Pennyroyal with harder hits, and one mistake breaks the hammer and the sword and ends the run.",
+      "summary": "A glass cannon: high risk, high reward.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/hammer_kingsbane.png",
@@ -20516,11 +20543,9 @@
           "symbol": "AMPLIFIED_HAMMERS"
         }
       ],
-      "steps": [
-        "Wind up and strike just like Pennyroyal.",
-        "Every good hit lands harder.",
-        "One bad strike breaks the hammer and the sword, and the run ends on the spot.",
-        "It ignores upgrades that forgive mistakes."
+      "paragraphs": [
+        "Coup de Grâce plays just like Pennyroyal: wind up, let go, and keep the sword at the right heat.",
+        "Every good hit lands 30% harder. A single mistake breaks the hammer and the sword at once and ends the run, and upgrades that forgive mistakes are ignored."
       ],
       "capture": "hammer-coup-de-grace",
       "sections": [
@@ -20535,6 +20560,11 @@
           "src": "/wiki/hammerbound/assets/hammer-coup-de-grace.png",
           "width": 89,
           "height": 46
+        },
+        "bar": {
+          "src": "/wiki/hammerbound/assets/bar-coup-de-grace.png",
+          "width": 107,
+          "height": 16
         },
         "flavour": "Hits hard as hell, but breaks easily.",
         "playstyle": "Stamina and heat",
@@ -20605,7 +20635,7 @@
       "slug": "singularity",
       "href": "/wiki/hammerbound/hammers/singularity",
       "title": "Singularity",
-      "summary": "One huge swing at a time. Let go inside the purple zone for a superhit.",
+      "summary": "One huge swing at a time.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/hammer_void.png",
@@ -20647,19 +20677,16 @@
           "symbol": "AMPLIFIED_HAMMERS"
         }
       ],
-      "steps": [
-        "Hold left click to fill the charge meter.",
-        "Let go while it's inside the purple zone. That's a superhit: one huge hit that usually fixes the whole sword.",
-        "Let go too early and you fumble. Too late and the blade shatters.",
-        "Every superhit in a row raises your [[streak-and-stamina/streak|streak]], up to 100×. A miss resets it.",
-        "The purple zone shrinks as your streak climbs."
+      "paragraphs": [
+        "Hold left click and the charge meter fills. Let go while it's inside the purple zone for a superhit: one huge blow that usually fixes the whole sword in one go.",
+        "Let go too early and the hammer fumbles. Hold on too long and the blade shatters."
       ],
       "capture": "hammer-singularity",
       "sections": [
         {
-          "title": "The superhit",
+          "title": "The superhit streak",
           "capture": "hammer-singularity-superhit",
-          "text": "Let go with the meter inside the purple zone, and the hammer comes down with everything it has."
+          "text": "Every superhit in a row raises your [[streak-and-stamina/streak|streak]], up to 100×, and the purple zone shrinks as you climb. One miss resets it."
         }
       ],
       "hammer": {
@@ -20667,6 +20694,11 @@
           "src": "/wiki/hammerbound/assets/hammer-singularity.png",
           "width": 89,
           "height": 46
+        },
+        "bar": {
+          "src": "/wiki/hammerbound/assets/bar-singularity.png",
+          "width": 107,
+          "height": 16
         },
         "flavour": "Spend the whole bar in one mighty blow.",
         "playstyle": "Charge meter",
@@ -20880,7 +20912,14 @@
           }
         ]
       },
-      "steps": [
+      "animation": {
+        "src": "/wiki/hammerbound/assets/metals/copper-fix.png",
+        "frameWidth": 150,
+        "frameHeight": 40,
+        "frames": 8,
+        "fps": 4
+      },
+      "paragraphs": [
         "Hit the bump the way your hammer likes until it's flat."
       ],
       "capture": "metal-copper"
@@ -20891,7 +20930,7 @@
       "slug": "steel",
       "href": "/wiki/hammerbound/metals/steel",
       "title": "Steel",
-      "summary": "The bump wears armor. Knock the armor off, then fix the bump underneath.",
+      "summary": "The bump wears armor.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/ingot_steel.png",
@@ -21051,10 +21090,16 @@
           }
         ]
       },
-      "steps": [
-        "Each hit knocks off one piece of armor, however hard you swing.",
-        "5 hits clear the armor.",
-        "Then the bump is bare. Fix it as usual."
+      "animation": {
+        "src": "/wiki/hammerbound/assets/metals/steel-armor.png",
+        "frameWidth": 150,
+        "frameHeight": 40,
+        "frames": 11,
+        "fps": 4
+      },
+      "paragraphs": [
+        "A plate of armor sits over the bump. Each hit knocks off one piece, however hard you swing, and it takes 5 hits to clear it.",
+        "Once the armor is gone the bump is bare, and you fix it like any other."
       ],
       "capture": "metal-steel"
     },
@@ -21227,10 +21272,16 @@
           }
         ]
       },
-      "steps": [
-        "Fix the bump as usual.",
-        "On the finishing hit it may pause, then spring back up to full.",
-        "Fix it again. Each time, it gets less likely to spring back."
+      "animation": {
+        "src": "/wiki/hammerbound/assets/metals/gold-spring-back.png",
+        "frameWidth": 150,
+        "frameHeight": 40,
+        "frames": 15,
+        "fps": 5
+      },
+      "paragraphs": [
+        "Fix the bump as usual. On the finishing hit it may sit flat for a moment, then spring right back up to full.",
+        "Fix it again. Every time it springs back, the next spring gets less likely."
       ],
       "capture": "metal-gold"
     },
@@ -21240,7 +21291,7 @@
       "slug": "mithril",
       "href": "/wiki/hammerbound/metals/mithril",
       "title": "Mithril",
-      "summary": "Two bumps on a seesaw: push one down and the other goes up.",
+      "summary": "Two bumps on a seesaw.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/ingot_mithril.png",
@@ -21389,9 +21440,15 @@
           }
         ]
       },
-      "steps": [
-        "Hit one bump and it sinks while the other rises.",
-        "Switch sides back and forth.",
+      "animation": {
+        "src": "/wiki/hammerbound/assets/metals/mithril-seesaw.png",
+        "frameWidth": 150,
+        "frameHeight": 40,
+        "frames": 7,
+        "fps": 3
+      },
+      "paragraphs": [
+        "Hit one bump and it sinks while the other rises, so keep switching sides.",
         "Once the other bump is low enough, the finishing hit clears both."
       ],
       "capture": "metal-mithril"
@@ -21402,7 +21459,7 @@
       "slug": "kingsbane",
       "href": "/wiki/hammerbound/metals/kingsbane",
       "title": "Kingsbane",
-      "summary": "The Evil Bump. A glowing, cursed bump: touch it and your hammer shatters and the run ends. Break the blade around it instead.",
+      "summary": "The Evil Bump. Touch it and your hammer shatters.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/game/skill_icons/void/large/ingots/ingot_kingsbane.png",
@@ -21558,11 +21615,9 @@
         "frames": 4,
         "fps": 4
       },
-      "steps": [
-        "The bump glows with an evil light. Stay off it.",
-        "Strike the blade on either side of the bump.",
-        "Touch the bump and your hammer shatters on the spot, and the run is over.",
-        "One good strike on the blade breaks the sword apart, and that finishes the order."
+      "paragraphs": [
+        "The bump glows with a cursed light. Hit it and your hammer shatters on the spot, and the run is over.",
+        "Strike the blade beside it instead. One good hit on the blade breaks the sword apart, and that finishes the order."
       ],
       "capture": "metal-kingsbane",
       "sections": [
@@ -21579,7 +21634,7 @@
       "slug": "nightsilver",
       "href": "/wiki/hammerbound/metals/nightsilver",
       "title": "Nightsilver",
-      "summary": "The Living Bump. It has its own little health bar, and it ducks under the blade and pops up somewhere else.",
+      "summary": "The Living Bump: it ducks under the blade and pops up somewhere else.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/game/skill_icons/void/large/ingots/ingot_nightsilver.png",
@@ -21735,11 +21790,9 @@
         "frames": 22,
         "fps": 6
       },
-      "steps": [
-        "A small health bar shows how much the bump has left.",
-        "When it's idle, it breathes gently up and down.",
-        "Now and then it ducks under the blade and pops up at a new spot, with the same health.",
-        "Follow it and keep hitting until the bar is empty."
+      "paragraphs": [
+        "A little health bar shows how much the bump has left. When it's idle, it breathes gently up and down.",
+        "Now and then it ducks under the blade and pops back up at a new spot with the same health. Follow it and keep hitting until the bar is empty."
       ],
       "capture": "metal-nightsilver",
       "hatnote": {
@@ -21916,9 +21969,8 @@
         "frames": 18,
         "fps": 4
       },
-      "steps": [
-        "One or two small bumps show up at a time, in random spots.",
-        "One hit flattens each one.",
+      "paragraphs": [
+        "One or two small bumps show up at a time, in random spots, and one hit flattens each one.",
         "Another pops up somewhere else until they're all gone."
       ],
       "capture": "metal-voidstone",
@@ -21940,7 +21992,7 @@
       "slug": "steak",
       "href": "/wiki/hammerbound/cooksmithing/steak",
       "title": "Steak",
-      "summary": "Toss the steak in the pan to flip it and cook both sides the same, then serve.",
+      "summary": "Flip the steak in the pan and cook both sides the same.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/game/forge/food/steak.png",
@@ -22055,12 +22107,9 @@
           "file": "docs/cooking.md"
         }
       ],
-      "steps": [
-        "Hold left click to lift the pan, then let go to toss.",
-        "Slide the pan under the steak to catch it.",
-        "Flip it so both sides cook evenly.",
-        "Hold right click while it lies flat to serve.",
-        "Even, at medium rare or well done, is perfect."
+      "paragraphs": [
+        "Hold left click to lift the pan and let go to toss the steak. Slide the pan under it to catch it, and every toss flips it over.",
+        "Each side cooks while it's down. Hold right click while it lies flat to serve. Even on both sides, at medium rare or well done, is perfect."
       ],
       "capture": "dish-steak"
     },
@@ -22070,7 +22119,7 @@
       "slug": "pancake",
       "href": "/wiki/hammerbound/cooksmithing/pancake",
       "title": "Pancake",
-      "summary": "Flip it like the steak, and watch the edge: it lifts when the side in the pan is ready.",
+      "summary": "Flip it when the edge lifts.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/game/forge/food/pancake.png",
@@ -22185,11 +22234,9 @@
           "file": "docs/cooking.md"
         }
       ],
-      "steps": [
-        "Hold and let go of left click to toss, and catch it with the pan.",
-        "When the edge lifts, that side is done. Flip it.",
-        "Cook both sides golden.",
-        "Hold right click while it lies flat to serve."
+      "paragraphs": [
+        "The pancake flips just like the steak. Watch its edge: it lifts when the side in the pan is ready, and that's when to flip.",
+        "Cook both sides golden and hold right click to serve."
       ],
       "capture": "dish-pancake"
     },
@@ -22199,7 +22246,7 @@
       "slug": "banana",
       "href": "/wiki/hammerbound/cooksmithing/banana",
       "title": "Banana",
-      "summary": "A bent banana on the anvil. Four gentle taps straighten it.",
+      "summary": "A bent banana. Four gentle taps straighten it.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/game/forge/food/banana.png",
@@ -22278,11 +22325,9 @@
           "file": "docs/cooking.md"
         }
       ],
-      "steps": [
-        "Tap the banana gently. Each tap straightens it a bit.",
-        "A real swing squashes it.",
-        "Every tap nudges it along the anvil. Keep it on the anvil.",
-        "The fourth tap serves a perfect banana."
+      "paragraphs": [
+        "Tap it gently and it straightens a little with every tap. The fourth tap makes it perfect.",
+        "A real swing squashes it. Every tap also nudges it along the anvil, so keep it on."
       ],
       "capture": "dish-banana"
     },
@@ -22292,7 +22337,7 @@
       "slug": "wine",
       "href": "/wiki/hammerbound/cooksmithing/wine",
       "title": "Wine",
-      "summary": "Pour from the jug into the goblet in one go and stop at the line.",
+      "summary": "Pour the wine to the line in one go.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/game/forge/food/goblet.png",
@@ -22371,11 +22416,9 @@
           "file": "docs/cooking.md"
         }
       ],
-      "steps": [
-        "Hold left click to pour and let go to stop.",
-        "Aim the stream into the goblet.",
-        "The wine sloshes, so it's judged once it settles.",
-        "Spill over the rim and the order is ruined."
+      "paragraphs": [
+        "Hold left click to pour and let go to stop. Aim the stream into the goblet.",
+        "The wine sloshes, so it's judged once it settles. Spill over the rim and the order is ruined."
       ],
       "capture": "dish-wine"
     },
@@ -22385,7 +22428,7 @@
       "slug": "popcorn",
       "href": "/wiki/hammerbound/cooksmithing/popcorn",
       "title": "Popcorn",
-      "summary": "Kernels pop out one by one, faster and faster. Catch them with the crucible.",
+      "summary": "Catch the popcorn as it flies.",
       "status": "available",
       "icon": null,
       "facts": [
@@ -22454,9 +22497,8 @@
           "file": "docs/cooking.md"
         }
       ],
-      "steps": [
-        "Move the crucible under each falling kernel.",
-        "They pop faster and faster.",
+      "paragraphs": [
+        "Kernels pop out one by one, faster and faster. Slide the crucible under each one to catch it.",
         "You're paid for how many you catch."
       ],
       "capture": "dish-popcorn"
@@ -22467,7 +22509,7 @@
       "slug": "roast",
       "href": "/wiki/hammerbound/cooksmithing/roast",
       "title": "Roast",
-      "summary": "Shake salt onto the roast before time runs out.",
+      "summary": "Salt the roast before time runs out.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/game/forge/food/roast.png",
@@ -22567,9 +22609,8 @@
           "file": "docs/cooking.md"
         }
       ],
-      "steps": [
-        "Wiggle the mouse back and forth fast to shake the salt box.",
-        "Every shake drops a pinch of salt.",
+      "paragraphs": [
+        "Wiggle the mouse back and forth fast to shake the salt box. Every shake drops a pinch.",
         "Land enough pinches before the timer ends for a perfect roast."
       ],
       "capture": "dish-roast"
@@ -22655,10 +22696,8 @@
           "file": "docs/blacksmashing.md"
         }
       ],
-      "steps": [
-        "Left click swings and right click pumps the bellows, whatever hammer you brought.",
-        "Every hit knocks the object sideways along the anvil.",
-        "Blow it back toward the middle with the bellows before it falls off the edge.",
+      "paragraphs": [
+        "Left click swings and right click pumps the bellows, whatever hammer you brought. Every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge.",
         "Keep hitting until it shatters into marbles."
       ],
       "capture": "smash-piggy-bank"
@@ -22713,10 +22752,8 @@
           "file": "docs/blacksmashing.md"
         }
       ],
-      "steps": [
-        "Left click swings and right click pumps the bellows, whatever hammer you brought.",
-        "Every hit knocks the object sideways along the anvil.",
-        "Blow it back toward the middle with the bellows before it falls off the edge.",
+      "paragraphs": [
+        "Left click swings and right click pumps the bellows, whatever hammer you brought. Every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge.",
         "Keep hitting until it shatters into marbles."
       ],
       "capture": "smash-hourglass"
@@ -22791,10 +22828,8 @@
           "file": "docs/blacksmashing.md"
         }
       ],
-      "steps": [
-        "Left click swings and right click pumps the bellows, whatever hammer you brought.",
-        "Every hit knocks the object sideways along the anvil.",
-        "Blow it back toward the middle with the bellows before it falls off the edge.",
+      "paragraphs": [
+        "Left click swings and right click pumps the bellows, whatever hammer you brought. Every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge.",
         "Keep hitting until it shatters into marbles."
       ],
       "capture": "smash-vase"
@@ -22849,10 +22884,8 @@
           "file": "docs/blacksmashing.md"
         }
       ],
-      "steps": [
-        "Left click swings and right click pumps the bellows, whatever hammer you brought.",
-        "Every hit knocks the object sideways along the anvil.",
-        "Blow it back toward the middle with the bellows before it falls off the edge.",
+      "paragraphs": [
+        "Left click swings and right click pumps the bellows, whatever hammer you brought. Every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge.",
         "Keep hitting until it shatters into marbles."
       ],
       "capture": "smash-snow-globe"
@@ -22927,10 +22960,8 @@
           "file": "docs/blacksmashing.md"
         }
       ],
-      "steps": [
-        "Left click swings and right click pumps the bellows, whatever hammer you brought.",
-        "Every hit knocks the object sideways along the anvil.",
-        "Blow it back toward the middle with the bellows before it falls off the edge.",
+      "paragraphs": [
+        "Left click swings and right click pumps the bellows, whatever hammer you brought. Every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge.",
         "Keep hitting until it shatters into marbles."
       ],
       "capture": "smash-teapot"
@@ -23005,10 +23036,8 @@
           "file": "docs/blacksmashing.md"
         }
       ],
-      "steps": [
-        "Left click swings and right click pumps the bellows, whatever hammer you brought.",
-        "Every hit knocks the object sideways along the anvil.",
-        "Blow it back toward the middle with the bellows before it falls off the edge.",
+      "paragraphs": [
+        "Left click swings and right click pumps the bellows, whatever hammer you brought. Every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge.",
         "Keep hitting until it shatters into marbles."
       ],
       "capture": "smash-watermelon"
@@ -23082,10 +23111,8 @@
           "file": "docs/blacksmashing.md"
         }
       ],
-      "steps": [
-        "Left click swings and right click pumps the bellows, whatever hammer you brought.",
-        "Every hit knocks the object sideways along the anvil.",
-        "Blow it back toward the middle with the bellows before it falls off the edge.",
+      "paragraphs": [
+        "Left click swings and right click pumps the bellows, whatever hammer you brought. Every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge.",
         "Keep hitting until it shatters into marbles."
       ],
       "capture": "smash-rubber-duck"
@@ -23151,10 +23178,8 @@
           "file": "docs/blacksmashing.md"
         }
       ],
-      "steps": [
-        "Left click swings and right click pumps the bellows, whatever hammer you brought.",
-        "Every hit knocks the object sideways along the anvil.",
-        "Blow it back toward the middle with the bellows before it falls off the edge.",
+      "paragraphs": [
+        "Left click swings and right click pumps the bellows, whatever hammer you brought. Every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge.",
         "Keep hitting until it shatters into marbles."
       ],
       "capture": "smash-jewelry-box"
@@ -23209,10 +23234,8 @@
           "file": "docs/blacksmashing.md"
         }
       ],
-      "steps": [
-        "Left click swings and right click pumps the bellows, whatever hammer you brought.",
-        "Every hit knocks the object sideways along the anvil.",
-        "Blow it back toward the middle with the bellows before it falls off the edge.",
+      "paragraphs": [
+        "Left click swings and right click pumps the bellows, whatever hammer you brought. Every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge.",
         "Keep hitting until it shatters into marbles."
       ],
       "capture": "smash-lute"
@@ -23267,10 +23290,8 @@
           "file": "docs/blacksmashing.md"
         }
       ],
-      "steps": [
-        "Left click swings and right click pumps the bellows, whatever hammer you brought.",
-        "Every hit knocks the object sideways along the anvil.",
-        "Blow it back toward the middle with the bellows before it falls off the edge.",
+      "paragraphs": [
+        "Left click swings and right click pumps the bellows, whatever hammer you brought. Every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge.",
         "Keep hitting until it shatters into marbles."
       ],
       "capture": "smash-beehive"
@@ -23325,10 +23346,8 @@
           "file": "docs/blacksmashing.md"
         }
       ],
-      "steps": [
-        "Left click swings and right click pumps the bellows, whatever hammer you brought.",
-        "Every hit knocks the object sideways along the anvil.",
-        "Blow it back toward the middle with the bellows before it falls off the edge.",
+      "paragraphs": [
+        "Left click swings and right click pumps the bellows, whatever hammer you brought. Every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge.",
         "Keep hitting until it shatters into marbles."
       ],
       "capture": "smash-marble-bust"
@@ -23383,10 +23402,8 @@
           "file": "docs/blacksmashing.md"
         }
       ],
-      "steps": [
-        "Left click swings and right click pumps the bellows, whatever hammer you brought.",
-        "Every hit knocks the object sideways along the anvil.",
-        "Blow it back toward the middle with the bellows before it falls off the edge.",
+      "paragraphs": [
+        "Left click swings and right click pumps the bellows, whatever hammer you brought. Every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge.",
         "Keep hitting until it shatters into marbles."
       ],
       "capture": "smash-church-bell"
@@ -23452,10 +23469,8 @@
           "file": "docs/blacksmashing.md"
         }
       ],
-      "steps": [
-        "Left click swings and right click pumps the bellows, whatever hammer you brought.",
-        "Every hit knocks the object sideways along the anvil.",
-        "Blow it back toward the middle with the bellows before it falls off the edge.",
+      "paragraphs": [
+        "Left click swings and right click pumps the bellows, whatever hammer you brought. Every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge.",
         "Keep hitting until it shatters into marbles."
       ],
       "capture": "smash-safe"
@@ -26484,6 +26499,7 @@
     "assets/visual/swords/sword_voidstone_spiky.png": "0c0510d5913d59ff84c858ac065cced6d4bb5f9a0ebc647ef96d16a8885b48b8",
     "assets/visual/swords/sword_voidstone_wavy.png": "c8bd0cbba3f34fa5023f658f7136514c75afb129a73066b7c2fc7113c4a62ce9",
     "mechanics/forge/sword/blade_part.tscn": "4f34a018d1a964dd0dbbb1fe9b25bfe1e428d8e681aa38b642bfdd1629812c08",
+    "assets/visual/swords/sword_armor_basic.png": "b1e2f4818c32ac756a32172c885fbdaaa438874be8df9afcbde940532b422672",
     "assets/visual/swords/hilts.png": "8ed7d56bbffeaac61771dcd51b1d31cc1087cd4aa12af7cb6582a44856b88972",
     "mechanics/forge/cooking/food_order.gd": "7f10b18b4b59104c700a719c19cfccde72f5b78e4e5308281b5346ffb81607d3",
     "mechanics/forge/cooking/steak.gd": "d41725232a5e60df32535d98c52ae591498ae0ad3bfda7ea9fc2f69333579a77",
@@ -26555,6 +26571,9 @@
     "docs/currency.md": "cb6807b88f7dfef6c621ae447bc3fc2ac72dc4d806a2bfbe30690852aabc6f39",
     "levels/hammer_select.gd": "83a4e7be876cc74fbc4550ba17e25319cc4bc45b1ee69f7b56c2a9acdc798c89",
     "mechanics/forge/hammers/hammer_style.gd": "687d1de652651f0a7a1673e9dd26ffa02f72b0a22e1fe0390d719e6195322dd3",
+    "utils/vfx/shaders/StaminaLava.gdshader": "733d425bf0a25d5181baa90363b84eaa2154ccd2b7c551619981228ecab852a0",
+    "mechanics/forge/hammers/singularity/void_bar.tscn": "468c8c5fc3865675881518b8d787b26110354f056231fb25d4dbcdd2118ad8d5",
+    "utils/vfx/shaders/StaminaIce.gdshader": "3f539dd0dd51d0947a0c78d6e9d0f9d7417f31b8b1968f0751227e459598c2a1",
     "ui/upgrade_tree/layout.tscn": "56dac7969ddca40daaf2a512b8fb5b8115bc89322ebd48a3152b57cf6d085f64",
     "mechanics/upgrade_tree/skill_chain.gd": "385f2fa555d1e7177db5f3c2b52a746588be300a665187d88e58c358114c2ba1",
     "assets/visual/skill_tree/chain.png": "36677517b97cb8eae2cdb028988022f29d4d9602319071a5e7c353866276fa59",
