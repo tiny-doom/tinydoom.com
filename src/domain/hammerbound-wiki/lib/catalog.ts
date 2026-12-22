@@ -3,8 +3,23 @@ import generatedSearchIndex from "../generated/search-index.json";
 import type { WikiCatalog, WikiSearchEntry, WikiValue } from "../catalog.types";
 
 export const wikiRoot = "/wiki/hammerbound";
-const catalog = generatedCatalog as WikiCatalog;
+const catalog: WikiCatalog = {
+	...generatedCatalog,
+	pages: generatedCatalog.pages.map((page) => ({
+		...page,
+		status: catalogChoice(page.status, ["available", "planned", "coming-soon"] as const),
+		icon: page.icon ? { ...page.icon, provenance: catalogChoice(page.icon.provenance, ["game-original", "asset-pack", "lara"] as const) } : null,
+		relations: page.relations.map((relation) => ({ ...relation, kind: catalogChoice(relation.kind, ["requires", "alternative", "demo-requires", "unlocked-by", "related"] as const) })),
+		upgrade: page.upgrade ? { ...page.upgrade, currency: catalogChoice(page.upgrade.currency, ["marbles", "voidstars"] as const) } : undefined,
+	})),
+};
 const searchIndex: WikiSearchEntry[] = generatedSearchIndex;
+
+function catalogChoice<T extends string>(value: string, choices: readonly T[]): T {
+	const choice = choices.find((candidate) => candidate === value);
+	if (choice === undefined) throw new Error(`Unknown wiki catalog value: ${value}`);
+	return choice;
+}
 
 export function getWikiSections() {
 	return catalog.sections;
@@ -43,6 +58,3 @@ export function formatWikiValue(value: WikiValue): string {
 	return value;
 }
 
-export function wikiVariant(direction?: string) {
-	return direction === "forge-wiki" || direction === "forge" ? "forge-wiki" : "parchment";
-}

@@ -1,4 +1,4 @@
-import type { WikiPage, WikiVariant } from "../../catalog.types";
+import type { WikiPage } from "../../catalog.types";
 import { formatWikiValue, getWikiPageById, getWikiSection } from "../../lib/catalog";
 import { wikiPageDescription } from "../../lib/seo";
 import { CatalogItem, WikiSprite } from "./catalog-item";
@@ -8,7 +8,7 @@ import { WikiStructuredData } from "./wiki-structured-data";
 
 const relationNames = { requires: "Requires", alternative: "Alternatively requires", "demo-requires": "Demo requires", "unlocked-by": "Unlocked by", related: "Related" };
 
-export function CatalogArticle({ page, variant }: { page: WikiPage; variant: WikiVariant }) {
+export function CatalogArticle({ page }: { page: WikiPage }) {
 	const section = getWikiSection(page.section);
 	const contents = [
 		...(page.guide ?? []).map((guide, index) => ({ id: `guide-${index + 1}`, title: guide.title })),
@@ -18,7 +18,7 @@ export function CatalogArticle({ page, variant }: { page: WikiPage; variant: Wik
 		...(page.upgrade?.amplifiedDescription ? [{ id: "amplified", title: "Amplified" }] : []),
 		{ id: "sources", title: "Sources" },
 	];
-	return <WikiShell title={page.title} section={section} variant={variant} contents={contents}>
+	return <WikiShell title={page.title} section={section} contents={contents}>
 		<WikiStructuredData title={page.title} description={wikiPageDescription(page)} href={page.href} article />
 		<div className="classic-intro">
 			<aside className="classic-infobox game-card" aria-label={`${page.title} information`}><h2>{page.title}</h2>{page.icon && <div className="classic-catalog-image"><WikiSprite asset={page.icon} scale={page.icon.width === 32 ? 3 : 1} /></div>}<h3>Information</h3><dl><div><dt>Category</dt><dd><a href={section?.href}>{section?.title}</a></dd></div>{page.status !== "available" && <div><dt>Status</dt><dd>{page.status === "planned" ? "Planned" : "Coming soon"}</dd></div>}{page.upgrade && <><div><dt>Cost</dt><dd>{formatWikiValue(page.upgrade.cost)} {page.upgrade.currency}</dd></div><div><dt>Points</dt><dd>{page.upgrade.points}</dd></div></>}</dl></aside>

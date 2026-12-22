@@ -113,21 +113,6 @@ for (const [name, relative] of Object.entries({
 	wildfire: "assets/visual/skill_icons/normal/small/hammer/hammer_mithril.png",
 	voidCrescendo: "assets/visual/skill_icons/void/small/hammer/hammer_crescendo_remembered.png",
 	marbleSheet: "assets/visual/ui/marbles_round_small.png",
-	wall: "assets/visual/forge/wall.png",
-	anvil: "assets/visual/forge/anvil.png",
-	floor: "assets/visual/forge/floor.png",
-	furnace: "assets/visual/forge/furnace.png",
-	flames: "assets/visual/forge/furnace_flames.png",
-	ingots: "assets/visual/forge/ingots.png",
-	shadows: "assets/visual/forge/shadows.png",
-	log: "assets/visual/forge/log.png",
-	stone: "assets/visual/skill_tree/bg_normal.png",
-	sparkles: "assets/visual/skill_tree/sparkles_dark_bg.png",
-	glyph: "assets/visual/skill_tree/glyphs/glyph_big_1.png",
-	glyphSmall: "assets/visual/skill_tree/glyphs/glyph01.png",
-	nodeFrame: "assets/visual/skill_icons/normal/small/frames/frame_iron.png",
-	staffSheet: "assets/visual/ui/sheet_notes_scrolling.png",
-	rollersSheet: "assets/visual/ui/sheet_notes_top.png",
 	notes: "assets/visual/ui/notes_charcoal.png",
 	heads: "assets/visual/hammer/hammer_heads.png",
 	handle: "assets/visual/hammer/hammer_handle.png",
@@ -172,95 +157,10 @@ marbleCanvas.getContext("2d").drawImage(marbleSheet, 0, 0, marbleSize, marbleShe
 await writeFile(path.join(assets, "marble.png"), marbleCanvas.toBuffer("image/png"));
 art.marble = "/wiki/hammerbound/assets/marble.png";
 
-const staffCanvas = createCanvas(125, 51);
-const staffContext = staffCanvas.getContext("2d");
-staffContext.drawImage(await image("staffSheet"), 0, 0, 125, 51, 0, 0, 125, 51);
-staffContext.drawImage(await image("rollersSheet"), 0, 0, 125, 51, 0, 0, 125, 51);
-await writeFile(path.join(assets, "staff.png"), staffCanvas.toBuffer("image/png"));
-art.staff = "/wiki/hammerbound/assets/staff.png";
-
 const noteCanvas = createCanvas(8, 12);
 noteCanvas.getContext("2d").drawImage(await image("notes"), 16, 0, 8, 12, 0, 0, 8, 12);
 await writeFile(path.join(assets, "note.png"), noteCanvas.toBuffer("image/png"));
 art.note = "/wiki/hammerbound/assets/note.png";
-
-const forgeScene = await source("levels/forge.tscn");
-const furnaceScene = await source("mechanics/forge/furnace.tscn");
-const anvilScene = await source("mechanics/forge/anvil.tscn");
-const ingotScene = await source("mechanics/forge/ingots.tscn");
-const rectangle = (scene, name) => capture(node(scene, name), /region_rect = Rect2\(([^)]+)\)/).split(",").map(Number);
-const furnace = await image("furnace");
-const furnaceFrames = Number(capture(node(furnaceScene, "Inner"), /^hframes = (\d+)/m));
-const furnaceWidth = furnace.width / furnaceFrames;
-const furnaceCanvas = createCanvas(furnaceWidth, furnace.height);
-const furnaceContext = furnaceCanvas.getContext("2d");
-furnaceContext.imageSmoothingEnabled = false;
-const drawFurnaceLayer = (name) => {
-	const frame = Number(node(furnaceScene, name).match(/^frame = (\d+)/m)?.[1] ?? 0);
-	furnaceContext.drawImage(furnace, frame * furnaceWidth, 0, furnaceWidth, furnace.height, 0, 0, furnaceWidth, furnace.height);
-};
-drawFurnaceLayer("Inner");
-const fireRegion = capture(furnaceScene, /\[sub_resource type="AtlasTexture" id="AtlasTexture_4wlku"\][\s\S]*?region = Rect2\(([^)]+)\)/).split(",").map(Number);
-const firePosition = capture(node(furnaceScene, "Fire"), /position = Vector2\(([^)]+)\)/).split(",").map(Number);
-furnaceContext.drawImage(await image("flames"), ...fireRegion, Math.round((furnaceWidth - fireRegion[2]) / 2 + firePosition[0]), Math.round((furnace.height - fireRegion[3]) / 2 + firePosition[1]), fireRegion[2], fireRegion[3]);
-drawFurnaceLayer("Top");
-drawFurnaceLayer("Mantle");
-
-const sceneCanvas = createCanvas(480, 248);
-const sceneContext = sceneCanvas.getContext("2d");
-sceneContext.imageSmoothingEnabled = false;
-const wall = await image("wall");
-const floor = await image("floor");
-for (let x = 0; x < sceneCanvas.width; x += wall.width) sceneContext.drawImage(wall, x, 0);
-for (let x = 0; x < sceneCanvas.width; x += floor.width) sceneContext.drawImage(floor, x, sceneCanvas.height - floor.height);
-const ingots = await image("ingots");
-const shadows = await image("shadows");
-const drawRegion = (texture, rect, x, y) => sceneContext.drawImage(texture, ...rect, x, y, rect[2], rect[3]);
-sceneContext.globalAlpha = 0.5;
-drawRegion(shadows, rectangle(furnaceScene, "Shadows"), 279, 192);
-drawRegion(shadows, rectangle(ingotScene, "BigShadows"), 26, 218);
-drawRegion(shadows, rectangle(ingotScene, "SmallShadows"), 404, 222);
-sceneContext.globalAlpha = 1;
-sceneContext.drawImage(furnaceCanvas, 308, 37);
-drawRegion(ingots, rectangle(ingotScene, "BigGoldIron"), 28, 174);
-drawRegion(ingots, rectangle(ingotScene, "SmallGoldIron"), 405, 202);
-const darkness = Number(capture(node(forgeScene, "DarknessLayer"), /modulate = Color\([^,]+, [^,]+, [^,]+, ([^)]+)\)/));
-sceneContext.fillStyle = palette[10];
-sceneContext.globalAlpha = darkness;
-sceneContext.fillRect(0, 0, sceneCanvas.width, sceneCanvas.height);
-sceneContext.globalAlpha = 1;
-sceneContext.drawImage(await image("log"), 207, 209);
-drawRegion(await image("anvil"), rectangle(anvilScene, "IronSolid"), 160, 178);
-sceneContext.fillStyle = palette[10];
-sceneContext.globalAlpha = 0.4;
-sceneContext.fillRect(203, 180, hammerCanvas.width, 3);
-sceneContext.globalAlpha = 1;
-sceneContext.drawImage(hammerCanvas, 204, 135);
-await writeFile(path.join(assets, "forge-scene.png"), sceneCanvas.toBuffer("image/png"));
-art.forgeScene = "/wiki/hammerbound/assets/forge-scene.png";
-
-const backdrop = createCanvas(480, 360);
-const backdropContext = backdrop.getContext("2d");
-backdropContext.imageSmoothingEnabled = false;
-const sky = backdropContext.createLinearGradient(0, 0, 0, 240);
-sky.addColorStop(0, palette[16]);
-sky.addColorStop(0.6, palette[19]);
-sky.addColorStop(1, palette[10]);
-backdropContext.fillStyle = sky;
-backdropContext.fillRect(0, 0, 480, 360);
-const sparkles = await image("sparkles");
-let seed = 27;
-const random = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
-for (let index = 0; index < 24; index++) {
-	backdropContext.globalAlpha = 0.35 + random() * 0.6;
-	backdropContext.drawImage(sparkles, Math.floor(random() * 480), Math.floor(random() * 180));
-}
-for (let y = 0; y < sceneCanvas.height; y++) {
-	backdropContext.globalAlpha = Math.min(1, y / 70);
-	backdropContext.drawImage(sceneCanvas, 0, y, 480, 1, 0, 112 + y, 480, 1);
-}
-await writeFile(path.join(assets, "wiki-backdrop.png"), backdrop.toBuffer("image/png"));
-art.backdrop = "/wiki/hammerbound/assets/wiki-backdrop.png";
 
 const achievements = await source("utils/global/achievement_manager.gd");
 const data = {

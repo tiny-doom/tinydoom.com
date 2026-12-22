@@ -46,10 +46,13 @@ export function assetPipeline({ game, assets, sources }) {
 		await copyFile(path.join(game, relative), target);
 		sources.set(relative, sha256);
 		const dimensions = relative.endsWith(".png") ? await loadImage(bytes) : null;
+		let provenance = "game-original";
+		if (relative.startsWith("assets/visual/skill_icons/")) provenance = "asset-pack";
+		if (replacement) provenance = "lara";
 		const record = {
 			src: `/wiki/hammerbound/assets/${destination}`, source: relative,
 			width: dimensions?.width ?? null, height: dimensions?.height ?? null, sha256,
-			provenance: replacement ? "lara" : relative.startsWith("assets/visual/skill_icons/") ? "asset-pack" : "game-original",
+			provenance,
 			commit: history?.latest ?? null,
 			reason: replacement ? "Lara's per-file replacement is newer than the AI-art evidence." : "No AI-generation evidence in the file history; native game or asset-pack artwork.",
 		};

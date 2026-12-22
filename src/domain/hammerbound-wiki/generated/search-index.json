@@ -730,26 +730,26 @@
   {
     "id": "metals/kingsbane",
     "title": "Kingsbane",
-    "summary": "A planned void-tier sword metal.",
+    "summary": "A high-value sword metal unlocked by Banesmithing.",
     "section": "Sword metals",
     "href": "/wiki/hammerbound/metals/kingsbane",
-    "keywords": "kingsbane kingsbane sword metals a planned void-tier sword metal. base hp 100 base value 3000 mechanics kingsbane’s distinct bump mechanic has not been finalized. its base hp and value are listed below. "
+    "keywords": "kingsbane kingsbane sword metals a high-value sword metal unlocked by banesmithing. base hp 100 base value 3000 mechanics kingsbane currently uses a stationary bump with the base hp and value listed below. follow your chosen hammer’s repair rules. "
   },
   {
     "id": "metals/nightsilver",
     "title": "Nightsilver",
-    "summary": "A planned void-tier sword metal with a moving bump.",
+    "summary": "A sword metal unlocked in the void skill tree.",
     "section": "Sword metals",
     "href": "/wiki/hammerbound/metals/nightsilver",
-    "keywords": "nightsilver nightsilver sword metals a planned void-tier sword metal with a moving bump. base hp 90 base value 6000 mechanics the planned bump ducks into the blade and reappears at another position with its remaining hp. this mechanic is not yet available. "
+    "keywords": "nightsilver nightsilver sword metals a sword metal unlocked in the void skill tree. base hp 90 base value 6000 mechanics nightsilver currently uses the standard stationary bump. its higher value rewards each completed repair; the hammer’s heat, rhythm or charge rules still apply. "
   },
   {
     "id": "metals/voidstone",
     "title": "Voidstone",
-    "summary": "A planned void-tier sword metal with a sequence of bumps.",
+    "summary": "A valuable sword metal unlocked deep in the void skill tree.",
     "section": "Sword metals",
     "href": "/wiki/hammerbound/metals/voidstone",
-    "keywords": "voidstone voidstone sword metals a planned void-tier sword metal with a sequence of bumps. base hp 120 base value 12000 mechanics the planned bumps appear one at a time in different positions. each finished bump reveals the next until the sword is repaired. this mechanic is not yet available. "
+    "keywords": "voidstone voidstone sword metals a valuable sword metal unlocked deep in the void skill tree. base hp 120 base value 12000 mechanics voidstone currently uses the standard stationary bump. unlocking it adds voidstone swords to the order pool and changes the forge’s ingot pile. "
   },
   {
     "id": "swords/shapes",
@@ -1197,6 +1197,6 @@
     "summary": "Sword orders draw their metal from a shared spawn pool that changes with upgrades.",
     "section": "Sword system",
     "href": "/wiki/hammerbound/swords/orders",
-    "keywords": "sword orders orders sword system sword orders draw their metal from a shared spawn pool that changes with upgrades.  mechanics smithing unlocks and orders upgrades advance the pool. later pools favor more valuable metals and eventually stop offering the cheapest ones. the table lists each pool’s relative weights. metal spawn pools level weights [[0,\"{\\\"0\\\":100}\"],[1,\"{\\\"0\\\":70,\\\"1\\\":30}\"],[2,\"{\\\"0\\\":50,\\\"1\\\":50}\"],[3,\"{\\\"0\\\":40,\\\"1\\\":60}\"],[4,\"{\\\"0\\\":30,\\\"1\\\":70}\"],[5,\"{\\\"0\\\":20,\\\"1\\\":45,\\\"2\\\":35}\"],[6,\"{\\\"0\\\":15,\\\"1\\\":35,\\\"2\\\":50}\"],[7,\"{\\\"0\\\":12,\\\"1\\\":28,\\\"2\\\":60}\"],[8,\"{\\\"0\\\":10,\\\"1\\\":20,\\\"2\\\":70}\"],[9,\"{\\\"0\\\":8,\\\"1\\\":17,\\\"2\\\":55,\\\"3\\\":20}\"],[10,\"{\\\"0\\\":5,\\\"1\\\":15,\\\"2\\\":50,\\\"3\\\":30}\"],[11,\"{\\\"0\\\":3,\\\"1\\\":15,\\\"2\\\":42,\\\"3\\\":40}\"],[12,\"{\\\"0\\\":0,\\\"1\\\":15,\\\"2\\\":30,\\\"3\\\":55}\"]]"
+    "keywords": "sword orders orders sword system sword orders draw their metal from a shared spawn pool that changes with upgrades.  mechanics smithing unlocks and orders upgrades advance the pool. later pools favor more valuable metals and eventually stop offering the cheapest ones. the table lists each pool’s relative weights. metal spawn pools level copper weight steel weight gold weight mithril weight [[0,100,0,0,0],[1,70,30,0,0],[2,50,50,0,0],[3,40,60,0,0],[4,30,70,0,0],[5,20,45,35,0],[6,15,35,50,0],[7,12,28,60,0],[8,10,20,70,0],[9,8,17,55,20],[10,5,15,50,30],[11,3,15,42,40],[12,0,15,30,55]]"
   }
 ]

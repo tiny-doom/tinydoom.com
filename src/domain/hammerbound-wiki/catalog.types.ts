@@ -1,5 +1,3 @@
-export type WikiVariant = "parchment" | "forge-wiki";
-
 export type WikiValue = string | number | boolean | null | WikiValue[] | { [key: string]: WikiValue };
 
 export interface WikiSource {

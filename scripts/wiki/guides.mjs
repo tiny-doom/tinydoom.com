@@ -30,9 +30,9 @@ const METALS = {
 	steel: ["An armored sword metal. Chip away the armor before repairing the bump.", "Every legal armor hit removes a chip regardless of charge. Armor chips do no repair damage. Crescendo still needs the correct beat and mouse button; heat-gated hammers can chip at any heat. Once the armor breaks, repair the exposed bump normally."],
 	gold: ["A springy sword metal. A finished bump can spring back to full height.", "After a finishing hit, the bump may pause and spring back up. Wait for the animation, then repair it again. Each spring-back lowers the chance of another one. Extra clicks during the animation do not skip it."],
 	mithril: ["A sword metal with linked seesaw bumps. Lowering one raises the other.", "Alternate between the raised bumps. Repeatedly hitting the same side raises its partner without finishing the sword. A finishing hit clears both when the partner is low enough. Hex’s repair spells finish the whole sword."],
-	kingsbane: ["A planned void-tier sword metal.", "Kingsbane’s distinct bump mechanic has not been finalized. Its base HP and value are listed below."],
-	nightsilver: ["A planned void-tier sword metal with a moving bump.", "The planned bump ducks into the blade and reappears at another position with its remaining HP. This mechanic is not yet available."],
-	voidstone: ["A planned void-tier sword metal with a sequence of bumps.", "The planned bumps appear one at a time in different positions. Each finished bump reveals the next until the sword is repaired. This mechanic is not yet available."],
+	kingsbane: ["A high-value sword metal unlocked by Banesmithing.", "Kingsbane currently uses a stationary bump with the base HP and value listed below. Follow your chosen hammer’s repair rules."],
+	nightsilver: ["A sword metal unlocked in the void skill tree.", "Nightsilver currently uses the standard stationary bump. Its higher value rewards each completed repair; the hammer’s heat, rhythm or charge rules still apply."],
+	voidstone: ["A valuable sword metal unlocked deep in the void skill tree.", "Voidstone currently uses the standard stationary bump. Unlocking it adds Voidstone swords to the order pool and changes the forge’s ingot pile."],
 };
 
 const FOOD = {
@@ -89,7 +89,7 @@ export async function addPlayerGuides(pages, source) {
 			file = "docs/cooking.md";
 		} else if (SYSTEMS[page.id]) {
 			[page.summary, ...guide] = SYSTEMS[page.id];
-			file = page.section === "currency" ? "docs/currency.md" : page.section === "swords" ? "mechanics/forge/sword/sword.gd" : "docs/streak-and-stamina.md";
+			file = { currency: "docs/currency.md", swords: "mechanics/forge/sword/sword.gd", "streak-and-stamina": "docs/streak-and-stamina.md" }[page.section];
 		} else if (page.section === "smashing") {
 			page.summary = SMASHABLES[page.slug];
 			guide = ["Aim at the object and strike. Every hit knocks it along the anvil; pump the bellows from the side to push it back toward the middle. An object that falls off the edge is lost. Its weight changes how far hits and gusts move it.", "The payout scales with the value of your best unlocked sword metal, the object’s payout scale and your upgrades. Loot-filled objects also release a visible shower of marbles."];

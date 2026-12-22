@@ -8409,7 +8409,7 @@
           "unit": "s",
           "sources": [
             {
-              "file": "mechanics/forge/hammers/hex/hex_hammer.gd",
+              "file": "mechanics/forge/hammers/hex/hex.tscn",
               "symbol": "cursor_travel_time"
             }
           ]
@@ -8419,7 +8419,7 @@
           "value": 0.18,
           "sources": [
             {
-              "file": "mechanics/forge/hammers/hex/hex_hammer.gd",
+              "file": "mechanics/forge/hammers/hex/hex.tscn",
               "symbol": "zone_min_width"
             }
           ]
@@ -8429,7 +8429,7 @@
           "value": 0.35,
           "sources": [
             {
-              "file": "mechanics/forge/hammers/hex/hex_hammer.gd",
+              "file": "mechanics/forge/hammers/hex/hex.tscn",
               "symbol": "magic_offer_chance"
             }
           ]
@@ -8439,7 +8439,7 @@
           "value": 0.65,
           "sources": [
             {
-              "file": "mechanics/forge/hammers/hex/hex_hammer.gd",
+              "file": "mechanics/forge/hammers/hex/hex.tscn",
               "symbol": "magic_second_offer_chance"
             }
           ]
@@ -8449,7 +8449,7 @@
           "value": 0.2,
           "sources": [
             {
-              "file": "mechanics/forge/hammers/hex/hex_hammer.gd",
+              "file": "mechanics/forge/hammers/hex/hex.tscn",
               "symbol": "double_magic_chance"
             }
           ]
@@ -8460,7 +8460,7 @@
           "unit": "s",
           "sources": [
             {
-              "file": "mechanics/forge/hammers/hex/hex_hammer.gd",
+              "file": "mechanics/forge/hammers/hex/hex.tscn",
               "symbol": "cast_time"
             }
           ]
@@ -8471,7 +8471,7 @@
           "unit": "×",
           "sources": [
             {
-              "file": "mechanics/forge/hammers/hex/hex_hammer.gd",
+              "file": "mechanics/forge/hammers/hex/hex.tscn",
               "symbol": "normal_damage"
             }
           ]
@@ -8827,7 +8827,21 @@
       "title": "Copper",
       "summary": "The starting sword metal. Repair its single stationary bump.",
       "status": "available",
-      "icon": null,
+      "icon": {
+        "src": "/wiki/hammerbound/assets/ingots_copper.png",
+        "source": "assets/visual/skill_icons/normal/small/ingots/ingots_copper.png",
+        "width": 32,
+        "height": 32,
+        "sha256": "be34a2c673efc0a1f6264e665427e528e87c46b271e9f2b1ca8e2103cd8fc3a0",
+        "provenance": "asset-pack",
+        "commit": {
+          "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
+          "author": "Lemonsaurus",
+          "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
+          "order": 49
+        },
+        "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+      },
       "facts": [
         {
           "label": "Base HP",
@@ -8858,6 +8872,10 @@
           "file": "mechanics/forge/sword/sword.gd"
         },
         {
+          "file": "levels/forge.gd",
+          "symbol": "SWORD_SCENES"
+        },
+        {
           "file": "docs/metals.md",
           "symbol": "Copper"
         }
@@ -8884,7 +8902,21 @@
       "title": "Steel",
       "summary": "An armored sword metal. Chip away the armor before repairing the bump.",
       "status": "available",
-      "icon": null,
+      "icon": {
+        "src": "/wiki/hammerbound/assets/ingot_steel.png",
+        "source": "assets/visual/skill_icons/normal/large/ingots/ingot_steel.png",
+        "width": 48,
+        "height": 48,
+        "sha256": "98211159ac7c96f4fba0e539f427cccb45a993d4f2170f6fe15df73a2f57eae2",
+        "provenance": "asset-pack",
+        "commit": {
+          "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
+          "author": "Lemonsaurus",
+          "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
+          "order": 49
+        },
+        "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+      },
       "facts": [
         {
           "label": "Base HP",
@@ -8919,10 +8951,19 @@
         }
       ],
       "tables": [],
-      "relations": [],
+      "relations": [
+        {
+          "id": "skills/steelsmithing",
+          "kind": "unlocked-by"
+        }
+      ],
       "sources": [
         {
           "file": "mechanics/forge/sword/sword.gd"
+        },
+        {
+          "file": "levels/forge.gd",
+          "symbol": "SWORD_SCENES"
         },
         {
           "file": "docs/metals.md",
@@ -8951,7 +8992,21 @@
       "title": "Gold",
       "summary": "A springy sword metal. A finished bump can spring back to full height.",
       "status": "available",
-      "icon": null,
+      "icon": {
+        "src": "/wiki/hammerbound/assets/ingot_gold.png",
+        "source": "assets/visual/skill_icons/normal/large/ingots/ingot_gold.png",
+        "width": 48,
+        "height": 48,
+        "sha256": "7de06a613d99d28598376b5e14a00918e92b7dc9d7252b46d8169bc08221a82e",
+        "provenance": "asset-pack",
+        "commit": {
+          "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
+          "author": "Lemonsaurus",
+          "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
+          "order": 49
+        },
+        "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+      },
       "facts": [
         {
           "label": "Base HP",
@@ -8982,7 +9037,7 @@
           ],
           "sources": [
             {
-              "file": "mechanics/forge/sword/gold_sword.gd",
+              "file": "mechanics/forge/sword/gold_sword.tscn",
               "symbol": "rubber_bounceback_chances"
             }
           ]
@@ -8993,17 +9048,26 @@
           "unit": "s",
           "sources": [
             {
-              "file": "mechanics/forge/sword/gold_sword.gd",
+              "file": "mechanics/forge/sword/gold_sword.tscn",
               "symbol": "rubber_bounceback_pause"
             }
           ]
         }
       ],
       "tables": [],
-      "relations": [],
+      "relations": [
+        {
+          "id": "skills/goldsmithing",
+          "kind": "unlocked-by"
+        }
+      ],
       "sources": [
         {
           "file": "mechanics/forge/sword/sword.gd"
+        },
+        {
+          "file": "levels/forge.gd",
+          "symbol": "SWORD_SCENES"
         },
         {
           "file": "docs/metals.md",
@@ -9032,7 +9096,21 @@
       "title": "Mithril",
       "summary": "A sword metal with linked seesaw bumps. Lowering one raises the other.",
       "status": "available",
-      "icon": null,
+      "icon": {
+        "src": "/wiki/hammerbound/assets/ingot_mithril.png",
+        "source": "assets/visual/skill_icons/normal/large/ingots/ingot_mithril.png",
+        "width": 48,
+        "height": 48,
+        "sha256": "fb70477089d9d2f8864c65f6afb0d4f96045317f2422ae91da6859c8e53492c2",
+        "provenance": "asset-pack",
+        "commit": {
+          "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+          "author": "Lemonsaurus",
+          "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+          "order": 100
+        },
+        "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+      },
       "facts": [
         {
           "label": "Base HP",
@@ -9077,10 +9155,19 @@
         }
       ],
       "tables": [],
-      "relations": [],
+      "relations": [
+        {
+          "id": "skills/mithrilsmithing",
+          "kind": "unlocked-by"
+        }
+      ],
       "sources": [
         {
           "file": "mechanics/forge/sword/sword.gd"
+        },
+        {
+          "file": "levels/forge.gd",
+          "symbol": "SWORD_SCENES"
         },
         {
           "file": "docs/metals.md",
@@ -9107,9 +9194,23 @@
       "slug": "kingsbane",
       "href": "/wiki/hammerbound/metals/kingsbane",
       "title": "Kingsbane",
-      "summary": "A planned void-tier sword metal.",
-      "status": "planned",
-      "icon": null,
+      "summary": "A high-value sword metal unlocked by Banesmithing.",
+      "status": "available",
+      "icon": {
+        "src": "/wiki/hammerbound/assets/game/skill_icons/void/large/ingots/ingot_kingsbane.png",
+        "source": "assets/visual/skill_icons/void/large/ingots/ingot_kingsbane.png",
+        "width": 48,
+        "height": 48,
+        "sha256": "518e8ad5128d6ffd1a6dfd0c170c8dbf926c265d0d7c28036f2a39b3c9827676",
+        "provenance": "asset-pack",
+        "commit": {
+          "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+          "author": "Lemonsaurus",
+          "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+          "order": 100
+        },
+        "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+      },
       "facts": [
         {
           "label": "Base HP",
@@ -9134,10 +9235,19 @@
         }
       ],
       "tables": [],
-      "relations": [],
+      "relations": [
+        {
+          "id": "skills/banesmithing",
+          "kind": "unlocked-by"
+        }
+      ],
       "sources": [
         {
           "file": "mechanics/forge/sword/sword.gd"
+        },
+        {
+          "file": "levels/forge.gd",
+          "symbol": "SWORD_SCENES"
         },
         {
           "file": "docs/metals.md",
@@ -9148,7 +9258,7 @@
         {
           "title": "Mechanics",
           "paragraphs": [
-            "Kingsbane’s distinct bump mechanic has not been finalized. Its base HP and value are listed below."
+            "Kingsbane currently uses a stationary bump with the base HP and value listed below. Follow your chosen hammer’s repair rules."
           ],
           "sources": [
             {
@@ -9164,9 +9274,23 @@
       "slug": "nightsilver",
       "href": "/wiki/hammerbound/metals/nightsilver",
       "title": "Nightsilver",
-      "summary": "A planned void-tier sword metal with a moving bump.",
-      "status": "planned",
-      "icon": null,
+      "summary": "A sword metal unlocked in the void skill tree.",
+      "status": "available",
+      "icon": {
+        "src": "/wiki/hammerbound/assets/game/skill_icons/void/large/ingots/ingot_nightsilver.png",
+        "source": "assets/visual/skill_icons/void/large/ingots/ingot_nightsilver.png",
+        "width": 48,
+        "height": 48,
+        "sha256": "e798ca7f0332a868b5981ebb2a229facf70c305c89b9544c59b1ff530d4b3c4e",
+        "provenance": "asset-pack",
+        "commit": {
+          "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
+          "author": "Lemonsaurus",
+          "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
+          "order": 11
+        },
+        "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+      },
       "facts": [
         {
           "label": "Base HP",
@@ -9191,10 +9315,19 @@
         }
       ],
       "tables": [],
-      "relations": [],
+      "relations": [
+        {
+          "id": "void-skills/nightsilversmithing",
+          "kind": "unlocked-by"
+        }
+      ],
       "sources": [
         {
           "file": "mechanics/forge/sword/sword.gd"
+        },
+        {
+          "file": "levels/forge.gd",
+          "symbol": "SWORD_SCENES"
         },
         {
           "file": "docs/metals.md",
@@ -9205,7 +9338,7 @@
         {
           "title": "Mechanics",
           "paragraphs": [
-            "The planned bump ducks into the blade and reappears at another position with its remaining HP. This mechanic is not yet available."
+            "Nightsilver currently uses the standard stationary bump. Its higher value rewards each completed repair; the hammer’s heat, rhythm or charge rules still apply."
           ],
           "sources": [
             {
@@ -9221,9 +9354,23 @@
       "slug": "voidstone",
       "href": "/wiki/hammerbound/metals/voidstone",
       "title": "Voidstone",
-      "summary": "A planned void-tier sword metal with a sequence of bumps.",
-      "status": "planned",
-      "icon": null,
+      "summary": "A valuable sword metal unlocked deep in the void skill tree.",
+      "status": "available",
+      "icon": {
+        "src": "/wiki/hammerbound/assets/game/skill_icons/void/large/ingots/ingot_void.png",
+        "source": "assets/visual/skill_icons/void/large/ingots/ingot_void.png",
+        "width": 48,
+        "height": 48,
+        "sha256": "989e30455d0f59453ffbded53fb6ddbf9db81ea633b6314495455e93ebbfbb23",
+        "provenance": "asset-pack",
+        "commit": {
+          "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+          "author": "Lemonsaurus",
+          "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+          "order": 100
+        },
+        "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+      },
       "facts": [
         {
           "label": "Base HP",
@@ -9248,10 +9395,19 @@
         }
       ],
       "tables": [],
-      "relations": [],
+      "relations": [
+        {
+          "id": "void-skills/voidstonesmithing",
+          "kind": "unlocked-by"
+        }
+      ],
       "sources": [
         {
           "file": "mechanics/forge/sword/sword.gd"
+        },
+        {
+          "file": "levels/forge.gd",
+          "symbol": "SWORD_SCENES"
         },
         {
           "file": "docs/metals.md",
@@ -9262,7 +9418,7 @@
         {
           "title": "Mechanics",
           "paragraphs": [
-            "The planned bumps appear one at a time in different positions. Each finished bump reveals the next until the sword is repaired. This mechanic is not yet available."
+            "Voidstone currently uses the standard stationary bump. Unlocking it adds Voidstone swords to the order pool and changes the forge’s ingot pile."
           ],
           "sources": [
             {
@@ -12098,7 +12254,7 @@
           "unit": "×",
           "sources": [
             {
-              "file": "mechanics/forge/streak_manager.gd",
+              "file": "mechanics/forge/streak_manager.tscn",
               "symbol": "exhaustion_time_scale"
             }
           ]
@@ -12109,7 +12265,7 @@
           "unit": "s",
           "sources": [
             {
-              "file": "mechanics/forge/streak_manager.gd",
+              "file": "mechanics/forge/streak_manager.tscn",
               "symbol": "exhaustion_fade_in_duration"
             }
           ]
@@ -12131,6 +12287,9 @@
       "sources": [
         {
           "file": "mechanics/forge/streak_manager.gd"
+        },
+        {
+          "file": "mechanics/forge/streak_manager.tscn"
         },
         {
           "file": "docs/streak-and-stamina.md"
@@ -13711,60 +13870,102 @@
           "title": "Metal spawn pools",
           "columns": [
             "Level",
-            "Weights"
+            "Copper weight",
+            "Steel weight",
+            "Gold weight",
+            "Mithril weight"
           ],
           "rows": [
             [
               0,
-              "{\"0\":100}"
+              100,
+              0,
+              0,
+              0
             ],
             [
               1,
-              "{\"0\":70,\"1\":30}"
+              70,
+              30,
+              0,
+              0
             ],
             [
               2,
-              "{\"0\":50,\"1\":50}"
+              50,
+              50,
+              0,
+              0
             ],
             [
               3,
-              "{\"0\":40,\"1\":60}"
+              40,
+              60,
+              0,
+              0
             ],
             [
               4,
-              "{\"0\":30,\"1\":70}"
+              30,
+              70,
+              0,
+              0
             ],
             [
               5,
-              "{\"0\":20,\"1\":45,\"2\":35}"
+              20,
+              45,
+              35,
+              0
             ],
             [
               6,
-              "{\"0\":15,\"1\":35,\"2\":50}"
+              15,
+              35,
+              50,
+              0
             ],
             [
               7,
-              "{\"0\":12,\"1\":28,\"2\":60}"
+              12,
+              28,
+              60,
+              0
             ],
             [
               8,
-              "{\"0\":10,\"1\":20,\"2\":70}"
+              10,
+              20,
+              70,
+              0
             ],
             [
               9,
-              "{\"0\":8,\"1\":17,\"2\":55,\"3\":20}"
+              8,
+              17,
+              55,
+              20
             ],
             [
               10,
-              "{\"0\":5,\"1\":15,\"2\":50,\"3\":30}"
+              5,
+              15,
+              50,
+              30
             ],
             [
               11,
-              "{\"0\":3,\"1\":15,\"2\":42,\"3\":40}"
+              3,
+              15,
+              42,
+              40
             ],
             [
               12,
-              "{\"0\":0,\"1\":15,\"2\":30,\"3\":55}"
+              0,
+              15,
+              30,
+              55
             ]
           ],
           "sources": [
@@ -13824,21 +14025,6 @@
     "assets/visual/skill_icons/normal/small/hammer/hammer_mithril.png": "56140ea2ac0097c7ace08c44a596c5be4c98e16d290f6d537c8b4f96331ac44d",
     "assets/visual/skill_icons/void/small/hammer/hammer_crescendo_remembered.png": "5f4033adc30a342c3b2fdf337af05f02cc1286af705b38dfc9c61d3e6039f39b",
     "assets/visual/ui/marbles_round_small.png": "b3a6f8bf2665119a5943e02085154639e2e207c488d31a8ed99e73c81a0b51da",
-    "assets/visual/forge/wall.png": "74eeafae902ebdf584a8dd3b7064a61f4494eee8e455a6beba51a0f639261ef2",
-    "assets/visual/forge/anvil.png": "18b27dd06bfb0c6a26ea4d6bcd41d0edbf43b79d6dd9489daf24bac8a3aa4925",
-    "assets/visual/forge/floor.png": "c0480f597aed62f922e667e880d698746705baa9ca6f0293f1275a867e81281b",
-    "assets/visual/forge/furnace.png": "e7cc2c9c69c2e11427e7da9e4a88ba050fa244f91ec16021daf1e07c4f6a0001",
-    "assets/visual/forge/furnace_flames.png": "455c52a6f57f44ce96f2266f41567cfb93e1946c29822f248f187a816e98cd61",
-    "assets/visual/forge/ingots.png": "eb7b6090ba50fddf97541d7091f312ef2e01425694be07664bc6bcd33d0f553b",
-    "assets/visual/forge/shadows.png": "f38c4a50c5e9116b7bc565b020c3a7499058b82f4abb60ccb965661767c017b1",
-    "assets/visual/forge/log.png": "c4c5eda658c9e8be5d3ea54baf0d562352a2cbfb584690de6054a89d1ddd2acb",
-    "assets/visual/skill_tree/bg_normal.png": "e2f215f278174dcaf7f9f1eb1087120c3100a86929a1fba19b626abc0400a189",
-    "assets/visual/skill_tree/sparkles_dark_bg.png": "2401c1b55014dfe7dea9406f6288442c374c70fbbe64bcad7d79ba634b0b8ac8",
-    "assets/visual/skill_tree/glyphs/glyph_big_1.png": "79d614216286485098733d842feb1213a96d8fea0b93559ab58ea457f5302961",
-    "assets/visual/skill_tree/glyphs/glyph01.png": "deec8de58eb421b0041aed315af45a32003a807c286a1ee826370989df78081f",
-    "assets/visual/skill_icons/normal/small/frames/frame_iron.png": "5906683986d8d2b2a08a32eb1f4a6a3140d573c7302e5caa7018c88fc5ea5c9c",
-    "assets/visual/ui/sheet_notes_scrolling.png": "9c33aa757b8d32617e5142a541d125abebfe864b7b7702b43451ce42c6edd233",
-    "assets/visual/ui/sheet_notes_top.png": "256705796500ceab434826ff5ebb9a58c11cb4874f43815ccdbbdd2ceff4dbc8",
     "assets/visual/ui/notes_charcoal.png": "29680ade28c75ce8f40ea1dbdbc6150d54578ad43334dbba9332190c77dc95b2",
     "assets/visual/hammer/hammer_heads.png": "125d0d2f25b3a620ba9fd024b2b0a0f0960c15fd863997d395027d451d4d714a",
     "assets/visual/hammer/hammer_handle.png": "a45785d0f239e03e6ccba7ba6ff8791e333b33236abf803ace062890697bf9f7",
@@ -13846,10 +14032,6 @@
     "mechanics/forge/hammers/hammer.tscn": "c8b30cb95d285e768060a7474a7d9734b486426a4fd2cea84c814dfc988dec84",
     "mechanics/forge/hammers/crescendo/crescendo.tscn": "5ea050dd9ba79ec082e951f336d532dabb6cf521892985dce17c9fe74d8dfa96",
     "mechanics/currency/pebble.tscn": "0fd26bae7a44b4630fce3cbc92c51a3c7e24a4526cafdbbfcd2d4f28ea82c49d",
-    "levels/forge.tscn": "b44d91868cc982ec734753dd4c694ef5a0d6e03818bd02c0552cc72033c18c5f",
-    "mechanics/forge/furnace.tscn": "a3c18a92b4cbcddf2cc201c61e4fb1464bf1e76ccb2c4b80af30b9c58a94af2d",
-    "mechanics/forge/anvil.tscn": "917112eff9ccf2d0c403826799277b735f2bf8c63877b1d8874764c5b67f2841",
-    "mechanics/forge/ingots.tscn": "5bc80aff46a0b7f4f029e8805ab0cf1f8ea22e1d99af65785216a0a30378e164",
     "utils/global/achievement_manager.gd": "8e94e92668352c45cb402bf0b4224fec354efa322e939c02bd197b231f0a4e27",
     "mechanics/upgrade_tree/upgrade_node.gd": "584d90cbebc3e632c2cec27c7a418909d4814e2a2d520568084c8b021f2ac695",
     "assets/visual/skill_icons/normal/small/earnings/coin_copper.png": "f1ee44d1128c3dc1e7aa01acf226c5a79d82cafae7ecc7e57d831d34e96b89b0",
@@ -13924,13 +14106,18 @@
     "mechanics/forge/hammers/pennyroyal/pennyroyal.gd": "40e760de3592ab474fb3a88f0a4324ed9c263770d3d531ce457c1fd566eaf3b6",
     "mechanics/forge/hammers/wildfire/wildfire.gd": "82c4049e4f2d11b0b5c8b19252d72f6c10d2a462229a053267b195a96c1d4d90",
     "mechanics/forge/hammers/hex/hex.gd": "03ac18224e04550ae6b712be3392676b653e8025679d85f2ef562f25104bbaf1",
+    "mechanics/forge/hammers/hex/hex.tscn": "ea7a4073d5f0d062ccc3f9d9c0ff0556d01f305d6eb63a345f223c1e97e5f90e",
     "mechanics/forge/hammers/hex/hex_hammer.gd": "9723ccdb217518a071a0ef229f2c4479b9363aec19ba0088cf15a9f595b999e7",
     "mechanics/forge/hammers/coup_de_grace/coup_de_grace.gd": "b417b146e1e8a4a56015f694f49159175557376cbb2a41a33dafadc765a38d68",
     "mechanics/forge/hammers/singularity/singularity.gd": "38cd3004d50460e897b18f6a7f6718b86b3d83492a5359f52ec6f015c07b926e",
     "mechanics/forge/sword/sword.gd": "c5b3e0cfe6890b8ec77e22a3fb1cf3b6d0dcfd13190fc08968e6f8a664de90e2",
     "utils/global/game_state_manager.gd": "d44069004db64dc36081a7b0f4ea331059c2a280b3c9187bfa36db26e8a70385",
+    "levels/forge.gd": "9c8a445471c12972c3b2c0fa888fcf964f38faa6b00c560f4a2182c9736e1b99",
+    "mechanics/forge/sword/steel_sword.tscn": "c3af810ee4cbc3fa6291ccc3c4ce291b7b08dd9fa3d5f63cdbe5522d525e2e55",
     "mechanics/forge/sword/steel_sword.gd": "c921d0d93938ba749df92bef9cf8d31e853c7fba7dd38e1a3667948a1ba57f67",
+    "mechanics/forge/sword/gold_sword.tscn": "51df8647c99524c5b22fb07b5bea21a5108f1d80e1dbe28de30f718a6712df48",
     "mechanics/forge/sword/gold_sword.gd": "c7d1f0fbc005d9634e13e405ce5605c6b9e42b9e1b705f36050f09fffe20d447",
+    "mechanics/forge/sword/mithril_sword.tscn": "900332701dd642f11a61106b163a74c0233bec41853231498632cce4fcdfcd14",
     "mechanics/forge/sword/mithril_sword.gd": "0c4f74535d5bf44f97a489dbaceae75565197cc0734b46ce391986d8923f359a",
     "mechanics/forge/cooking/food_order.gd": "7f10b18b4b59104c700a719c19cfccde72f5b78e4e5308281b5346ffb81607d3",
     "mechanics/forge/cooking/steak.gd": "d41725232a5e60df32535d98c52ae591498ae0ad3bfda7ea9fc2f69333579a77",
@@ -13959,6 +14146,7 @@
     "assets/visual/smashables/watermelon.png": "3b0397ea27e0b543aa9bae5a098d992e63b1e3c546c996e0402e57a8c2d697c7",
     "assets/visual/smashables/rubber_duck.png": "4e501a12bb63fb11ade616935903625c063c07eae9d43a08b0831a0cf42c2aed",
     "mechanics/forge/streak_manager.gd": "f018433aad0ecb521fbebfd3c3365dbd05a97744c37da5a83739d31b64164354",
+    "mechanics/forge/streak_manager.tscn": "cafb510e4ab03b4f1ab3c94168b81887924c850844e10818ce42628b40f8f894",
     "mechanics/currency/marbles_container.gd": "a46532618e3fc2fbda98f221a7460d432aaa6caa82c97fd1147120fad834d613",
     "tools/steam/achievements.md": "211acb08cae721a44e6bb9a7f6ac6f3b46f29e9871b18ce6de7d5f2e341dc76d",
     "docs/cooking.md": "c5b801414f6e6f682b33ccd971dc4b1190c9851bb63fd13f0b5180e430e9a5f3",

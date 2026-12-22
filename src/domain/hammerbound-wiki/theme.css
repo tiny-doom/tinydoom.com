@@ -20,10 +20,8 @@
 	--frame: url("/wiki/hammerbound/assets/skilltree_tooltip_frame.png");
 	--ink: var(--hb-p10);
 	--paper: color-mix(in srgb, var(--hb-p28) 28%, var(--hb-p21));
-	--outside: var(--hb-p16);
 	--bar: var(--hb-p16);
 	--bar-ink: var(--hb-p28);
-	--backdrop-tint: color-mix(in srgb, var(--hb-p28) 12%, transparent);
 	--link: var(--hb-p24);
 	--muted: var(--hb-p39);
 	--line: var(--hb-p41);
@@ -31,7 +29,7 @@
 	--table-row: color-mix(in srgb, var(--hb-p28) 12%, var(--paper));
 	min-height: 100vh;
 	color: var(--ink);
-	background: var(--outside);
+	background: transparent;
 	font: 14px/1.65 Arial, Helvetica, sans-serif;
 }
 
@@ -45,7 +43,8 @@
 .hammerbound-wiki section { scroll-margin-top: 20px; }
 .game-card { position: relative; border: 21px solid transparent; border-image: var(--frame) 21 fill / 21px / 0 stretch; color: var(--hb-p10); font-family: var(--font-game); image-rendering: pixelated; }
 .wiki-classic { position: relative; isolation: isolate; }
-.wiki-classic::before { content: ""; position: fixed; inset: 0; z-index: -1; background: linear-gradient(var(--backdrop-tint), var(--backdrop-tint)), url("/wiki/hammerbound/assets/wiki-backdrop.png") center top / 1440px 1080px repeat-x; background-color: var(--outside); image-rendering: pixelated; pointer-events: none; }
+.hammerbound-wiki-site { position: relative; isolation: isolate; min-height: 100vh; background: linear-gradient(180deg, #2d1948 0%, #0b2865 100%); }
+.classic-wiki-backdrop { position: fixed; inset: 0; z-index: -1; }
 .game-card > * { position: relative; z-index: 1; }
 .classic-header { position: relative; max-width: 1440px; margin: auto; height: 138px; padding: 0 28px; display: grid; grid-template-columns: 280px minmax(0, 1fr) auto; gap: 28px; align-items: center; }
 .classic-logo { display: flex; align-items: center; gap: 14px; text-decoration: none !important; }
@@ -129,6 +128,7 @@
 .classic-navbox-more { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 17px; padding: 10px 12px; font-size: 12px; }
 .classic-categories { display: flex; align-items: center; gap: 8px; font-size: 12px; border: 1px solid var(--line); background: var(--table-row); padding: 7px 11px; margin-top: 24px; }
 .classic-footer { display: flex; gap: 20px; max-width: 1440px; padding: 18px 28px 28px 232px; margin: auto; font-size: 11px; }
+.classic-footer a { color: var(--hb-p28); }
 .classic-directory-items { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; padding: 2px 0 10px; }
 .classic-catalog-image { display: flex; align-items: center; justify-content: center; padding: 14px 0; }
 .classic-sprite { display: inline-block; overflow: hidden; position: relative; vertical-align: middle; flex-shrink: 0; }
@@ -141,15 +141,6 @@
 .classic-search-results h2 { margin: 0; font: 24px var(--font-heading); }
 .classic-search-results small { display: block; color: var(--muted); margin: 2px 0 5px; }
 .classic-sources code { overflow-wrap: anywhere; }
-
-.classic-forge-wiki { --ink: var(--hb-p21); --paper: color-mix(in srgb, var(--hb-p8) 36%, var(--hb-p10)); --outside: var(--hb-p10); --link: var(--hb-p38); --muted: var(--hb-p15); --line: var(--hb-p12); --table-head: color-mix(in srgb, var(--hb-p12) 42%, var(--paper)); --table-row: color-mix(in srgb, var(--hb-p8) 20%, var(--paper)); }
-.classic-forge-wiki { --bar: var(--hb-p36); --bar-ink: var(--hb-p28); --backdrop-tint: color-mix(in srgb, var(--hb-p10) 20%, transparent); }
-.classic-forge-wiki .classic-logo > span { color: var(--hb-p38); }
-.classic-forge-wiki .classic-search { border-color: var(--hb-p12); }
-.classic-forge-wiki .classic-infobox { --link: var(--hb-p24); }
-.classic-forge-wiki .classic-sidebar .current { color: var(--hb-p38); }
-.classic-forge-wiki .classic-rhythm-legend, .classic-forge-wiki .classic-note small { color: var(--hb-p15); }
-.classic-forge-wiki .classic-note-staff::before { background: repeating-linear-gradient(to bottom, transparent 0 8px, var(--hb-p15) 8px 9px); }
 
 @media (hover: hover) and (pointer: fine) {
 	.classic-item-wrap:hover .classic-tooltip, .classic-item-wrap:focus-within .classic-tooltip { display: block; }

@@ -8,7 +8,7 @@ const publisher = { "@type": "Organization", name: "Tiny Doom", url: site };
 export const wikiDescription = "Hammers, sword metals, skill trees, cooking, blacksmashing and achievements in Hammerbound.";
 
 export function wikiMetadata(title: string, description: string, href: string): Metadata {
-	const fullTitle = `${title} | Hammerbound Wiki`;
+	const fullTitle = title === "Wiki" ? "Hammerbound Wiki" : `${title} | Hammerbound Wiki`;
 	const url = `${site}${href}`;
 	return {
 		title: fullTitle,

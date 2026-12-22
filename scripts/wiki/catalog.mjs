@@ -44,7 +44,7 @@ export async function generateCatalog({ source, images, revision, crescendo }) {
 		pages.push(page);
 		return page;
 	};
-	const factsFrom = (text, file, names, overrides = {}) => names.map(([symbol, name, unit]) => fact(name, overrides[symbol] ?? value(text, symbol), file, symbol, unit));
+	const factsFrom = (text, file, names, overrides = {}, sceneFile) => names.map(([symbol, name, unit]) => fact(name, overrides[symbol] ?? value(text, symbol), symbol in overrides ? sceneFile : file, symbol, unit));
 
 	const nodeScriptFile = "mechanics/upgrade_tree/upgrade_node.gd";
 	const nodeDefaults = declarations(await source(nodeScriptFile));
@@ -58,8 +58,11 @@ export async function generateCatalog({ source, images, revision, crescendo }) {
 		for (const entry of nodes) {
 			const node = { ...nodeDefaults, ...entry.properties };
 			const key = slug(node.upgrade_id);
+			let status = "available";
+			if (node.coming_soon) status = "coming-soon";
+			if (node.planned) status = "planned";
 			const page = add(section, key, node.title, node.description, {
-				status: node.planned ? "planned" : node.coming_soon ? "coming-soon" : "available",
+				status,
 				facts: [fact("Cost", node.cost, file, node.upgrade_id, node.void_upgrade ? "voidstars" : "marbles"), fact("Maximum points", node.max_points, entry.properties.max_points === undefined ? nodeScriptFile : file, "max_points"), fact("Starts unlocked", node.starts_unlocked, file, node.upgrade_id), fact("Demo locked", node.demo_locked, file, node.upgrade_id)],
 				upgrade: { id: node.upgrade_id, points: node.max_points, cost: node.cost, currency: node.void_upgrade ? "voidstars" : "marbles", amplifiedDescription: node.amplified_description, position: node.position, group: entry.parent.split("/").at(-1), requiresCompletion: node.unlock_requires_completion },
 				sources: [{ file, line: entry.line }, ...sourceRefs(nodeScriptFile)],
@@ -115,7 +118,9 @@ export async function generateCatalog({ source, images, revision, crescendo }) {
 			page.facts.push(...factsFrom(text, file, [["ZONE2_AT", "Middle heat starts"], ["ZONE3_AT", "Hot pocket starts"], ["MELT_AT", "Meltdown heat"], ["HEAT_PER_STRIKE", "Heat per strike"], ["PASSIVE_RISE", "Passive heat gain", "/s"], ["BELLOWS_COOL", "Bellows cooling"], ["DMG_ZONE2", "Middle damage", "×"], ["DMG_ZONE3", "Hot pocket damage", "×"], ["DMG_ZONE3_PLUS", "Amplified hot pocket damage", "×"]]));
 		} else if (key === "hex") {
 			const hammerFile = "mechanics/forge/hammers/hex/hex_hammer.gd";
-			page.facts.push(...factsFrom(await source(hammerFile), hammerFile, [["cursor_travel_time", "Cursor travel time", "s"], ["zone_min_width", "Minimum zone width"], ["magic_offer_chance", "First magic offer chance"], ["magic_second_offer_chance", "Second magic offer chance"], ["double_magic_chance", "Double magic chance"], ["cast_time", "Cast time", "s"], ["normal_damage", "Normal tap damage", "×"]]));
+			const sceneFile = "mechanics/forge/hammers/hex/hex.tscn";
+			const properties = sceneNodes(await source(sceneFile))[0].properties;
+			page.facts.push(...factsFrom(await source(hammerFile), hammerFile, [["cursor_travel_time", "Cursor travel time", "s"], ["zone_min_width", "Minimum zone width"], ["magic_offer_chance", "First magic offer chance"], ["magic_second_offer_chance", "Second magic offer chance"], ["double_magic_chance", "Double magic chance"], ["cast_time", "Cast time", "s"], ["normal_damage", "Normal tap damage", "×"]], properties, sceneFile));
 		} else if (key === "coup_de_grace") {
 			const numbers = functionBody(text, "damage_multiplier").match(/return ([\d.]+) if[\s\S]* else ([\d.]+)/);
 			page.facts.push(fact("Damage multiplier", Number(numbers[2]), file, "damage_multiplier", "×"), fact("Amplified damage multiplier", Number(numbers[1]), file, "damage_multiplier", "×"));
@@ -132,23 +137,29 @@ export async function generateCatalog({ source, images, revision, crescendo }) {
 	const metalValues = value(sword, "METAL_VALUES");
 	const stateFile = "utils/global/game_state_manager.gd";
 	const state = await source(stateFile);
-	const metalDocs = await source("docs/metals.md");
-	const metalRows = markdownRows(metalDocs.slice(metalDocs.indexOf("| Metal |"))).filter((row) => row.length === 4 && /normal|void/.test(row[1]));
+	await source("docs/metals.md");
+	const metalStats = {
+		steel: [["armor_max_hp", "Armor chips"]],
+		gold: [["rubber_bounceback_chances", "Successive spring-back chances"], ["rubber_bounceback_pause", "Spring-back pause", "s"]],
+		mithril: [["seesaw_raise_ratio", "Partner raise ratio"], ["seesaw_finish_partner_fraction", "Partner finish fraction"]],
+	};
+	const metalUnlocks = { steel: "steelsmithing", gold: "goldsmithing", mithril: "mithrilsmithing", kingsbane: "banesmithing", nightsilver: "nightsilversmithing", voidstone: "voidstonesmithing" };
+	const forgeFile = "levels/forge.gd";
+	await source(forgeFile);
 	for (const [metal, key] of Object.entries(metalNames)) {
-		const unlock = upgrades.get(`${key}_smithing`);
-		const row = metalRows.find((entry) => entry[0].toLowerCase().includes(key));
-		const implemented = row?.[1] !== "void";
+		const unlock = upgrades.get(metalUnlocks[key]);
 		const title = label(key);
-		const summary = implemented ? (key === "gold" ? "Spring-back" : row?.[2]) : unlock?.summary ?? title;
-		const page = add("metals", key, title, summary, {
-			status: implemented ? "available" : "planned", icon: unlock?.icon ?? null,
+		const page = add("metals", key, title, "", {
+			status: unlock?.status ?? "available", icon: key === "copper" ? upgrades.get("copper_orders").icon : unlock.icon,
 			facts: [fact("Base HP", metalHp[metal], swordFile, "METAL_HP"), fact("Base value", metalValues[metal], swordFile, "METAL_VALUES", "marbles")],
-			relations: unlock ? [{ id: unlock.id, kind: "unlocked-by" }] : [], sources: [...sourceRefs(swordFile), ...sourceRefs("docs/metals.md", title)],
+			relations: unlock ? [{ id: unlock.id, kind: "unlocked-by" }] : [], sources: [...sourceRefs(swordFile), ...sourceRefs(forgeFile, "SWORD_SCENES"), ...sourceRefs("docs/metals.md", title)],
 		});
-		if (["steel", "gold", "mithril"].includes(key)) {
+		if (metalStats[key]) {
 			const file = `mechanics/forge/sword/${key}_sword.gd`;
-			const stats = key === "steel" ? [["armor_max_hp", "Armor chips"]] : key === "gold" ? [["rubber_bounceback_chances", "Successive spring-back chances"], ["rubber_bounceback_pause", "Spring-back pause", "s"]] : [["seesaw_raise_ratio", "Partner raise ratio"], ["seesaw_finish_partner_fraction", "Partner finish fraction"]];
-			page.facts.push(...factsFrom(await source(file), file, stats));
+			const stats = metalStats[key];
+			const sceneFile = file.replace(/\.gd$/, ".tscn");
+			const properties = sceneNodes(await source(sceneFile))[0].properties;
+			page.facts.push(...factsFrom(await source(file), file, stats, properties, sceneFile));
 		}
 	}
 	add("swords", "shapes", "Sword shapes", "", { facts: [fact("Shapes", enumNames(sword, "Shape").map(label), swordFile, "Shape")], relations: pages.filter((page) => page.section === "metals").map((page) => ({ id: page.id, kind: "related" })), sources: sourceRefs(swordFile, "Shape") });
@@ -188,7 +199,12 @@ export async function generateCatalog({ source, images, revision, crescendo }) {
 			page.icon = { ...icon, frame: { x: (frame % columns) * icon.width / columns, y: Math.floor(frame / columns) * icon.height / rows, width: icon.width / columns, height: icon.height / rows } };
 		}
 		const stats = { steak: ["charge_time", "flip_charge", "serve_hold", "even_tolerance", "perfect_gap"], pancake: ["seconds_to_done"], banana: ["squish_power", "knock", "away_bias"], wine: ["perfect_band", "short_band", "settle_time"], popcorn: ["kernels", "pop_interval", "mouth_half"], roast: ["pinches_needed", "time_limit", "grains_per_pinch"] }[food];
-		const statSource = (symbol) => symbol in properties ? sceneFile : symbol in own ? file : symbol in declarations(parent) ? parentFile : foodFile;
+		const statSource = (symbol) => {
+			if (symbol in properties) return sceneFile;
+			if (symbol in own) return file;
+			if (symbol in declarations(parent)) return parentFile;
+			return foodFile;
+		};
 		for (const symbol of stats) page.facts.push(fact(label(symbol), effective[symbol], statSource(symbol), symbol));
 		if (food === "steak" || food === "pancake") {
 			for (const symbol of ["seconds_to_done", "charge_time", "flip_charge", "serve_hold", "even_tolerance", "perfect_gap"]) {
@@ -209,7 +225,7 @@ export async function generateCatalog({ source, images, revision, crescendo }) {
 		add("smashing", slug(object.id), label(object.id), "", {
 			icon: icon ? { ...icon, frame: { x: 0, y: 0, width: icon.width / object.frames, height: icon.height } } : null,
 			facts: [fact(object.hits ? "Hits to break" : "HP", object.hits ?? object.hp, smashFile, "OBJECTS"), fact("Weight", object.weight, smashFile, "OBJECTS"), fact("Payout scale", object.value_scale, smashFile, "OBJECTS", "×"), fact("Tier", object.tier, smashFile, "OBJECTS"), fact("Base payout versus best metal", value(smash, "VALUE_VS_BEST_METAL"), smashFile, "VALUE_VS_BEST_METAL", "×"), fact("Contains loot", object.loot ?? false, smashFile, "OBJECTS")],
-			relations: [{ id: upgrades.get(object.tier ? "smash_hit" : "blacksmashing")?.id ?? upgrades.get("goofsmithing")?.id, kind: "unlocked-by" }].filter((relation) => relation.id),
+			relations: [{ id: upgrades.get(object.tier ? "smash_hit" : "goofsmithing").id, kind: "unlocked-by" }],
 			sources: sourceRefs(smashFile, "OBJECTS"),
 		});
 	}
@@ -223,7 +239,9 @@ export async function generateCatalog({ source, images, revision, crescendo }) {
 		tables: [{ title: "Streak levels", columns: ["Level", "Multiplier"], rows: streakNames.map((name, index) => [label(name), streakMultipliers[index]]), sources: sourceRefs(streakFile, "MULTIPLIERS") }], sources: sourceRefs(streakFile),
 	});
 	add("streak-and-stamina", "stamina", "Stamina", "", { facts: factsFrom(state, stateFile, [["max_stamina", "Starting stamina"], ["stamina_drain_per_hit", "Stamina per strike"], ["stamina_refill_rate", "Stamina refill", "/s"]]), relations: [{ id: "hammers/pennyroyal", kind: "related" }, { id: "streak-and-stamina/exhaustion", kind: "related" }], sources: sourceRefs(stateFile) });
-	add("streak-and-stamina", "exhaustion", "Exhaustion", "", { facts: factsFrom(streak, streakFile, [["exhaustion_time_scale", "Game speed", "×"], ["exhaustion_fade_in_duration", "Fade in", "s"], ["TIRED_FADE_DURATION", "Recovery fade", "s"]]), sources: sourceRefs(streakFile) });
+	const streakSceneFile = "mechanics/forge/streak_manager.tscn";
+	const streakProperties = sceneNodes(await source(streakSceneFile))[0].properties;
+	add("streak-and-stamina", "exhaustion", "Exhaustion", "", { facts: factsFrom(streak, streakFile, [["exhaustion_time_scale", "Game speed", "×"], ["exhaustion_fade_in_duration", "Fade in", "s"], ["TIRED_FADE_DURATION", "Recovery fade", "s"]], streakProperties, streakSceneFile), sources: [...sourceRefs(streakFile), ...sourceRefs(streakSceneFile)] });
 
 	const currencyFile = "mechanics/currency/marbles_container.gd";
 	const currency = await source(currencyFile);
@@ -248,7 +266,8 @@ export async function generateCatalog({ source, images, revision, crescendo }) {
 	}
 
 	const spawnLevels = value(state, "METAL_SPAWN_LEVELS");
-	add("swords", "orders", "Sword orders", "", { tables: [{ title: "Metal spawn pools", columns: ["Level", "Weights"], rows: spawnLevels.map((row, index) => [index, JSON.stringify(row)]), sources: sourceRefs(stateFile, "METAL_SPAWN_LEVELS") }], sources: sourceRefs(stateFile, "METAL_SPAWN_LEVELS") });
+	const spawnMetals = [...new Set(spawnLevels.flatMap((row) => Object.keys(row)))].sort((left, right) => Number(left) - Number(right));
+	add("swords", "orders", "Sword orders", "", { tables: [{ title: "Metal spawn pools", columns: ["Level", ...spawnMetals.map((metal) => `${label(Object.values(metalNames)[Number(metal)])} weight`)], rows: spawnLevels.map((row, index) => [index, ...spawnMetals.map((metal) => row[metal] ?? 0)]), sources: sourceRefs(stateFile, "METAL_SPAWN_LEVELS") }], sources: sourceRefs(stateFile, "METAL_SPAWN_LEVELS") });
 	for (const page of pages) {
 		for (const entry of page.facts) {
 			if (entry.value === undefined) throw new Error(`Missing wiki fact: ${page.id} → ${entry.label}`);
