@@ -50,9 +50,6 @@ const FOOD = {
 };
 
 const SYSTEMS = {
-	"swords/shapes": ["Swords come in a few shapes. The shape changes the outline of the blade, while the metal and your hammer decide how you fix it.", "Always aim for the bump, not the flat of the blade, the handle or the tip."],
-	"swords/repair": ["Your job is to hammer the bump on the sword flat without breaking the blade.", "Hit the bump and follow your hammer's rules for timing, heat or wind-up. Hitting anywhere else damages the sword. Some upgrades forgive a few mistakes, unless your hammer says otherwise."],
-	"swords/orders": ["Which metals customers order depends on the upgrades you've bought.", "Each smithing unlock and Orders upgrade shifts the mix toward pricier metals, and eventually the cheapest ones stop showing up. The table shows the chance of each metal after each upgrade."],
 	"streak-and-stamina/streak": ["Keep hitting well and your streak grows, and so does your pay. One bad hit resets it.", "The higher your streak, the more each sword pays. The Hot Streak upgrade fills it faster, and other upgrades raise the top. Singularity has its own combo instead."],
 	"streak-and-stamina/stamina": ["Winding up a swing costs stamina. It refills while you rest.", "Only Pennyroyal and Coup de Grâce use stamina. Run out and you get exhausted, which resets your streak. The other hammers have their own meters instead."],
 	"streak-and-stamina/exhaustion": ["Run out of stamina and you get exhausted. The game slows down and your streak resets.", "It lasts until your stamina refills or the run ends. Everything slows down together, and a heartbeat and a pulsing bar let you know."],
@@ -112,7 +109,7 @@ function playerFacts(page) {
 			if (page.slug === "steel") add("Armor chips", "Armor", (value) => `${value} hits to break`);
 			if (page.slug === "gold") add("Successive spring-back chances", "Springs back", (value) => `${value.map(percent).join(", then ")} of the time`);
 			break;
-		case "cooking":
+		case "cooksmithing":
 			add("Tool", "Tool");
 			add("Base value", "Pays");
 			add("Perfect bonus", "Perfect pays", (value) => `${value} times as much`);
@@ -135,11 +132,6 @@ function playerFacts(page) {
 			break;
 	}
 	switch (page.id) {
-		case "swords/shapes": add("Shapes", "Shapes", (value) => value.join(", ")); break;
-		case "swords/repair":
-			add("Default good heat minimum", "Best heat", `${factValue(page, "Default good heat minimum")} to ${factValue(page, "Default good heat maximum")}`);
-			add("Default bad-hit tolerance", "Free mistakes", (value) => `${value}`);
-			break;
 		case "streak-and-stamina/stamina": {
 			const full = factValue(page, "Starting stamina");
 			add("Stamina per strike", "Full bar", `${Math.floor(full / factValue(page, "Stamina per strike"))} swings`);
@@ -175,19 +167,19 @@ export async function addPlayerGuides(pages, source) {
 		} else if (page.section === "metals") {
 			[page.summary, ...guide] = METALS[page.slug];
 			file = "docs/metals.md";
-		} else if (page.section === "cooking") {
+		} else if (page.section === "cooksmithing") {
 			[page.summary, ...guide] = FOOD[page.slug];
 			file = "docs/cooking.md";
 		} else if (SYSTEMS[page.id]) {
 			[page.summary, ...guide] = SYSTEMS[page.id];
-			file = { currency: "docs/currency.md", swords: "mechanics/forge/sword/sword.gd", "streak-and-stamina": "docs/streak-and-stamina.md" }[page.section];
+			file = { currency: "docs/currency.md", "streak-and-stamina": "docs/streak-and-stamina.md" }[page.section];
 		} else if (page.section === "smashing") {
 			page.summary = SMASHABLES[page.slug];
 			guide = SMASHING;
 			file = "docs/blacksmashing.md";
 		}
 		if (guide) {
-			page.guide = [{ title: page.section === "hammers" || page.section === "cooking" ? `Playing ${page.title}` : "How it works", paragraphs: guide, sources: [{ file }] }];
+			page.guide = [{ title: page.section === "hammers" || page.section === "cooksmithing" ? `Playing ${page.title}` : "How it works", paragraphs: guide, sources: [{ file }] }];
 			if (!page.sources.some((entry) => entry.file === file)) page.sources.push({ file });
 		}
 	}

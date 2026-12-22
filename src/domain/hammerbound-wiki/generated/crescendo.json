@@ -44,7 +44,7 @@
     "handle": "/wiki/hammerbound/assets/hammer_handle.png",
     "clef": "/wiki/hammerbound/assets/crescendo_clef.png",
     "hammer": "/wiki/hammerbound/assets/crescendo-composite.png",
-    "logoBorderless": "/wiki/hammerbound/assets/hammerbound_logo_borderless.png",
+    "logoBorderless": "/wiki/hammerbound/assets/hammerbound_logo_borderless@4x.png",
     "note": "/wiki/hammerbound/assets/note.png"
   },
   "palette": [
@@ -95,11 +95,11 @@
     "#e83b3b"
   ],
   "sources": {
-    "revision": "be89dcdfc5c5b94e3fe68c97292b2b8e9f4659fc",
+    "revision": "02ea66dccde006e3fb73526e44899112a28e1eaf",
     "files": {
       "mechanics/forge/hammers/crescendo/crescendo.gd": "0068f06e1f1c5efaec1e685c1f30144fd031e506b820343c359b92bb1a31d731",
       "mechanics/forge/hammers/crescendo/crescendo_sheet.gd": "83383fee9fcc855eb653d3cd3deea52e2f79f6886a6f73a8bcecc28dea17d905",
-      "levels/upgrade_tree.tscn": "d90cbb4d14b48eb295c80c094878e61bb96959b84a88a852310e8d7fed573a8f",
+      "levels/upgrade_tree.tscn": "5cc5b21ce18ab1364df5d9987de3b1aba6209556c793a824283099b73e01a694",
       "mechanics/upgrade_tree/void_tree_nodes.tscn": "561c8030bc3295fb46ca106832a1ccf403469272bd21a42605700404d4aad4e4",
       "assets/visual/palette.aseprite": "7f5625678635936e6c5a0e645f9ea845e67bffbe9991872f0f33f094714ac530",
       "assets/visual/branding/hammerbound_logo.png": "42775d175fed9142c069cc5b3f92a47fcbbb638f187a1ba909e5d44bec28f120",

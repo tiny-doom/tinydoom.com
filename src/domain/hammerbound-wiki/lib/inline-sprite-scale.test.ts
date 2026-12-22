@@ -2,8 +2,8 @@ import { expect, test } from "bun:test";
 import { fitSpriteScale, inlineSpriteScale } from "./inline-sprite-scale";
 
 test.each([
-	[4, 4, 4],
-	[8, 8, 4],
+	[4, 4, 2],
+	[8, 8, 2],
 	[16, 24, 1],
 	[32, 32, 1],
 	[48, 48, 0.5],

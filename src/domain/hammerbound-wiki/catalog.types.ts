@@ -51,6 +51,7 @@ export interface WikiPage extends WikiTooltip {
 	sources: WikiSource[];
 	guide?: { title: string; paragraphs: string[]; sources: WikiSource[] }[];
 	metalInteractions?: Record<string, string>;
+	tile?: WikiAsset;
 	gallery?: { title: string; items: { title: string; caption: string; icon: WikiAsset }[] };
 	hammer?: {
 		flavour: string;
@@ -80,11 +81,25 @@ export interface WikiSection {
 	href: string;
 	intro: string;
 	icon: WikiAsset | null;
+	parent?: string;
+	tables: WikiTable[];
+}
+
+export interface WikiTree {
+	width: number;
+	height: number;
+	sky: string;
+	slab: { src: string; x: number; y: number; width: number; height: number } | null;
+	chain: { src: string; ring: number[]; bar: number[] };
+	nodes: { id: string; position: number[]; size: string; layers: { src: string; width: number; height: number }[] }[];
+	edges: { from: string; to: string; alternative: boolean; links: number[][] }[];
+	sources: WikiSource[];
 }
 
 export interface WikiCatalog {
 	version: number;
 	sourceRevision: string;
+	trees: Record<string, WikiTree>;
 	homeIcon: WikiAsset | null;
 	sections: WikiSection[];
 	pages: WikiPage[];

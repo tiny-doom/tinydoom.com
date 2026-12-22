@@ -1,0 +1,133 @@
+import path from "node:path";
+import { sceneNodes, slug, value } from "./godot.mjs";
+
+const ICONS = "assets/visual/skill_icons";
+const LAYOUT = "ui/upgrade_tree/layout.tscn";
+const NORMAL = "levels/upgrade_tree.tscn";
+const VOID = "mechanics/upgrade_tree/void_tree_nodes.tscn";
+const CHAIN = "mechanics/upgrade_tree/skill_chain.gd";
+const PADDING = 28;
+
+function vector(text) {
+	return text ? text.slice(text.indexOf("(") + 1, -1).split(",").map(Number) : [0, 0];
+}
+
+function node(scene, name) {
+	const entry = sceneNodes(scene).find((candidate) => candidate.name === name);
+	if (!entry) throw new Error(`Scene node not found: ${name}`);
+	return entry;
+}
+
+function hex(channels) {
+	return `#${channels.slice(0, 3).map((channel) => Math.round(channel * 255).toString(16).padStart(2, "0")).join("")}`;
+}
+
+function offsets(scene, seed) {
+	const positions = new Map(Object.entries(seed));
+	const entries = sceneNodes(scene);
+	for (const entry of entries) {
+		const parent = entry.parent === undefined ? null : entry.parent === "." ? "" : entry.parent;
+		const full = parent === null ? "" : parent ? `${parent}/${entry.name}` : entry.name;
+		const base = positions.get(parent ?? "__root__") ?? positions.get(full) ?? [0, 0];
+		const own = entry.properties.position ?? [0, 0];
+		positions.set(full, parent === null ? base : [base[0] + own[0], base[1] + own[1]]);
+		entry.full = full;
+	}
+	return { entries, positions };
+}
+
+function chainLinks(from, to, spacing, sagRatio, maxSag) {
+	const distance = Math.hypot(to[0] - from[0], to[1] - from[1]);
+	const count = Math.max(2, Math.ceil(distance / spacing) + 1);
+	const middle = [(from[0] + to[0]) / 2, (from[1] + to[1]) / 2 + Math.min(distance * sagRatio, maxSag)];
+	return Array.from({ length: count }, (_, index) => {
+		const t = index / (count - 1);
+		const u = 1 - t;
+		const point = [0, 1].map((axis) => u * u * u * from[axis] + 3 * u * u * t * middle[axis] + 3 * u * t * t * middle[axis] + t * t * t * to[axis]);
+		const slope = [0, 1].map((axis) => 3 * u * u * (middle[axis] - from[axis]) + 6 * u * t * (middle[axis] - middle[axis]) + 3 * t * t * (to[axis] - middle[axis]));
+		return [Math.round(point[0] * 10) / 10, Math.round(point[1] * 10) / 10, Math.round((Math.atan2(slope[1], slope[0]) * 180) / Math.PI + 90), index % 2];
+	});
+}
+
+export async function buildSkillTrees({ source, images, pages }) {
+	const optional = async (relative) => {
+		try {
+			return await images.copy(relative);
+		} catch (error) {
+			if (error.code === "ENOENT") return null;
+			throw error;
+		}
+	};
+	const layout = await source(LAYOUT);
+	const normal = await source(NORMAL);
+	const chainScript = await source(CHAIN);
+	const origin = node(layout, "UpgradeNodes").properties.position;
+	const voidOrigin = node(normal, "VoidTree").properties.position;
+	const slabNode = node(layout, "BgNormal");
+	const slabTexture = layout.match(new RegExp(`\\[ext_resource type="Texture2D"[^\\n]*path="res://([^"]+)"[^\\n]*id="${slabNode.properties.texture.match(/"([^"]+)"/)[1]}"`))[1];
+	const sky = hex(value(layout.slice(layout.indexOf('[sub_resource type="Gradient" id="Gradient_dv3an"]')), "colors"));
+	const chain = await images.copy("assets/visual/skill_tree/chain.png");
+	const spacing = value(chainScript, "link_spacing");
+	const sagRatio = value(chainScript, "sag_ratio");
+	const maxSag = value(chainScript, "max_sag");
+	const ring = vector(chainScript.match(/RING_REGION := (Rect2\([^)]+\))/)[1]);
+	const bar = vector(chainScript.match(/BAR_REGION := (Rect2\([^)]+\))/)[1]);
+	const defaults = {};
+	for (const size of ["small", "large"]) {
+		const file = `mechanics/upgrade_tree/upgrade_node_${size}.tscn`;
+		defaults[`res://${file}`] = { icon_size: size, ...node(await source(file), "UpgradeNode").properties };
+	}
+	const trees = {};
+	for (const [section, file, seed] of [["skills", NORMAL, { "": [0, 0], UpgradeNodes: origin }], ["void-skills", VOID, { __root__: [origin[0] + voidOrigin[0], origin[1] + voidOrigin[1]], "": [origin[0] + voidOrigin[0], origin[1] + voidOrigin[1]] }]]) {
+		const scene = await source(file);
+		const scenes = Object.fromEntries([...scene.matchAll(/\[ext_resource type="PackedScene"[^\n]*path="([^"]+)"[^\n]*id="([^"]+)"/g)].map((match) => [match[2], match[1]]));
+		const { entries, positions } = offsets(scene, seed);
+		const lines = scene.split("\n");
+		const nodes = [];
+		for (const entry of entries.filter((candidate) => candidate.properties.upgrade_id)) {
+			const instance = scenes[lines[entry.line - 1].match(/instance=ExtResource\("([^"]+)"\)/)?.[1]];
+			const properties = { ...defaults[instance], ...entry.properties };
+			const theme = properties.icon_theme ?? (properties.void_upgrade ? "void" : "normal");
+			const size = properties.icon_size;
+			const shared = async (folder, name) => {
+				for (const candidate of [theme, "normal", "void"]) {
+					const asset = await optional(`${ICONS}/${candidate}/${size}/${folder}/${name}`);
+					if (asset) return asset;
+				}
+				return null;
+			};
+			const icon = properties.icon.startsWith("res://") ? await optional(properties.icon.slice(6)) : await optional(`${ICONS}/${theme}/${size}/${properties.icon}`);
+			const layers = [await shared("bgs", properties.background), icon, await shared("frames", properties.frame)].filter(Boolean).map(({ src, width, height }) => ({ src, width, height }));
+			const id = `${section}/${slug(properties.upgrade_id)}`;
+			if (!pages.some((page) => page.id === id)) throw new Error(`Skill tree node has no wiki page: ${id}`);
+			nodes.push({ id, position: positions.get(entry.full), size, layers });
+		}
+		const ids = new Set(nodes.map((entry) => entry.id));
+		const edges = [];
+		for (const entry of nodes) {
+			const page = pages.find((candidate) => candidate.id === entry.id);
+			for (const relation of page.relations.filter((candidate) => (candidate.kind === "requires" || candidate.kind === "alternative") && ids.has(candidate.id))) {
+				const from = nodes.find((candidate) => candidate.id === relation.id).position;
+				edges.push({ from: relation.id, to: entry.id, alternative: relation.kind === "alternative", links: chainLinks(from, entry.position, spacing, sagRatio, maxSag) });
+			}
+		}
+		const slab = section === "skills" ? await images.copy(slabTexture) : null;
+		const slabRect = slab && [slabNode.properties.position[0] - slab.width / 2, slabNode.properties.position[1] - slab.height / 2, slab.width, slab.height];
+		const xs = [...nodes.flatMap((entry) => [entry.position[0] - 32, entry.position[0] + 32]), ...(slabRect ? [slabRect[0], slabRect[0] + slabRect[2]] : [])];
+		const ys = [...nodes.flatMap((entry) => [entry.position[1] - 32, entry.position[1] + 32]), ...(slabRect ? [slabRect[1], slabRect[1] + slabRect[3]] : [])];
+		const left = Math.floor(Math.min(...xs)) - PADDING;
+		const top = Math.floor(Math.min(...ys)) - PADDING;
+		const shift = ([x, y]) => [Math.round((x - left) * 10) / 10, Math.round((y - top) * 10) / 10];
+		trees[section] = {
+			width: Math.ceil(Math.max(...xs)) + PADDING - left,
+			height: Math.ceil(Math.max(...ys)) + PADDING - top,
+			sky,
+			slab: slab && { src: slab.src, x: slabRect[0] - left, y: slabRect[1] - top, width: slab.width, height: slab.height },
+			chain: { src: chain.src, ring, bar },
+			nodes: nodes.map((entry) => ({ ...entry, position: shift(entry.position) })),
+			edges: edges.map((edge) => ({ ...edge, links: edge.links.map(([x, y, rotation, kind]) => [...shift([x, y]), rotation, kind]) })),
+			sources: [LAYOUT, NORMAL, VOID, CHAIN].map((entry) => ({ file: path.posix.normalize(entry) })),
+		};
+	}
+	return trees;
+}

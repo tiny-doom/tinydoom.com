@@ -60,10 +60,28 @@ export function assetPipeline({ game, assets, sources }) {
 		return record;
 	}
 
+	async function composite(destination, canvas, layers) {
+		const bytes = canvas.toBuffer("image/png");
+		const target = path.join(assets, destination);
+		await mkdir(path.dirname(target), { recursive: true });
+		await writeFile(target, bytes);
+		return {
+			src: `/wiki/hammerbound/assets/${destination}`, source: layers.map((layer) => layer.source).join(" + "),
+			width: canvas.width, height: canvas.height, sha256: createHash("sha256").update(bytes).digest("hex"),
+			provenance: layers.some((layer) => layer.provenance === "lara") ? "lara" : layers.some((layer) => layer.provenance === "asset-pack") ? "asset-pack" : "game-original",
+			commit: null,
+			reason: "Composited by the wiki generator from the listed game sprites.",
+		};
+	}
+
+	function load(record) {
+		return loadImage(path.join(assets, record.src.replace("/wiki/hammerbound/assets/", "")));
+	}
+
 	async function save(output) {
 		await writeFile(path.join(output, "asset-allowlist.json"), `${JSON.stringify(replacements, null, 2)}\n`);
 		await writeFile(path.join(output, "assets.json"), `${JSON.stringify({ included: [...included.values()], excluded: [...excluded.values()] }, null, 2)}\n`);
 	}
 
-	return { copy, save };
+	return { copy, composite, load, save };
 }

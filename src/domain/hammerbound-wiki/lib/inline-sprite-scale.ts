@@ -5,5 +5,5 @@ export function fitSpriteScale(width: number, height: number, box: number, maxSc
 }
 
 export function inlineSpriteScale(width: number, height: number) {
-	return fitSpriteScale(width, height, 32, 4);
+	return fitSpriteScale(width, height, 32, 2);
 }

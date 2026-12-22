@@ -5,7 +5,7 @@ import { getWikiPages, getWikiSections, wikiRoot } from "./catalog";
 const site = "https://tinydoom.com";
 const gameId = `${site}${wikiRoot}#game`;
 const publisher = { "@type": "Organization", name: "Tiny Doom", url: site };
-export const wikiDescription = "Hammers, sword metals, skill trees, cooking, blacksmashing and achievements in Hammerbound.";
+export const wikiDescription = "Hammers, sword metals, skill trees, cooksmithing, blacksmashing and achievements in Hammerbound.";
 
 export function wikiMetadata(title: string, description: string, href: string): Metadata {
 	const fullTitle = title === "Wiki" ? "Hammerbound Wiki" : `${title} | Hammerbound Wiki`;

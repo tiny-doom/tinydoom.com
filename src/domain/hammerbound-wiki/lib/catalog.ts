@@ -11,6 +11,7 @@ const catalog: WikiCatalog = {
 		...page,
 		status: catalogChoice(page.status, ["available", "planned", "coming-soon"] as const),
 		icon: catalogAsset(page.icon),
+		tile: catalogAsset(page.tile) ?? undefined,
 		gallery: page.gallery && { ...page.gallery, items: page.gallery.items.map((item) => ({ ...item, icon: catalogAsset(item.icon) ?? missingAsset(item.title) })) },
 		relations: page.relations.map((relation) => ({ ...relation, kind: catalogChoice(relation.kind, ["requires", "alternative", "demo-requires", "unlocked-by", "related"] as const) })),
 		upgrade: page.upgrade ? { ...page.upgrade, currency: catalogChoice(page.upgrade.currency, ["marbles", "voidstars"] as const) } : undefined,
@@ -38,6 +39,18 @@ export function getWikiHomeIcon() {
 
 export function getWikiSections() {
 	return catalog.sections;
+}
+
+export function getWikiTopSections() {
+	return catalog.sections.filter((section) => !section.parent);
+}
+
+export function getWikiChildSections(id: string) {
+	return catalog.sections.filter((section) => section.parent === id);
+}
+
+export function getWikiTree(id: string) {
+	return Object.hasOwn(catalog.trees, id) ? catalog.trees[id] : undefined;
 }
 
 export function getWikiSection(id: string) {

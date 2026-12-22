@@ -19,7 +19,7 @@ export function FittedSprite({ asset, box, maxScale }: { asset: WikiAsset | null
 }
 
 export function NavIcon({ asset }: { asset: WikiAsset | null }) {
-	return <span className="classic-nav-icon"><FittedSprite asset={asset} box={32} /></span>;
+	return <span className="classic-nav-icon"><FittedSprite asset={asset} box={32} maxScale={2} /></span>;
 }
 
 function firstSentence(text: string) {

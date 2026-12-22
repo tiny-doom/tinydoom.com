@@ -7,7 +7,7 @@ export function HammerInfobox({ page, hammer, unlock }: { page: WikiPage; hammer
 	const upgrade = unlock.upgrade;
 	if (!upgrade) throw new Error(`Missing hammer unlock data: ${unlock.id}`);
 	return <aside className="classic-infobox game-card" aria-label={`${page.title} information`}>
-		<h2>{page.title}</h2><div className="classic-catalog-image"><FittedSprite asset={page.icon} box={112} maxScale={8} /></div><p className="classic-flavour">{hammer.flavour}</p>
+		<h2>{page.title}</h2><div className="classic-catalog-image"><FittedSprite asset={page.icon} box={112} maxScale={4} /></div><p className="classic-flavour">{hammer.flavour}</p>
 		<h3>Information</h3><dl>
 			<div><dt>Playstyle</dt><dd>{hammer.playstyle}</dd></div>
 			<div><dt>Found in</dt><dd><a href={unlock.href}>{getWikiSection(unlock.section)?.title}</a></dd></div>
