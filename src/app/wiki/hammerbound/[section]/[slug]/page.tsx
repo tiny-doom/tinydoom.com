@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { CatalogArticle, CrescendoWiki, HammerArticle, getWikiPage, getWikiPages, wikiMetadata, wikiPageDescription } from "@/domain/hammerbound-wiki/public";
+import { CatalogArticle, HammerArticle, getWikiPage, getWikiPages, wikiMetadata, wikiPageDescription } from "@/domain/hammerbound-wiki/public";
 
 type Props = { params: Promise<{ section: string; slug: string }> };
 
@@ -17,7 +17,6 @@ export default async function Page({ params }: Props) {
 	const { section, slug } = await params;
 	const page = getWikiPage(section, slug);
 	if (!page) notFound();
-	if (page.id === "hammers/crescendo") return <CrescendoWiki />;
 	if (page.section === "hammers") return <HammerArticle page={page} />;
 	return <CatalogArticle page={page} />;
 }

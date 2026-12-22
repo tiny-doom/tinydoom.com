@@ -43,7 +43,39 @@
     "heads": "/wiki/hammerbound/assets/hammer_heads.png",
     "handle": "/wiki/hammerbound/assets/hammer_handle.png",
     "clef": "/wiki/hammerbound/assets/crescendo_clef.png",
-    "hammer": "/wiki/hammerbound/assets/crescendo-composite.png",
+    "hammers": {
+      "pennyroyal": {
+        "src": "/wiki/hammerbound/assets/hammer-pennyroyal.png",
+        "width": 89,
+        "height": 46
+      },
+      "crescendo": {
+        "src": "/wiki/hammerbound/assets/hammer-crescendo.png",
+        "width": 89,
+        "height": 46
+      },
+      "wildfire": {
+        "src": "/wiki/hammerbound/assets/hammer-wildfire.png",
+        "width": 89,
+        "height": 46
+      },
+      "hex": {
+        "src": "/wiki/hammerbound/assets/hammer-hex.png",
+        "width": 89,
+        "height": 46
+      },
+      "coup-de-grace": {
+        "src": "/wiki/hammerbound/assets/hammer-coup-de-grace.png",
+        "width": 89,
+        "height": 46
+      },
+      "singularity": {
+        "src": "/wiki/hammerbound/assets/hammer-singularity.png",
+        "width": 89,
+        "height": 46
+      }
+    },
+    "hammer": "/wiki/hammerbound/assets/hammer-crescendo.png",
     "logoBorderless": "/wiki/hammerbound/assets/hammerbound_logo_borderless@4x.png",
     "note": "/wiki/hammerbound/assets/note.png"
   },
@@ -95,12 +127,12 @@
     "#e83b3b"
   ],
   "sources": {
-    "revision": "02ea66dccde006e3fb73526e44899112a28e1eaf",
+    "revision": "460fefe1b9483216c300389f78c31101ebbb4478",
     "files": {
       "mechanics/forge/hammers/crescendo/crescendo.gd": "0068f06e1f1c5efaec1e685c1f30144fd031e506b820343c359b92bb1a31d731",
       "mechanics/forge/hammers/crescendo/crescendo_sheet.gd": "83383fee9fcc855eb653d3cd3deea52e2f79f6886a6f73a8bcecc28dea17d905",
       "levels/upgrade_tree.tscn": "5cc5b21ce18ab1364df5d9987de3b1aba6209556c793a824283099b73e01a694",
-      "mechanics/upgrade_tree/void_tree_nodes.tscn": "561c8030bc3295fb46ca106832a1ccf403469272bd21a42605700404d4aad4e4",
+      "mechanics/upgrade_tree/void_tree_nodes.tscn": "4250d1cd9047ed402cdede0b9593570434ee54814dc9e01005f54630a941bc59",
       "assets/visual/palette.aseprite": "7f5625678635936e6c5a0e645f9ea845e67bffbe9991872f0f33f094714ac530",
       "assets/visual/branding/hammerbound_logo.png": "42775d175fed9142c069cc5b3f92a47fcbbb638f187a1ba909e5d44bec28f120",
       "assets/visual/ui/skilltree_tooltip_frame.png": "3c3b7b0b8f26b9add95f37977ac2e6fa730d61b93e10f95d83210c91b94a0b30",
@@ -123,6 +155,11 @@
       "assets/visual/hammer/crescendo_clef.png": "99c65afb2fb9648b545ee4c54541bffcec8fa56af52a4615151ff6b136fe9ff1",
       "mechanics/forge/hammers/hammer.tscn": "c8b30cb95d285e768060a7474a7d9734b486426a4fd2cea84c814dfc988dec84",
       "mechanics/forge/hammers/crescendo/crescendo.tscn": "5ea050dd9ba79ec082e951f336d532dabb6cf521892985dce17c9fe74d8dfa96",
+      "mechanics/forge/hammers/pennyroyal/pennyroyal.tscn": "34adb26e1261f86c3706f701c622f68a01d79552a9adc745b868988ac69f4199",
+      "mechanics/forge/hammers/wildfire/wildfire.tscn": "6be45a7a4ca2bf8223705d351b46aaf89891124c3951e24d07f590c567e0ddac",
+      "mechanics/forge/hammers/hex/hex.tscn": "ea7a4073d5f0d062ccc3f9d9c0ff0556d01f305d6eb63a345f223c1e97e5f90e",
+      "mechanics/forge/hammers/coup_de_grace/coup_de_grace.tscn": "2d7a41d9a1d2a03b846639d09f9806b413bc87bd538ae83b741af74107d8eb6a",
+      "mechanics/forge/hammers/singularity/singularity.tscn": "ad72e9dc442dbbd9fb080570300633b366a735ebda8baa1c73f09f468ebfb333",
       "utils/global/achievement_manager.gd": "8e94e92668352c45cb402bf0b4224fec354efa322e939c02bd197b231f0a4e27"
     }
   }

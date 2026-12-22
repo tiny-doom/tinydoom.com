@@ -3,6 +3,7 @@ import { createCanvas } from "@napi-rs/canvas";
 import { declarations, functionBody, label, literal, returnValue, sceneNodes, slug, value } from "./godot.mjs";
 import { addPlayerFacts, addPlayerGuides } from "./guides.mjs";
 import { addHammerPages } from "./hammer-pages.mjs";
+import { voidMetalVisuals } from "./metal-visuals.mjs";
 import { buildSkillTrees } from "./skill-trees.mjs";
 
 const ROOT = "/wiki/hammerbound";
@@ -203,7 +204,7 @@ export async function generateCatalog({ source, images, revision, crescendo }) {
 			page.facts.push(fact("Damage multiplier", Number(numbers[2]), file, "damage_multiplier", "×"), fact("Amplified damage multiplier", Number(numbers[1]), file, "damage_multiplier", "×"));
 		} else if (key === "singularity") {
 			page.facts.push(...factsFrom(text, file, [["PURPLE_START", "Purple window starts"], ["OVERCHARGE_AT", "Overcharge starts"], ["PURPLE_START_MAX", "Tightest purple start"], ["OVERCHARGE_AT_MIN", "Tightest purple end"], ["WINDOW_SHRINK_TOPS_AT", "Window stops shrinking at", "combo tiers"], ["SUPER_MULT", "Superhit damage", "×"], ["BASE_FILL_TIME", "Charge time", "s"]]));
-			page.tables.push({ title: "Combo ladder", columns: ["Superhits", "Payout multiplier"], rows: value(text, "COMBO_TIERS").map((row) => [row.hits, row.mult]), sources: sourceRefs(file, "COMBO_TIERS") });
+			page.facts.push(fact("Top streak", value(text, "COMBO_TIERS").at(-1).mult, file, "COMBO_TIERS", "×"));
 		}
 	}
 
@@ -252,6 +253,18 @@ export async function generateCatalog({ source, images, revision, crescendo }) {
 		page.gallery = { title: `${label(metal)} swords`, items };
 		page.sources.push(...sourceRefs(swordFile, "SHAPE_NAMES"), ...sourceRefs(swordScene, "bump"));
 	}
+	const swordSceneText = await source(swordScene);
+	const sceneRegion = (name) => swordSceneText.match(new RegExp(`\\[node name="${name}"[^\\]]*\\]\\n(?:[^\\n]+\\n)*?region_rect = Rect2\\(([^)]+)\\)`))[1].split(",").map(Number);
+	const bladePart = await source("mechanics/forge/sword/blade_part.tscn");
+	const bumpStep = sword.match(/Rect2\(frame_idx \* (\d+), (\d+), (\d+), (\d+)\)/);
+	const hiltTexture = swordSceneText.match(/\[ext_resource type="Texture2D"[^\n]*path="res:\/\/([^"]*hilts\.png)"/)?.[1] ?? "assets/visual/swords/hilts.png";
+	const visuals = await voidMetalVisuals({
+		images,
+		sheets: Object.fromEntries(await Promise.all(["kingsbane", "nightsilver", "voidstone"].map(async (metal) => [metal, await images.copy(sheetPattern.replace("%s", metal).replace("%s", "basic"))]))),
+		hilts: await images.copy(hiltTexture),
+		regions: { tile: bladePart.match(/region_rect = Rect2\(([^)]+)\)/)[1].split(",").map(Number), point: sceneRegion("PointSprite"), hilt: sceneRegion("HiltSprite"), bump: [0, Number(bumpStep[2]), Number(bumpStep[3]), Number(bumpStep[4])], step: Number(bumpStep[1]), frames: Number(sword.match(/for frame_idx in range\((\d+)\)/)[1]) },
+	});
+	for (const [metal, animation] of Object.entries(visuals)) pages.find((entry) => entry.id === id("metals", metal)).animation = animation;
 
 	const foodFile = "mechanics/forge/cooking/food_order.gd";
 	const foodBase = await source(foodFile);
@@ -424,7 +437,7 @@ export async function generateCatalog({ source, images, revision, crescendo }) {
 		}
 	}
 	await addPlayerGuides(pages, source);
-	await addHammerPages(pages, source);
+	await addHammerPages(pages, source, crescendo.art.hammers);
 	addPlayerFacts(pages);
 	addHatnotes(pages, sections);
 	const trees = await buildSkillTrees({ source, images, pages });

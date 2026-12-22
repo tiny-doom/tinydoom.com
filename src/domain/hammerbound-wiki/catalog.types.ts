@@ -33,6 +33,29 @@ export interface WikiTable {
 	sources: WikiSource[];
 }
 
+export interface WikiAnimation {
+	src: string;
+	frameWidth: number;
+	frameHeight: number;
+	frames: number;
+	fps: number;
+}
+
+export interface WikiMechanicSection {
+	title: string;
+	text: string;
+	capture?: string;
+	captures?: string[];
+	stacks?: { element: "frost" | "fire" | "magic"; count: number }[];
+}
+
+export interface WikiCapture {
+	still: { src: string; width: number; height: number };
+	animation?: { src: string; width: number; height: number };
+	caption: string;
+	callouts: { x: number; y: number; label: string }[];
+}
+
 export interface WikiHatnote {
 	title: string;
 	kind: string;
@@ -56,11 +79,15 @@ export interface WikiPage extends WikiTooltip {
 	relations: { id: string; kind: "requires" | "alternative" | "demo-requires" | "unlocked-by" | "related" }[];
 	sources: WikiSource[];
 	guide?: { title: string; paragraphs: string[]; sources: WikiSource[] }[];
-	metalInteractions?: Record<string, string>;
+	steps?: string[];
+	capture?: string;
+	sections?: WikiMechanicSection[];
+	animation?: WikiAnimation;
 	tile?: WikiAsset;
 	hatnote?: WikiHatnote;
 	gallery?: { title: string; items: { title: string; caption: string; icon: WikiAsset }[] };
 	hammer?: {
+		image: { src: string; width: number; height: number };
 		flavour: string;
 		playstyle: string;
 		stats: WikiFact[];

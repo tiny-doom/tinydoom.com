@@ -122,7 +122,6 @@ const heads = await image("heads");
 const handle = await image("handle");
 const clef = await image("clef");
 const frameCount = Number(capture(baseScene, /^hframes = (\d+)/m));
-const frame = Number(capture(crescendoScene, /^frame = (\d+)/m));
 const headWidth = heads.width / frameCount;
 const handleRegion = capture(node(baseScene, "Handle"), /region_rect = Rect2\(([^)]+)\)/).split(",").map(Number);
 const headPosition = capture(node(baseScene, "Head"), /position = Vector2\(([^)]+)\)/).split(",").map(Number);
@@ -133,14 +132,20 @@ const headTop = headPosition[1] - heads.height / 2;
 const handleLeft = handleOffset[0] - handleRegion[2] / 2;
 const left = Math.min(headLeft, handleLeft);
 const top = Math.min(headTop, handleOffset[1] - handleRegion[3] / 2);
-const hammerCanvas = createCanvas(handleRegion[2], heads.height);
-const hammerContext = hammerCanvas.getContext("2d");
-hammerContext.imageSmoothingEnabled = false;
-hammerContext.drawImage(handle, ...handleRegion, handleLeft - left, handleOffset[1] - handleRegion[3] / 2 - top, handleRegion[2], handleRegion[3]);
-hammerContext.drawImage(heads, headWidth * frame, 0, headWidth, heads.height, headLeft - left, headTop - top, headWidth, heads.height);
-hammerContext.drawImage(clef, headLeft - left, headTop - top);
-await writeFile(path.join(assets, "crescendo-composite.png"), hammerCanvas.toBuffer("image/png"));
-art.hammer = "/wiki/hammerbound/assets/crescendo-composite.png";
+art.hammers = {};
+for (const hammer of ["pennyroyal", "crescendo", "wildfire", "hex", "coup_de_grace", "singularity"]) {
+	const scene = hammer === "crescendo" ? crescendoScene : await source(`mechanics/forge/hammers/${hammer}/${hammer}.tscn`);
+	const headFrame = Number(capture(node(scene, "Head"), /^frame = (\d+)/m));
+	const hammerCanvas = createCanvas(handleRegion[2], heads.height);
+	const hammerContext = hammerCanvas.getContext("2d");
+	hammerContext.imageSmoothingEnabled = false;
+	hammerContext.drawImage(handle, ...handleRegion, handleLeft - left, handleOffset[1] - handleRegion[3] / 2 - top, handleRegion[2], handleRegion[3]);
+	hammerContext.drawImage(heads, headWidth * headFrame, 0, headWidth, heads.height, headLeft - left, headTop - top, headWidth, heads.height);
+	if (hammer === "crescendo") hammerContext.drawImage(clef, headLeft - left, headTop - top);
+	await writeFile(path.join(assets, `hammer-${hammer.replaceAll("_", "-")}.png`), hammerCanvas.toBuffer("image/png"));
+	art.hammers[hammer.replaceAll("_", "-")] = { src: `/wiki/hammerbound/assets/hammer-${hammer.replaceAll("_", "-")}.png`, width: hammerCanvas.width, height: hammerCanvas.height };
+}
+art.hammer = art.hammers.crescendo.src;
 
 const logo = await image("logo");
 const logoCanvas = createCanvas(logo.width, logo.height);

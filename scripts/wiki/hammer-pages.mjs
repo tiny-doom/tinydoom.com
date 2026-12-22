@@ -20,7 +20,7 @@ function stronger(multiplier) {
 	return `${percent(multiplier - 1)} stronger`;
 }
 
-export async function addHammerPages(pages, source) {
+export async function addHammerPages(pages, source, images) {
 	const selectFile = "levels/hammer_select.gd";
 	const selection = value(await source(selectFile), "HAMMERS");
 	const stateFile = "utils/global/game_state_manager.gd";
@@ -48,7 +48,7 @@ export async function addHammerPages(pages, source) {
 		let stats;
 		switch (page.slug) {
 			case "pennyroyal": stats = [friendly("Best heat", "Good heat", fromFact("Good heat").value.join(" to ")), friendly("Stamina", "Stamina multiplier", `${percent(fromFact("Stamina multiplier").value - 1)} more than usual`)]; break;
-			case "crescendo": stats = [friendly("Notes per tune", "Notes per sequence", `${fromFact("Notes per sequence").value}`)]; break;
+			case "crescendo": stats = [friendly("Strikes per crescendo", "Notes per sequence", `${fromFact("Notes per sequence").value}`)]; break;
 			case "wildfire": stats = [friendly("Hot zone", "Hot pocket starts", `${fromFact("Hot pocket starts").value} to ${fromFact("Meltdown heat").value} heat`), friendly("Hot zone hits", "Hot pocket damage", stronger(fromFact("Hot pocket damage").value)), friendly("Each strike adds", "Heat per strike", `${fromFact("Heat per strike").value} heat`), friendly("Bellows cool", "Bellows cooling", `${fromFact("Bellows cooling").value} heat`)]; break;
 			case "hex": {
 				const file = "mechanics/forge/hammers/hex/hex.gd";
@@ -56,6 +56,12 @@ export async function addHammerPages(pages, source) {
 				const charges = Number(functionBody(text, "cast").match(/stored_count -= (\d+)/)[1]);
 				const frost = Number(text.match(/element == Element.FROST and stored_count == (\d+)/)[1]);
 				const overload = Number(text.match(/if stored_count == (\d+)/)[1]);
+				page.sections = [
+					{ title: "Fire spell", stacks: [{ element: "fire", count: charges }], capture: "hammer-hex-fire", text: `Collect ${charges} fire and hold right click. The sword glows and every bump settles flat.` },
+					{ title: "Magic spell", stacks: [{ element: "magic", count: charges }], capture: "hammer-hex-magic", text: `Collect ${charges} magic and hold right click. Lightning strikes every bump and they straighten at once.` },
+					{ title: "Frost shatters", stacks: [{ element: "frost", count: frost }], capture: "hammer-hex-frost", text: `Collect ${frost} frost and the sword freezes solid and shatters. You lose that sword, and the run goes on.` },
+					{ title: "Too much of a good thing", stacks: [{ element: "fire", count: overload }, { element: "magic", count: overload }], captures: ["hammer-hex-overload-fire", "hammer-hex-overload-magic"], text: `${overload} fire melts the hammer, the sword and the anvil. ${overload} magic blows the hammer apart. Either way, the run ends.` },
+				];
 				stats = [note("A spell needs", `${charges} fire or ${charges} magic`, file, "cast"), friendly("Casting takes", "Cast time", `${fromFact("Cast time").value} seconds`), note("Shatters at", `${frost} frost`, file, "stored_count"), note("Blows up at", `${overload} fire or ${overload} magic`, file, "stored_count")];
 				break;
 			}
@@ -66,11 +72,9 @@ export async function addHammerPages(pages, source) {
 			}
 			case "singularity": stats = [friendly("Purple zone", "Purple window starts", `${percent(fromFact("Purple window starts").value)} to ${percent(fromFact("Overcharge starts").value)} full`), friendly("Superhits", "Superhit damage", `${fromFact("Superhit damage").value} times as strong`), friendly("Fills in", "Charge time", `${fromFact("Charge time").value} seconds`)]; break;
 		}
-		const styleFile = `mechanics/forge/hammers/${page.slug.replaceAll("-", "_")}/${page.slug.replaceAll("-", "_")}.gd`;
 		if ([0, 3, 4].includes(metal)) stats.push(note("Wind-up", `${chargeTime} seconds`, hammerFile, "CHARGE_TIME"));
-		if (![0, 4].includes(metal)) stats.push(note("Stamina", "Not used", styleFile));
-		if (![0, 3, 4].includes(metal)) stats.push(note("Heat", "Not used", styleFile, "good_heat_range"));
 		page.hammer = {
+			image: images[page.slug],
 			flavour: selection.find((entry) => entry.metal === metal).description,
 			playstyle: PLAYSTYLES[page.slug],
 			stats,

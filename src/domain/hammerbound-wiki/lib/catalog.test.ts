@@ -21,7 +21,7 @@ describe("Hammerbound wiki catalog", () => {
 	test("connects hammer articles to their distinct skill nodes and amplification purchases", () => {
 		const pennyroyal = getWikiPage("hammers", "pennyroyal");
 		expect(pennyroyal?.hammer?.primaryUpgradeId).toBe("skills/copper-hammer");
-		expect(pennyroyal?.hammer?.amplifyIds).toContain("void-skills/void-wildfire");
+		expect(pennyroyal?.hammer?.amplifyIds).toContain("void-skills/pennyroyal-tea");
 		expect(getWikiPage("hammers", "hex")?.hammer?.upgradeIds).toContain("void-skills/void-hex");
 		expect(getWikiPage("hammers", "singularity")?.hammer?.primaryUpgradeId).toBe("void-skills/singularity");
 	});

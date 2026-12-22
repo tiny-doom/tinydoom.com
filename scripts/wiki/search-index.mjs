@@ -13,7 +13,7 @@ export async function buildSearchIndex(directory = generated) {
 		summary: page.summary,
 		section: sections.get(page.section),
 		href: page.href,
-		keywords: `${page.title} ${page.slug.replaceAll("-", " ")} ${sections.get(page.section)} ${page.summary} ${page.facts.map((fact) => `${fact.label} ${JSON.stringify(fact.value)}`).join(" ")} ${(page.guide ?? []).flatMap((guide) => [guide.title, ...guide.paragraphs]).join(" ")} ${page.tables.map((table) => `${table.title} ${table.columns.join(" ")} ${JSON.stringify(table.rows)}`).join(" ")}`.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase(),
+		keywords: `${page.title} ${page.slug.replaceAll("-", " ")} ${sections.get(page.section)} ${page.summary} ${page.facts.map((fact) => `${fact.label} ${JSON.stringify(fact.value)}`).join(" ")} ${(page.guide ?? []).flatMap((guide) => [guide.title, ...guide.paragraphs]).join(" ")} ${(page.steps ?? []).join(" ")} ${(page.sections ?? []).flatMap((section) => [section.title, section.text]).join(" ")} ${page.tables.map((table) => `${table.title} ${table.columns.join(" ")} ${JSON.stringify(table.rows)}`).join(" ")}`.replace(/\[\[[^|\]]+\|([^\]]+)\]\]/g, "$1").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase(),
 	}));
 	await writeFile(path.join(directory, "search-index.json"), `${JSON.stringify(entries, null, 2)}\n`);
 	return entries.length;
