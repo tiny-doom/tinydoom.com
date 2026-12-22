@@ -1,0 +1,89 @@
+export type WikiVariant = "parchment" | "forge-wiki";
+
+export type WikiValue = string | number | boolean | null | WikiValue[] | { [key: string]: WikiValue };
+
+export interface WikiSource {
+	file: string;
+	symbol?: string;
+	line?: number;
+}
+
+export interface WikiAsset {
+	src: string;
+	source: string;
+	width: number | null;
+	height: number | null;
+	sha256: string;
+	provenance: "game-original" | "asset-pack" | "lara";
+	commit: { revision: string; author: string; message: string; order: number } | null;
+	reason: string;
+}
+
+export interface WikiFact {
+	label: string;
+	value: WikiValue;
+	unit?: string;
+	sources: WikiSource[];
+}
+
+export interface WikiTable {
+	title: string;
+	columns: string[];
+	rows: WikiValue[][];
+	sources: WikiSource[];
+}
+
+export interface WikiTooltip {
+	title: string;
+	href: string;
+	summary: string;
+	icon: WikiAsset | null;
+}
+
+export interface WikiPage extends WikiTooltip {
+	id: string;
+	section: string;
+	slug: string;
+	status: "available" | "planned" | "coming-soon";
+	facts: WikiFact[];
+	tables: WikiTable[];
+	relations: { id: string; kind: "requires" | "alternative" | "demo-requires" | "unlocked-by" | "related" }[];
+	sources: WikiSource[];
+	upgrade?: {
+		id: string;
+		points: number;
+		cost: number;
+		currency: "marbles" | "voidstars";
+		amplifiedDescription: string;
+		position: number[];
+		group: string;
+		requiresCompletion: boolean;
+	};
+}
+
+export interface WikiSection {
+	id: string;
+	title: string;
+	href: string;
+}
+
+export interface WikiCatalog {
+	version: number;
+	sourceRevision: string;
+	sections: WikiSection[];
+	pages: WikiPage[];
+}
+
+export interface WikiSearchEntry {
+	id: string;
+	title: string;
+	summary: string;
+	section: string;
+	href: string;
+	keywords: string;
+}
+
+export interface WikiContentsEntry {
+	id: string;
+	title: string;
+}
