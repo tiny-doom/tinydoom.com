@@ -129,9 +129,6 @@ function playerFacts(page) {
 			if (factValue(page, "Contains loot")) add("Contains loot", "Loot inside", "Yes");
 			break;
 		}
-		case "achievements":
-			if (factValue(page, "Hidden on Steam")) add("Hidden on Steam", "Secret", "Yes");
-			break;
 	}
 	switch (page.id) {
 		case "streak-and-stamina/stamina": {

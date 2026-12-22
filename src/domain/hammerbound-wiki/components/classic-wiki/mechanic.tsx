@@ -65,7 +65,10 @@ function Bar({ bar }: { bar: { src: string; width: number; height: number } }) {
 
 function StaticVisual({ page }: { page: WikiPage }) {
 	if (page.visual === "sheet") return <CrescendoSheet />;
+	const hud = getCapture(`${page.capture}-bar`)?.still;
+	if (page.hammer && hud) return <Bar bar={hud} />;
 	if (page.hammer?.bar) return <Bar bar={page.hammer.bar} />;
+	if (page.capture && getCapture(page.capture)) return null;
 	const animation = page.animation ?? sheetAnimation(page.icon);
 	if (animation) return <figure className="classic-capture"><span className="classic-capture-frame classic-capture-sprite"><SpriteAnimation animation={animation} scale={Math.max(1, Math.min(4, Math.floor(520 / animation.frameWidth)))} /></span></figure>;
 	if (page.icon && !page.hammer) return <figure className="classic-capture"><span className="classic-capture-frame classic-capture-sprite"><FittedSprite asset={page.icon} box={160} maxScale={4} /></span></figure>;

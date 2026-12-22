@@ -6,6 +6,10 @@ import { type SkillTreeNode, SkillTreeExplorer } from "./skill-tree-explorer";
 import { WikiShell } from "./wiki-shell";
 import { WikiStructuredData } from "./wiki-structured-data";
 
+function slugify(text: string) {
+	return text.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+}
+
 function firstSentence(text: string) {
 	return text.match(/^.+?[.!?](?=\s|$)/)?.[0] ?? text;
 }
@@ -16,6 +20,8 @@ function SectionTable({ table }: { table: WikiTable }) {
 
 export function WikiSection({ section }: { section: Section }) {
 	const tree = getWikiTree(section.id);
+	const pages = getWikiPages(section.id);
+	const categories = [...new Set(pages.map((page) => page.category).filter((category): category is string => Boolean(category)))];
 	const nodes = tree && Object.fromEntries(tree.nodes.map((entry): [string, SkillTreeNode] => {
 		const page = getWikiPageById(entry.id);
 		if (!page?.upgrade) throw new Error(`Skill tree node without an upgrade page: ${entry.id}`);
@@ -26,7 +32,7 @@ export function WikiSection({ section }: { section: Section }) {
 	return <WikiShell title={section.title} section={section} hatnote={section.hatnote}>
 		<WikiStructuredData title={section.title} description={section.intro} href={section.href} />
 		<p>{section.intro}</p>
-		{tree && nodes && currencyIcon ? <SkillTreeExplorer tree={tree} nodes={nodes} currencyIcon={currencyIcon} /> : <CatalogTable pages={getWikiPages(section.id)} />}
+		{tree && nodes && currencyIcon ? <SkillTreeExplorer tree={tree} nodes={nodes} currencyIcon={currencyIcon} /> : categories.length > 1 ? categories.map((category) => <section className="classic-section" id={slugify(category)} key={category}><h2>{category}</h2><CatalogTable pages={pages.filter((page) => page.category === category)} /></section>) : <CatalogTable pages={pages} />}
 		{section.tables.map((table) => <SectionTable table={table} key={table.title} />)}
 		<CatalogNavigation />
 	</WikiShell>;

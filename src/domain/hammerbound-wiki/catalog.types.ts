@@ -86,7 +86,7 @@ export interface WikiPage extends WikiTooltip {
 	capture?: string;
 	sections?: WikiMechanicSection[];
 	animation?: WikiAnimation;
-	tile?: WikiAsset;
+	category?: string;
 	hatnote?: WikiHatnote;
 	gallery?: { title: string; items: { title: string; caption: string; icon: WikiAsset }[] };
 	hammer?: {

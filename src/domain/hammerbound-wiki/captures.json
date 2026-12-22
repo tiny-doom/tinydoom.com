@@ -1,1 +1,376 @@
-{}
+{
+  "metal-copper": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/metal-copper.png",
+      "width": 615,
+      "height": 285
+    },
+    "animation": {
+      "src": "/wiki/hammerbound/captures/metal-copper.webp",
+      "width": 615,
+      "height": 285
+    },
+    "caption": "Charged blows flatten Copper’s ordinary bump.",
+    "callouts": [
+      {
+        "x": 288,
+        "y": 159,
+        "label": "bump"
+      },
+      {
+        "x": 330,
+        "y": 60,
+        "label": "hammer"
+      }
+    ]
+  },
+  "metal-gold": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/metal-gold.png",
+      "width": 510,
+      "height": 180
+    },
+    "animation": {
+      "src": "/wiki/hammerbound/captures/metal-gold.webp",
+      "width": 510,
+      "height": 180
+    },
+    "caption": "Gold’s finishing hit holds flat, then its rubber bump springs back up.",
+    "callouts": [
+      {
+        "x": 327,
+        "y": 69,
+        "label": "spring-back bump"
+      }
+    ]
+  },
+  "metal-mithril": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/metal-mithril.png",
+      "width": 570,
+      "height": 285
+    },
+    "animation": {
+      "src": "/wiki/hammerbound/captures/metal-mithril.webp",
+      "width": 570,
+      "height": 285
+    },
+    "caption": "Alternating strikes lower one Mithril bump and raise its partner.",
+    "callouts": [
+      {
+        "x": 192,
+        "y": 159,
+        "label": "left bump"
+      },
+      {
+        "x": 306,
+        "y": 159,
+        "label": "linked bump"
+      }
+    ]
+  },
+  "metal-steel": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/metal-steel.png",
+      "width": 360,
+      "height": 190
+    },
+    "animation": {
+      "src": "/wiki/hammerbound/captures/metal-steel.webp",
+      "width": 360,
+      "height": 190
+    },
+    "caption": "Five taps chip away Steel’s armor before charged blows repair the exposed bump.",
+    "callouts": [
+      {
+        "x": 186,
+        "y": 104,
+        "label": "armor"
+      },
+      {
+        "x": 204,
+        "y": 20,
+        "label": "hammer"
+      }
+    ]
+  },
+  "hammer-pennyroyal": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/hammer-pennyroyal.png",
+      "width": 520,
+      "height": 360
+    },
+    "animation": {
+      "src": "/wiki/hammerbound/captures/hammer-pennyroyal.webp",
+      "width": 520,
+      "height": 360
+    },
+    "caption": "Hold to wind up Pennyroyal, then release onto the bump; the stamina bar drains.",
+    "callouts": [
+      {
+        "x": 222,
+        "y": 196,
+        "label": "bump"
+      },
+      {
+        "x": 198,
+        "y": 342,
+        "label": "stamina"
+      }
+    ]
+  },
+  "hammer-crescendo": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/hammer-crescendo.png",
+      "width": 520,
+      "height": 360
+    },
+    "animation": {
+      "src": "/wiki/hammerbound/captures/hammer-crescendo.webp",
+      "width": 520,
+      "height": 360
+    },
+    "caption": "Blue and red clicks fill the four-note sheet; the fourth strike completes the crescendo.",
+    "callouts": [
+      {
+        "x": 144,
+        "y": 306,
+        "label": "four-note sheet"
+      },
+      {
+        "x": 212,
+        "y": 116,
+        "label": "Crescendo"
+      }
+    ]
+  },
+  "hammer-wildfire": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/hammer-wildfire.png",
+      "width": 520,
+      "height": 360
+    },
+    "animation": {
+      "src": "/wiki/hammerbound/captures/hammer-wildfire.webp",
+      "width": 520,
+      "height": 360
+    },
+    "caption": "Hot-zone strikes raise Wildfire’s heat; bellows cool the sword and lower the meter.",
+    "callouts": [
+      {
+        "x": 194,
+        "y": 342,
+        "label": "heat meter"
+      },
+      {
+        "x": 270,
+        "y": 200,
+        "label": "hot sword"
+      }
+    ]
+  },
+  "hammer-wildfire-bellows": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/hammer-wildfire-bellows.png",
+      "width": 520,
+      "height": 360
+    },
+    "animation": {
+      "src": "/wiki/hammerbound/captures/hammer-wildfire-bellows.webp",
+      "width": 520,
+      "height": 360
+    },
+    "caption": "Wildfire points the bellows at the sword while the heat meter falls.",
+    "callouts": [
+      {
+        "x": 270,
+        "y": 130,
+        "label": "bellows aimed at sword"
+      },
+      {
+        "x": 200,
+        "y": 342,
+        "label": "heat falling"
+      }
+    ]
+  },
+  "hammer-hex": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/hammer-hex.png",
+      "width": 520,
+      "height": 360
+    },
+    "animation": {
+      "src": "/wiki/hammerbound/captures/hammer-hex.webp",
+      "width": 520,
+      "height": 360
+    },
+    "caption": "Hex’s cursor sweeps the element bar; matching charges power a held cast.",
+    "callouts": [
+      {
+        "x": 188,
+        "y": 342,
+        "label": "element cursor"
+      },
+      {
+        "x": 462,
+        "y": 28,
+        "label": "stored charges"
+      }
+    ]
+  },
+  "hammer-hex-fire": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/hammer-hex-fire.png",
+      "width": 520,
+      "height": 360
+    },
+    "animation": {
+      "src": "/wiki/hammerbound/captures/hammer-hex-fire.webp",
+      "width": 520,
+      "height": 360
+    },
+    "caption": "Three fire charges power a held fire cast that repairs the whole sword.",
+    "callouts": [
+      {
+        "x": 224,
+        "y": 196,
+        "label": "fire cast"
+      },
+      {
+        "x": 462,
+        "y": 28,
+        "label": "fire charges"
+      }
+    ]
+  },
+  "hammer-hex-magic": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/hammer-hex-magic.png",
+      "width": 520,
+      "height": 360
+    },
+    "animation": {
+      "src": "/wiki/hammerbound/captures/hammer-hex-magic.webp",
+      "width": 520,
+      "height": 360
+    },
+    "caption": "Three magic charges discharge lightning and repair the whole sword.",
+    "callouts": [
+      {
+        "x": 226,
+        "y": 192,
+        "label": "lightning cast"
+      },
+      {
+        "x": 462,
+        "y": 28,
+        "label": "magic charges"
+      }
+    ]
+  },
+  "hammer-hex-frost": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/hammer-hex-frost.png",
+      "width": 780,
+      "height": 540
+    },
+    "animation": {
+      "src": "/wiki/hammerbound/captures/hammer-hex-frost.webp",
+      "width": 780,
+      "height": 540
+    },
+    "caption": "A second frost charge freezes and shatters the sword.",
+    "callouts": [
+      {
+        "x": 339,
+        "y": 330,
+        "label": "frozen sword"
+      },
+      {
+        "x": 300,
+        "y": 513,
+        "label": "frost zones"
+      }
+    ]
+  },
+  "hammer-hex-overload-fire": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/hammer-hex-overload-fire.png",
+      "width": 520,
+      "height": 360
+    },
+    "animation": {
+      "src": "/wiki/hammerbound/captures/hammer-hex-overload-fire.webp",
+      "width": 520,
+      "height": 360
+    },
+    "caption": "A fifth fire charge overloads Hex and melts the forge equipment.",
+    "callouts": [
+      {
+        "x": 222,
+        "y": 226,
+        "label": "melting equipment"
+      },
+      {
+        "x": 420,
+        "y": 28,
+        "label": "five fire charges"
+      }
+    ]
+  },
+  "hammer-crescendo-bar": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/hammer-crescendo-bar.png",
+      "width": 381,
+      "height": 162
+    },
+    "caption": "",
+    "callouts": []
+  },
+  "hammer-singularity-bar": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/hammer-singularity-bar.png",
+      "width": 321,
+      "height": 48
+    },
+    "caption": "",
+    "callouts": []
+  },
+  "hammer-coup-de-grace-bar": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/hammer-coup-de-grace-bar.png",
+      "width": 321,
+      "height": 48
+    },
+    "caption": "",
+    "callouts": []
+  },
+  "hammer-hex-bar": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/hammer-hex-bar.png",
+      "width": 321,
+      "height": 48
+    },
+    "caption": "",
+    "callouts": []
+  },
+  "hammer-pennyroyal-bar": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/hammer-pennyroyal-bar.png",
+      "width": 321,
+      "height": 48
+    },
+    "caption": "",
+    "callouts": []
+  },
+  "hammer-wildfire-bar": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/hammer-wildfire-bar.png",
+      "width": 321,
+      "height": 48
+    },
+    "caption": "",
+    "callouts": []
+  }
+}

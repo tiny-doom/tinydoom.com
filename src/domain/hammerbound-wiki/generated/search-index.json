@@ -952,172 +952,84 @@
     "keywords": "voidstars voidstars currency voidstars come from prestige, and they buy upgrades in the void skill tree that you keep for good.  how it works prestige starts your climb over. you lose your marbles and normal upgrades, but keep your void upgrades, achievements and remembered hammers. the more marbles you earned in the climb, the more voidstars you get, though each extra one takes more marbles than the last.   how many voidstars? marbles earned in the climb voidstars [[100000,1],[1000000,3],[10000000,10],[100000000,31],[1000000000,100]]"
   },
   {
-    "id": "achievements/photo-finish",
-    "title": "Photo Finish",
-    "summary": "Fix a sword with under half a second left.",
-    "section": "Achievements",
-    "href": "/wiki/hammerbound/achievements/photo-finish",
-    "keywords": "photo finish photo finish achievements fix a sword with under half a second left.     "
-  },
-  {
-    "id": "achievements/one-hit-wonder",
-    "title": "One Hit Wonder",
-    "summary": "Fix a sword in a single strike.",
-    "section": "Achievements",
-    "href": "/wiki/hammerbound/achievements/one-hit-wonder",
-    "keywords": "one hit wonder one hit wonder achievements fix a sword in a single strike.     "
-  },
-  {
-    "id": "achievements/flawless",
-    "title": "Can't Touch This",
-    "summary": "Finish a full run without a bad hit.",
-    "section": "Achievements",
-    "href": "/wiki/hammerbound/achievements/flawless",
-    "keywords": "can't touch this flawless achievements finish a full run without a bad hit.     "
-  },
-  {
-    "id": "achievements/in-the-pocket",
-    "title": "In The Pocket",
-    "summary": "Reach the top streak tier.",
-    "section": "Achievements",
-    "href": "/wiki/hammerbound/achievements/in-the-pocket",
-    "keywords": "in the pocket in the pocket achievements reach the top streak tier.     "
-  },
-  {
-    "id": "achievements/first-break",
-    "title": "And Don't F*** It Up",
-    "summary": "Break your first blade.",
-    "section": "Achievements",
-    "href": "/wiki/hammerbound/achievements/first-break",
-    "keywords": "and don't f*** it up first break achievements break your first blade.     "
-  },
-  {
-    "id": "achievements/scrap-metal-dealer",
-    "title": "Scrap Metal Dealer",
-    "summary": "Break 50 swords.",
-    "section": "Achievements",
-    "href": "/wiki/hammerbound/achievements/scrap-metal-dealer",
-    "keywords": "scrap metal dealer scrap metal dealer achievements break 50 swords.     "
-  },
-  {
-    "id": "achievements/meltdown",
-    "title": "Meltdown",
-    "summary": "Melt a sword into a puddle.",
-    "section": "Achievements",
-    "href": "/wiki/hammerbound/achievements/meltdown",
-    "keywords": "meltdown meltdown achievements melt a sword into a puddle. secret true    "
-  },
-  {
-    "id": "achievements/overcharged",
-    "title": "Magsimum",
-    "summary": "Overload Hex with five matching elements.",
-    "section": "Achievements",
-    "href": "/wiki/hammerbound/achievements/overcharged",
-    "keywords": "magsimum overcharged achievements overload hex with five matching elements. secret true    "
-  },
-  {
-    "id": "achievements/have-an-ice-day",
-    "title": "Have An Ice Day",
-    "summary": "Shatter a sword by collecting two frost elements.",
-    "section": "Achievements",
-    "href": "/wiki/hammerbound/achievements/have-an-ice-day",
-    "keywords": "have an ice day have an ice day achievements shatter a sword by collecting two frost elements. secret true    "
-  },
-  {
-    "id": "achievements/instant-regret",
-    "title": "You Basically Suck",
-    "summary": "Break a sword with the first strike of a run.",
-    "section": "Achievements",
-    "href": "/wiki/hammerbound/achievements/instant-regret",
-    "keywords": "you basically suck instant regret achievements break a sword with the first strike of a run. secret true    "
-  },
-  {
-    "id": "achievements/rock-bottom",
-    "title": "Rock Bottom",
-    "summary": "Break a sword while holding no marbles.",
-    "section": "Achievements",
-    "href": "/wiki/hammerbound/achievements/rock-bottom",
-    "keywords": "rock bottom rock bottom achievements break a sword while holding no marbles. secret true    "
-  },
-  {
-    "id": "achievements/hit-the-ground-running",
-    "title": "Hit the Ground Running",
-    "summary": "Fix the first sword within five seconds.",
-    "section": "Achievements",
-    "href": "/wiki/hammerbound/achievements/hit-the-ground-running",
-    "keywords": "hit the ground running hit the ground running achievements fix the first sword within five seconds.     "
-  },
-  {
-    "id": "achievements/icarus",
-    "title": "Icarus",
-    "summary": "Ride Wildfire's hot pocket for five seconds without melting.",
-    "section": "Achievements",
-    "href": "/wiki/hammerbound/achievements/icarus",
-    "keywords": "icarus icarus achievements ride wildfire's hot pocket for five seconds without melting.     "
-  },
-  {
-    "id": "achievements/running-on-fumes",
-    "title": "Running on Fumes",
-    "summary": "Fix a sword while exhausted.",
-    "section": "Achievements",
-    "href": "/wiki/hammerbound/achievements/running-on-fumes",
-    "keywords": "running on fumes running on fumes achievements fix a sword while exhausted.     "
-  },
-  {
-    "id": "achievements/lucky-thirteen",
-    "title": "Tryhard",
-    "summary": "Fix 13 swords in one run.",
-    "section": "Achievements",
-    "href": "/wiki/hammerbound/achievements/lucky-thirteen",
-    "keywords": "tryhard lucky thirteen achievements fix 13 swords in one run.     "
-  },
-  {
-    "id": "achievements/deja-vu",
-    "title": "Déjà Vú",
-    "summary": "Get the same sword shape and hilt twice in a row.",
-    "section": "Achievements",
-    "href": "/wiki/hammerbound/achievements/deja-vu",
-    "keywords": "deja vu deja vu achievements get the same sword shape and hilt twice in a row. secret true    "
-  },
-  {
-    "id": "achievements/marble-rain",
-    "title": "Overpriced",
-    "summary": "Earn at least 10,000 marbles from one sword.",
-    "section": "Achievements",
-    "href": "/wiki/hammerbound/achievements/marble-rain",
-    "keywords": "overpriced marble rain achievements earn at least 10,000 marbles from one sword.     "
-  },
-  {
-    "id": "achievements/human-metronome",
-    "title": "Human Metronome",
-    "summary": "Land 32 consecutive on-beat Crescendo hits.",
-    "section": "Achievements",
-    "href": "/wiki/hammerbound/achievements/human-metronome",
-    "keywords": "human metronome human metronome achievements land 32 consecutive on-beat crescendo hits.     "
-  },
-  {
-    "id": "achievements/can-opener",
-    "title": "Can Opener",
-    "summary": "Crack Steel armor with one hit.",
-    "section": "Achievements",
-    "href": "/wiki/hammerbound/achievements/can-opener",
-    "keywords": "can opener can opener achievements crack steel armor with one hit.     "
-  },
-  {
-    "id": "achievements/boing",
-    "title": "Boi-oi-oing!",
-    "summary": "Get 3 Gold bouncebacks in a row.",
-    "section": "Achievements",
-    "href": "/wiki/hammerbound/achievements/boing",
-    "keywords": "boi-oi-oing! boing achievements get 3 gold bouncebacks in a row. secret true    "
-  },
-  {
     "id": "achievements/first-fix",
     "title": "Look, Ma!",
     "summary": "Fix your first sword.",
     "section": "Achievements",
     "href": "/wiki/hammerbound/achievements/first-fix",
     "keywords": "look, ma! first fix achievements fix your first sword.     "
+  },
+  {
+    "id": "achievements/steel",
+    "title": "Steel the Show",
+    "summary": "Unlock Steel.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/steel",
+    "keywords": "steel the show steel achievements unlock steel.     "
+  },
+  {
+    "id": "achievements/gold",
+    "title": "Gold Digger",
+    "summary": "Unlock Gold.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/gold",
+    "keywords": "gold digger gold achievements unlock gold.     "
+  },
+  {
+    "id": "achievements/mithril",
+    "title": "My Precious",
+    "summary": "Unlock Mithril.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/mithril",
+    "keywords": "my precious mithril achievements unlock mithril.     "
+  },
+  {
+    "id": "achievements/new-hammer",
+    "title": "Tool Time",
+    "summary": "Unlock a second hammer.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/new-hammer",
+    "keywords": "tool time new hammer achievements unlock a second hammer.     "
+  },
+  {
+    "id": "achievements/order-up",
+    "title": "Order Up!",
+    "summary": "Serve your first cooked order.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/order-up",
+    "keywords": "order up! order up achievements serve your first cooked order.     "
+  },
+  {
+    "id": "achievements/china-shop",
+    "title": "Bull in a China Shop",
+    "summary": "Smash your first smashable.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/china-shop",
+    "keywords": "bull in a china shop china shop achievements smash your first smashable.     "
+  },
+  {
+    "id": "achievements/lost-in-the-void",
+    "title": "Lost in the Void",
+    "summary": "Prestige for the first time.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/lost-in-the-void",
+    "keywords": "lost in the void lost in the void achievements prestige for the first time.     "
+  },
+  {
+    "id": "achievements/abyss",
+    "title": "The Abyss Stares Back",
+    "summary": "Unlock Voidstone.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/abyss",
+    "keywords": "the abyss stares back abyss achievements unlock voidstone.     "
+  },
+  {
+    "id": "achievements/repeat-customers",
+    "title": "Repeat Customers",
+    "summary": "Fix 100 swords.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/repeat-customers",
+    "keywords": "repeat customers repeat customers achievements fix 100 swords.     "
   },
   {
     "id": "achievements/lifetime-service",
@@ -1144,12 +1056,132 @@
     "keywords": "schoolyard superstar marble millionaire achievements hold 1,000,000 marbles.     "
   },
   {
-    "id": "achievements/all-in",
-    "title": "All In",
-    "summary": "Spend your entire balance in the upgrade tree.",
+    "id": "achievements/marble-rain",
+    "title": "Overpriced",
+    "summary": "Earn 10,000 marbles from one sword.",
     "section": "Achievements",
-    "href": "/wiki/hammerbound/achievements/all-in",
-    "keywords": "all in all in achievements spend your entire balance in the upgrade tree.     "
+    "href": "/wiki/hammerbound/achievements/marble-rain",
+    "keywords": "overpriced marble rain achievements earn 10,000 marbles from one sword.     "
+  },
+  {
+    "id": "achievements/scrap-metal-dealer",
+    "title": "Scrap Metal Dealer",
+    "summary": "Break 50 swords.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/scrap-metal-dealer",
+    "keywords": "scrap metal dealer scrap metal dealer achievements break 50 swords.     "
+  },
+  {
+    "id": "achievements/photo-finish",
+    "title": "Photo Finish",
+    "summary": "Fix a sword with under half a second left.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/photo-finish",
+    "keywords": "photo finish photo finish achievements fix a sword with under half a second left.     "
+  },
+  {
+    "id": "achievements/one-hit-wonder",
+    "title": "One Hit Wonder",
+    "summary": "Fix a sword in a single strike.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/one-hit-wonder",
+    "keywords": "one hit wonder one hit wonder achievements fix a sword in a single strike.     "
+  },
+  {
+    "id": "achievements/flawless",
+    "title": "Can't Touch This",
+    "summary": "Earn a Perfect Round.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/flawless",
+    "keywords": "can't touch this flawless achievements earn a perfect round.     "
+  },
+  {
+    "id": "achievements/in-the-pocket",
+    "title": "In the Pocket",
+    "summary": "Reach the top streak tier.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/in-the-pocket",
+    "keywords": "in the pocket in the pocket achievements reach the top streak tier.     "
+  },
+  {
+    "id": "achievements/human-metronome",
+    "title": "Human Metronome",
+    "summary": "Land 32 on-beat Crescendo hits in a row.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/human-metronome",
+    "keywords": "human metronome human metronome achievements land 32 on-beat crescendo hits in a row.     "
+  },
+  {
+    "id": "achievements/icarus",
+    "title": "Icarus",
+    "summary": "Ride Wildfire's hot pocket for five seconds without melting.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/icarus",
+    "keywords": "icarus icarus achievements ride wildfire's hot pocket for five seconds without melting.     "
+  },
+  {
+    "id": "achievements/can-opener",
+    "title": "Can Opener",
+    "summary": "Crack Steel armor with one hit.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/can-opener",
+    "keywords": "can opener can opener achievements crack steel armor with one hit.     "
+  },
+  {
+    "id": "achievements/lucky-thirteen",
+    "title": "Tryhard",
+    "summary": "Fix 13 swords in one run.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/lucky-thirteen",
+    "keywords": "tryhard lucky thirteen achievements fix 13 swords in one run.     "
+  },
+  {
+    "id": "achievements/deja-vu",
+    "title": "Déjà Vu",
+    "summary": "Get the same sword shape and hilt twice in a row.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/deja-vu",
+    "keywords": "deja vu deja vu achievements get the same sword shape and hilt twice in a row.     "
+  },
+  {
+    "id": "achievements/first-break",
+    "title": "And Don't F*** It Up",
+    "summary": "Break your first sword.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/first-break",
+    "keywords": "and don't f*** it up first break achievements break your first sword.     "
+  },
+  {
+    "id": "achievements/have-an-ice-day",
+    "title": "Have An Ice Day",
+    "summary": "Shatter a sword by collecting two frost elements.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/have-an-ice-day",
+    "keywords": "have an ice day have an ice day achievements shatter a sword by collecting two frost elements.     "
+  },
+  {
+    "id": "achievements/instant-regret",
+    "title": "You Basically Suck",
+    "summary": "Break a sword with the first strike of a run.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/instant-regret",
+    "keywords": "you basically suck instant regret achievements break a sword with the first strike of a run.     "
+  },
+  {
+    "id": "achievements/rock-bottom",
+    "title": "Rock Bottom",
+    "summary": "Break a sword while holding no marbles.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/rock-bottom",
+    "keywords": "rock bottom rock bottom achievements break a sword while holding no marbles.     "
+  },
+  {
+    "id": "achievements/meltdown",
+    "title": "Meltdown",
+    "summary": "Melt a sword into a puddle.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/meltdown",
+    "keywords": "meltdown meltdown achievements melt a sword into a puddle.     "
   },
   {
     "id": "achievements/climbing-the-tree",
@@ -1160,27 +1192,27 @@
     "keywords": "stamp collector climbing the tree achievements buy every normal-tree upgrade.     "
   },
   {
-    "id": "achievements/lost-in-the-void",
-    "title": "Lost in the Void",
-    "summary": "Touch the Void Forge.",
+    "id": "achievements/all-hammers",
+    "title": "Tools of the Trade",
+    "summary": "Unlock all six hammers.",
     "section": "Achievements",
-    "href": "/wiki/hammerbound/achievements/lost-in-the-void",
-    "keywords": "lost in the void lost in the void achievements touch the void forge. secret true    "
+    "href": "/wiki/hammerbound/achievements/all-hammers",
+    "keywords": "tools of the trade all hammers achievements unlock all six hammers.     "
   },
   {
-    "id": "achievements/union-break",
-    "title": "Union Break",
-    "summary": "Let a full run pass without swinging.",
+    "id": "achievements/royal-flush",
+    "title": "Royal Flush",
+    "summary": "Earn all four round bonuses.",
     "section": "Achievements",
-    "href": "/wiki/hammerbound/achievements/union-break",
-    "keywords": "union break union break achievements let a full run pass without swinging. secret true    "
+    "href": "/wiki/hammerbound/achievements/royal-flush",
+    "keywords": "royal flush royal flush achievements earn all four round bonuses.     "
   },
   {
-    "id": "achievements/bookworm",
-    "title": "Bookworm",
-    "summary": "Read every upgrade tooltip.",
+    "id": "achievements/void-complete",
+    "title": "Void Where Prohibited",
+    "summary": "Buy every void upgrade.",
     "section": "Achievements",
-    "href": "/wiki/hammerbound/achievements/bookworm",
-    "keywords": "bookworm bookworm achievements read every upgrade tooltip.     "
+    "href": "/wiki/hammerbound/achievements/void-complete",
+    "keywords": "void where prohibited void complete achievements buy every void upgrade.     "
   }
 ]

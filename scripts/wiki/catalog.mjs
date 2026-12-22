@@ -14,43 +14,11 @@ const SECTIONS = [
 	["currency", "Currency", null, "Marbles buy upgrades in the normal skill tree, Voidstars in the void skill tree."],
 	["cooksmithing", "Cooksmithing", `${SKILL_ICONS}/normal/small/cooksmithing/chef_hat.png`, "Sometimes a customer wants food instead of a sword. Every dish is its own little game."],
 	["smashing", "Blacksmashing", `${SKILL_ICONS}/normal/small/hammer/hammer_impact.png`, "Smash things on the anvil for extra marbles."],
-	["achievements", "Achievements", `${SKILL_ICONS}/void/small/earnings/crown.png`, "Every achievement in the game, secret ones included."],
+	["achievements", "Achievements", `${SKILL_ICONS}/void/small/earnings/crown.png`, "Every achievement in the game."],
 	["skills", "Normal skill tree", `${SKILL_ICONS}/normal/small/earnings/coin_gold.png`, "Spend marbles here between runs to unlock hammers, metals, cooksmithing and more. Drag to look around, and click a skill to read about it."],
 	["void-skills", "Void skill tree", `${SKILL_ICONS}/void/small/epilogue/spiral.png`, "Spend Voidstars from prestige here. These upgrades stay with you for good. Drag to look around, and click a skill to read about it."],
 	["streak-and-stamina", "Streak & stamina", `${SKILL_ICONS}/normal/small/furnace/flame_small.png`, "Your streak raises your pay. Stamina limits how often you can swing.", false],
 ];
-const ELEMENTS = "ui/hex/element_bar.tscn";
-const ACHIEVEMENT_ICONS = {
-	PHOTO_FINISH: `${SKILL_ICONS}/normal/small/hammer/hammer_blur.png`,
-	ONE_HIT_WONDER: `${SKILL_ICONS}/normal/small/hammer/hammer_impact.png`,
-	FLAWLESS: `${SKILL_ICONS}/normal/small/mercy/sword_kind.png`,
-	IN_THE_POCKET: `${SKILL_ICONS}/normal/small/furnace/flame_big.png`,
-	FIRST_BREAK: `${SKILL_ICONS}/void/small/darkness_grows/crack_purple.png`,
-	SCRAP_METAL_DEALER: `${SKILL_ICONS}/void/small/end/ingot_void_warped.png`,
-	MELTDOWN: `${SKILL_ICONS}/void/small/hammer/hammer_wildfire_remembered.png`,
-	OVERCHARGED: [ELEMENTS, "AtlasTexture_magic_icon"],
-	HAVE_AN_ICE_DAY: [ELEMENTS, "AtlasTexture_frost_icon"],
-	INSTANT_REGRET: `${SKILL_ICONS}/void/small/darkness_grows/cinder_purple.png`,
-	ROCK_BOTTOM: `${SKILL_ICONS}/normal/small/earnings/coin_copper.png`,
-	HIT_THE_GROUND_RUNNING: `${SKILL_ICONS}/normal/small/hammer/hammer_swing.png`,
-	ICARUS: `${SKILL_ICONS}/normal/small/furnace/sun.png`,
-	RUNNING_ON_FUMES: `${SKILL_ICONS}/normal/small/bellows/bellows_2.png`,
-	LUCKY_THIRTEEN: `${SKILL_ICONS}/normal/small/mercy/hand_gripping_hammer.png`,
-	DEJA_VU: `${SKILL_ICONS}/void/small/wisdom/two_suns.png`,
-	MARBLE_RAIN: `${SKILL_ICONS}/normal/small/earnings/coin_gold.png`,
-	HUMAN_METRONOME: `${SKILL_ICONS}/void/small/game_changer/anvil_musical.png`,
-	CAN_OPENER: `${SKILL_ICONS}/normal/small/ingots/ingots_steel.png`,
-	BOING: `${SKILL_ICONS}/normal/small/ingots/ingots_gold.png`,
-	FIRST_FIX: `${SKILL_ICONS}/normal/small/hammer/hammer_copper.png`,
-	LIFETIME_SERVICE: `${SKILL_ICONS}/normal/small/mercy/seal_royal.png`,
-	MARBLE_PILE: `${SKILL_ICONS}/void/small/wisdom/coins_ghostly.png`,
-	MARBLE_MILLIONAIRE: `${SKILL_ICONS}/void/small/earnings/diamond.png`,
-	ALL_IN: `${SKILL_ICONS}/normal/small/earnings/handshake.png`,
-	CLIMBING_THE_TREE: `${SKILL_ICONS}/void/small/epilogue/mountain_gold.png`,
-	LOST_IN_THE_VOID: `${SKILL_ICONS}/void/small/epilogue/sun_purple.png`,
-	UNION_BREAK: `${SKILL_ICONS}/normal/small/furnace/moon.png`,
-	BOOKWORM: `${SKILL_ICONS}/void/small/game_changer/brain_radiating.png`,
-};
 const MARBLE_TIERS = { PEBBLE: "Pebble", TRIBLE: "Tribble", EMERARBLE: "Emerarble", MARBLE: "Marble", STARBLE: "Starble", SPARKLE: "Sparkle" };
 
 function plain(text) {
@@ -90,30 +58,6 @@ export async function generateCatalog({ source, images, revision, crescendo }) {
 	const pages = [];
 	const sections = [];
 	for (const [id, title, icon, intro, nav = true] of SECTIONS) sections.push({ id, title, href: `${ROOT}/${id}`, intro, icon: icon && await images.copy(icon), nav, tables: [] });
-	const achievementTile = async (icon, key) => {
-		const theme = icon.source.includes("/void/") ? "void" : "normal";
-		const background = await images.copy(`${SKILL_ICONS}/${theme}/large/bgs/${theme === "void" ? "bg_big_dark" : "bg_big_beige"}.png`);
-		const frame = await images.copy(`${SKILL_ICONS}/${theme}/large/frames/${theme === "void" ? "frame_big_purple" : "frame_big_gold"}.png`);
-		const sprite = icon.frame ?? { x: 0, y: 0, width: icon.width, height: icon.height };
-		const scale = Math.max(1, Math.floor(32 / Math.max(sprite.width, sprite.height)));
-		const tile = createCanvas(frame.width, frame.height);
-		const context = tile.getContext("2d");
-		context.imageSmoothingEnabled = false;
-		context.fillStyle = "#191219";
-		context.fillRect(0, 0, tile.width, tile.height);
-		context.drawImage(await images.load(background), (tile.width - background.width) / 2, (tile.height - background.height) / 2);
-		context.drawImage(await images.load(icon), sprite.x, sprite.y, sprite.width, sprite.height, Math.round((tile.width - sprite.width * scale) / 2), Math.round((tile.height - sprite.height * scale) / 2), sprite.width * scale, sprite.height * scale);
-		context.drawImage(await images.load(frame), 0, 0);
-		return images.composite(`achievements/${key}.png`, tile, [background, icon, frame]);
-	};
-	const atlasIcon = async (sceneFile, id) => {
-		const scene = await source(sceneFile);
-		const block = scene.match(new RegExp(`\\[sub_resource type="AtlasTexture" id="${id}"\\]\\natlas = ExtResource\\("([^"]+)"\\)\\nregion = Rect2\\(([^)]+)\\)`));
-		const texture = scene.match(new RegExp(`\\[ext_resource type="Texture2D"[^\\n]*path="res://([^"]+)"[^\\n]*id="${block[1]}"`))[1];
-		const [x, y, width, height] = block[2].split(",").map(Number);
-		const asset = await images.copy(texture);
-		return asset && { ...asset, frame: { x, y, width, height } };
-	};
 	const sourceRefs = (file, symbol) => [{ file, ...(symbol ? { symbol } : {}) }];
 	const fact = (name, amount, file, symbol, unit) => ({ label: name, value: amount, ...(unit ? { unit } : {}), sources: sourceRefs(file, symbol) });
 	const id = (section, key) => `${section}/${key}`;
@@ -375,21 +319,18 @@ export async function generateCatalog({ source, images, revision, crescendo }) {
 
 	const achievementsFile = "utils/global/achievement_manager.gd";
 	const achievements = await source(achievementsFile);
-	const references = declarations(achievements);
-	const thresholds = value(achievements, "THRESHOLDS", references);
-	const achievementDocs = "tools/steam/achievements.md";
-	for (const row of markdownRows(await source(achievementDocs)).filter((entry) => entry[0].startsWith("ACH_"))) {
-		const [apiName, title, description, hidden] = row;
-		if (!(apiName in thresholds)) throw new Error(`Steam achievement missing from game thresholds: ${apiName}`);
-		const summary = thresholds[apiName] > 1 ? description.replace(/\b(?:\d[\d,]*|three)\b/i, thresholds[apiName].toLocaleString("en-US")) : description;
-		const iconSpec = ACHIEVEMENT_ICONS[apiName.replace(/^ACH_/, "")];
-		if (!iconSpec) throw new Error(`Achievement has no wiki icon: ${apiName}`);
-		const icon = Array.isArray(iconSpec) ? await atlasIcon(...iconSpec) : await images.copy(iconSpec);
-		add("achievements", slug(apiName.replace(/^ACH_/, "")), title, summary, {
-			icon,
-			tile: await achievementTile(icon, slug(apiName.replace(/^ACH_/, ""))),
-			facts: [fact("Progress target", thresholds[apiName], achievementsFile, "THRESHOLDS"), fact("Hidden on Steam", hidden === "yes", achievementDocs, apiName)],
-			sources: [...sourceRefs(achievementsFile, apiName), ...sourceRefs(achievementDocs, apiName)],
+	const achievementDocs = "docs/achievements.md";
+	let category = null;
+	for (const line of (await source(achievementDocs)).split("\n")) {
+		if (line.startsWith("## ")) category = line.slice(3).trim();
+		if (!line.startsWith("| ACH_")) continue;
+		const [apiName, title, description] = line.split("|").slice(1, -1).map((cell) => plain(cell));
+		if (!achievements.includes(apiName.replace(/^ACH_/, ""))) throw new Error(`Achievement missing from achievement_manager.gd: ${apiName}`);
+		const iconFile = `assets/visual/achievements/${apiName}.png`;
+		add("achievements", slug(apiName.replace(/^ACH_/, "")), title, description, {
+			category,
+			icon: await images.copy(iconFile),
+			sources: [...sourceRefs(achievementsFile, apiName), ...sourceRefs(achievementDocs, apiName), ...sourceRefs(iconFile)],
 		});
 	}
 

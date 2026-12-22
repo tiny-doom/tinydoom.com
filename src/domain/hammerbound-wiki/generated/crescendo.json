@@ -127,7 +127,7 @@
     "#e83b3b"
   ],
   "sources": {
-    "revision": "514fe36d1b33b1a51ba8cc41d5e1799655f3972e",
+    "revision": "8bee83f8d0de62145f19286ddc09653133872a3a",
     "files": {
       "mechanics/forge/hammers/crescendo/crescendo.gd": "0068f06e1f1c5efaec1e685c1f30144fd031e506b820343c359b92bb1a31d731",
       "mechanics/forge/hammers/crescendo/crescendo_sheet.gd": "83383fee9fcc855eb653d3cd3deea52e2f79f6886a6f73a8bcecc28dea17d905",
@@ -160,7 +160,7 @@
       "mechanics/forge/hammers/hex/hex.tscn": "ea7a4073d5f0d062ccc3f9d9c0ff0556d01f305d6eb63a345f223c1e97e5f90e",
       "mechanics/forge/hammers/coup_de_grace/coup_de_grace.tscn": "2d7a41d9a1d2a03b846639d09f9806b413bc87bd538ae83b741af74107d8eb6a",
       "mechanics/forge/hammers/singularity/singularity.tscn": "ad72e9dc442dbbd9fb080570300633b366a735ebda8baa1c73f09f468ebfb333",
-      "utils/global/achievement_manager.gd": "8e94e92668352c45cb402bf0b4224fec354efa322e939c02bd197b231f0a4e27"
+      "utils/global/achievement_manager.gd": "bd063ba141ca7aa0cca01cc23715e4a906afd130c06c9169382bae6eb5176d7c"
     }
   }
 }

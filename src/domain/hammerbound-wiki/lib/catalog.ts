@@ -11,7 +11,6 @@ const catalog: WikiCatalog = {
 		...page,
 		status: catalogChoice(page.status, ["available", "planned", "coming-soon"] as const),
 		icon: catalogAsset(page.icon),
-		tile: catalogAsset(page.tile) ?? undefined,
 		sections: page.sections?.map((section) => ({ ...section, stacks: "stacks" in section ? section.stacks?.map((stack) => ({ ...stack, element: catalogChoice(stack.element, ["frost", "fire", "magic"] as const) })) : undefined })),
 		gallery: page.gallery && { ...page.gallery, items: page.gallery.items.map((item) => ({ ...item, icon: catalogAsset(item.icon) ?? missingAsset(item.title) })) },
 		relations: page.relations.map((relation) => ({ ...relation, kind: catalogChoice(relation.kind, ["requires", "alternative", "demo-requires", "unlocked-by", "related"] as const) })),

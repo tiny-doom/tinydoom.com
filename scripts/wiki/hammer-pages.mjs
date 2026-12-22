@@ -3,12 +3,12 @@ import { functionBody, returnValue, slug, value } from "./godot.mjs";
 
 const HAMMER_METALS = { pennyroyal: 0, crescendo: 1, hex: 2, wildfire: 3, "coup-de-grace": 4, singularity: 6 };
 const ACHIEVEMENTS = {
-	pennyroyal: ["RUNNING_ON_FUMES"],
+	pennyroyal: [],
 	crescendo: ["HUMAN_METRONOME"],
 	wildfire: ["ICARUS", "MELTDOWN"],
-	hex: ["OVERCHARGED", "HAVE_AN_ICE_DAY"],
-	"coup-de-grace": ["FLAWLESS", "RUNNING_ON_FUMES"],
-	singularity: ["ONE_HIT_WONDER", "MARBLE_RAIN"],
+	hex: ["HAVE_AN_ICE_DAY", "MELTDOWN"],
+	"coup-de-grace": [],
+	singularity: ["ONE_HIT_WONDER"],
 };
 
 const PLAYSTYLES = { pennyroyal: "Stamina and heat", crescendo: "Rhythm", wildfire: "Heat meter", hex: "Elements and spells", "coup-de-grace": "Stamina and heat", singularity: "Charge meter" };
