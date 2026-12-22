@@ -499,56 +499,6 @@
       }
     ]
   },
-  "dish-wine": {
-    "still": {
-      "src": "/wiki/hammerbound/captures/dish-wine.png",
-      "width": 350,
-      "height": 310
-    },
-    "animation": {
-      "src": "/wiki/hammerbound/captures/dish-wine.webp",
-      "width": 350,
-      "height": 310
-    },
-    "caption": "Hold to pour wine and release at the goblet’s line for a perfect pour.",
-    "callouts": [
-      {
-        "x": 122,
-        "y": 146,
-        "label": "fill line"
-      },
-      {
-        "x": 192,
-        "y": 54,
-        "label": "pouring jug"
-      }
-    ]
-  },
-  "dish-roast": {
-    "still": {
-      "src": "/wiki/hammerbound/captures/dish-roast.png",
-      "width": 370,
-      "height": 280
-    },
-    "animation": {
-      "src": "/wiki/hammerbound/captures/dish-roast.webp",
-      "width": 370,
-      "height": 280
-    },
-    "caption": "Reverse the salt box’s direction to shake pinches onto the roast.",
-    "callouts": [
-      {
-        "x": 132,
-        "y": 160,
-        "label": "roast"
-      },
-      {
-        "x": 180,
-        "y": 66,
-        "label": "salt box"
-      }
-    ]
-  },
   "smash-smashing": {
     "still": {
       "src": "/wiki/hammerbound/captures/smash-smashing.png",

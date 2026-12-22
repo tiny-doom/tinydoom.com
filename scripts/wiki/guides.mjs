@@ -1,7 +1,8 @@
 const HAMMERS = {
 	pennyroyal: {
 		hook: "The forgiving starter: wind up, let go, and bring the hammer down on the bump.",
-		paragraphs: ["Hold the left mouse button to wind up a swing and let go to strike. Every wound-up swing takes a bite out of the green stamina bar, and it fills back up while you rest.", "Pennyroyal likes the sword warm, and its comfortable heat range is wide. Right click works the bellows.", "Quick little taps are free. They chip Steel armor off without touching your stamina."],
+		paragraphs: ["Hold the left mouse button to wind up a swing and let go to strike. Pennyroyal likes the sword warm, and its comfortable heat range is wide. Right click works the bellows."],
+		sections: [{ title: "The stamina bar", hud: true, text: "Every wound-up swing takes a bite out of the green stamina bar, and it fills back up while you rest. Quick little taps are free, and they chip Steel armor off without touching it." }],
 	},
 	crescendo: {
 		hook: "Hammer to the beat.",
@@ -11,24 +12,29 @@ const HAMMERS = {
 	wildfire: {
 		hook: "Every swing heats the sword, and the hotter it gets, the harder you hit.",
 		sections: [
-			{ title: "Hotter hits harder", text: "Your bar is a heat meter. Every strike pushes it up, and it creeps up by itself too. The higher it is, the more damage each hit does, and the best hits sit just below the top." },
+			{ title: "Hotter hits harder", hud: true, text: "Your bar is a heat meter. Every strike pushes it up, and it creeps up by itself too. The higher it is, the more damage each hit does, and the best hits sit just below the top." },
 			{ title: "Cool it with the bellows", capture: "hammer-wildfire-bellows", text: "Heat only comes down when you aim the bellows at the sword itself and pump with right click. Each puff knocks the meter back." },
 			{ title: "Meltdown", text: "Let the meter reach the top and the sword, the hammer and the anvil all melt. The run ends right there." },
 		],
 	},
 	hex: {
 		hook: "Spellcasting: collect fire or magic, then cast a spell that fixes the whole sword at once.",
-		paragraphs: ["A cursor sweeps back and forth over a bar split into elements. Tap the bump while the cursor is over fire or magic to collect it.", "Collect the same element again and your stack grows. A different element wipes it. With enough of one kind, hold right click to cast."],
+		sections: [{ title: "The element bar", hud: true, text: "A cursor sweeps back and forth over a bar split into elements. Tap the bump while the cursor is over fire or magic to collect it. Collect the same element again and your stack grows. A different element wipes it. With enough of one kind, hold right click to cast." }],
 	},
 	"coup-de-grace": {
 		hook: "A glass cannon: high risk, high reward.",
-		paragraphs: ["Coup de Grâce plays just like Pennyroyal: wind up, let go, and keep the sword at the right heat.", "Every good hit lands {coupBonus} harder. A single mistake breaks the hammer and the sword at once and ends the run, and upgrades that forgive mistakes are ignored."],
-		sections: [{ title: "One mistake", capture: "hammer-coup-de-grace-break", text: "A bad strike shatters the hammer and the sword together." }],
+		paragraphs: ["Every good hit lands {coupBonus} harder. A single mistake breaks the hammer and the sword at once and ends the run, and upgrades that forgive mistakes are ignored."],
+		sections: [
+			{ title: "Stamina and heat", hud: true, text: "Coup de Grâce plays just like Pennyroyal: wind up, let go, and keep the sword at the right heat. Every wound-up swing spends some of the green stamina bar." },
+			{ title: "One mistake", capture: "hammer-coup-de-grace-break", text: "A bad strike shatters the hammer and the sword together." },
+		],
 	},
 	singularity: {
 		hook: "One huge swing at a time.",
-		paragraphs: ["Hold left click and the charge meter fills. Let go while it's inside the purple zone for a superhit: one huge blow that usually fixes the whole sword in one go.", "Let go too early and the hammer fumbles. Hold on too long and the blade shatters."],
-		sections: [{ title: "The superhit streak", capture: "hammer-singularity-superhit", text: "Every superhit in a row raises your [[streak-and-stamina/streak|streak]], up to {comboMax}, and the purple zone shrinks as you climb. One miss resets it." }],
+		sections: [
+			{ title: "The charge meter", hud: true, text: "Hold left click and the charge meter fills. Let go while it's inside the purple zone for a superhit: one huge blow that usually fixes the whole sword in one go. Let go too early and the hammer fumbles. Hold on too long and the blade shatters." },
+			{ title: "The superhit streak", capture: "hammer-singularity-superhit", text: "Every superhit in a row raises your [[streak-and-stamina/streak|streak]], up to {comboMax}, and the purple zone shrinks as you climb. One miss resets it." },
+		],
 	},
 };
 
@@ -160,7 +166,7 @@ export async function addPlayerGuides(pages, source) {
 			page.summary = entry.hook;
 			page.paragraphs = entry.paragraphs ?? [];
 			if (entry.visual) page.visual = entry.visual;
-			if (page.section !== "smashing") page.capture = `${{ hammers: "hammer", metals: "metal", cooksmithing: "dish" }[page.section]}-${page.slug}`;
+			if (page.section !== "smashing" && (page.section !== "cooksmithing" || page.icon)) page.capture = `${{ hammers: "hammer", metals: "metal", cooksmithing: "dish" }[page.section]}-${page.slug}`;
 			if (entry.sections) page.sections = entry.sections;
 			if (!page.sources.some((source) => source.file === files[page.section])) page.sources.push({ file: files[page.section] });
 		} else if (SYSTEMS[page.id]) {

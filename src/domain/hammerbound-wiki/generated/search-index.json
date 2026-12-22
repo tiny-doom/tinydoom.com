@@ -661,7 +661,7 @@
     "summary": "The forgiving starter: wind up, let go, and bring the hammer down on the bump.",
     "section": "Hammers",
     "href": "/wiki/hammerbound/hammers/pennyroyal",
-    "keywords": "pennyroyal pennyroyal hammers the forgiving starter: wind up, let go, and bring the hammer down on the bump.   hold the left mouse button to wind up a swing and let go to strike. every wound-up swing takes a bite out of the green stamina bar, and it fills back up while you rest. pennyroyal likes the sword warm, and its comfortable heat range is wide. right click works the bellows. quick little taps are free. they chip steel armor off without touching your stamina.  "
+    "keywords": "pennyroyal pennyroyal hammers the forgiving starter: wind up, let go, and bring the hammer down on the bump.   hold the left mouse button to wind up a swing and let go to strike. pennyroyal likes the sword warm, and its comfortable heat range is wide. right click works the bellows. the stamina bar every wound-up swing takes a bite out of the green stamina bar, and it fills back up while you rest. quick little taps are free, and they chip steel armor off without touching it. "
   },
   {
     "id": "hammers/crescendo",
@@ -685,7 +685,7 @@
     "summary": "Spellcasting: collect fire or magic, then cast a spell that fixes the whole sword at once.",
     "section": "Hammers",
     "href": "/wiki/hammerbound/hammers/hex",
-    "keywords": "hex hex hammers spellcasting: collect fire or magic, then cast a spell that fixes the whole sword at once.   a cursor sweeps back and forth over a bar split into elements. tap the bump while the cursor is over fire or magic to collect it. collect the same element again and your stack grows. a different element wipes it. with enough of one kind, hold right click to cast. fire spell collect 3 fire and hold right click. the sword glows and every bump settles flat. magic spell collect 3 magic and hold right click. lightning strikes every bump and they straighten at once. frost shatters collect 2 frost and the sword freezes solid and shatters. you lose that sword, and the run goes on. too much of a good thing 5 fire melts the hammer, the sword and the anvil. 5 magic blows the hammer apart. either way, the run ends. "
+    "keywords": "hex hex hammers spellcasting: collect fire or magic, then cast a spell that fixes the whole sword at once.    fire spell collect 3 fire and hold right click. the sword glows and every bump settles flat. magic spell collect 3 magic and hold right click. lightning strikes every bump and they straighten at once. frost shatters collect 2 frost and the sword freezes solid and shatters. you lose that sword, and the run goes on. too much of a good thing 5 fire melts the hammer, the sword and the anvil. 5 magic blows the hammer apart. either way, the run ends. "
   },
   {
     "id": "hammers/coup-de-grace",
@@ -693,7 +693,7 @@
     "summary": "A glass cannon: high risk, high reward.",
     "section": "Hammers",
     "href": "/wiki/hammerbound/hammers/coup-de-grace",
-    "keywords": "coup de grace coup de grace hammers a glass cannon: high risk, high reward.   coup de grace plays just like pennyroyal: wind up, let go, and keep the sword at the right heat. every good hit lands 30% harder. a single mistake breaks the hammer and the sword at once and ends the run, and upgrades that forgive mistakes are ignored. one mistake a bad strike shatters the hammer and the sword together. "
+    "keywords": "coup de grace coup de grace hammers a glass cannon: high risk, high reward.   every good hit lands 30% harder. a single mistake breaks the hammer and the sword at once and ends the run, and upgrades that forgive mistakes are ignored. stamina and heat coup de grace plays just like pennyroyal: wind up, let go, and keep the sword at the right heat. every wound-up swing spends some of the green stamina bar. one mistake a bad strike shatters the hammer and the sword together. "
   },
   {
     "id": "hammers/singularity",
@@ -701,7 +701,7 @@
     "summary": "One huge swing at a time.",
     "section": "Hammers",
     "href": "/wiki/hammerbound/hammers/singularity",
-    "keywords": "singularity singularity hammers one huge swing at a time.   hold left click and the charge meter fills. let go while it's inside the purple zone for a superhit: one huge blow that usually fixes the whole sword in one go. let go too early and the hammer fumbles. hold on too long and the blade shatters. the superhit streak every superhit in a row raises your streak, up to 100×, and the purple zone shrinks as you climb. one miss resets it. "
+    "keywords": "singularity singularity hammers one huge swing at a time.    the charge meter hold left click and the charge meter fills. let go while it's inside the purple zone for a superhit: one huge blow that usually fixes the whole sword in one go. let go too early and the hammer fumbles. hold on too long and the blade shatters. the superhit streak every superhit in a row raises your streak, up to 100×, and the purple zone shrinks as you climb. one miss resets it. "
   },
   {
     "id": "metals/copper",

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "sourceRevision": "8bee83f8d0de62145f19286ddc09653133872a3a",
+  "sourceRevision": "ac6e0a0e26e6328416c000d09b19153916d38d75",
   "trees": {
     "skills": {
       "width": 1316,
@@ -14920,7 +14920,7 @@
       "revision": "2f6518c8116df5d38fff177fc911f60f7f505b8e",
       "author": "Lemonsaurus",
       "message": "Brand exported game binaries\nEntire-Checkpoint: 01KYYHN1QZ5WGW97B1DW35P1F9",
-      "order": 48
+      "order": 49
     },
     "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
   },
@@ -14941,7 +14941,7 @@
           "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
           "author": "Lemonsaurus",
           "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
-          "order": 51
+          "order": 52
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -14964,7 +14964,7 @@
           "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
           "author": "Lemonsaurus",
           "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
-          "order": 51
+          "order": 52
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -15097,7 +15097,7 @@
           "revision": "328a4dd72158df35f08dcb1fc17886d6192bf6d6",
           "author": "Lemonsaurus",
           "message": "🎨 Add new skill icons, UI elements, and placeholder assets\nNew hammer icons for all metal types, menu UI components\n(scrollbars, sliders, toggles, arrows), and placeholder graphics.",
-          "order": 107
+          "order": 108
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
         "frame": {
@@ -15126,7 +15126,7 @@
           "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
           "author": "Lemonsaurus",
           "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
-          "order": 51
+          "order": 52
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -15160,7 +15160,7 @@
           "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
           "author": "Lemonsaurus",
           "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
-          "order": 51
+          "order": 52
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -15195,7 +15195,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -15218,7 +15218,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -15241,7 +15241,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -15264,7 +15264,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -15292,7 +15292,7 @@
           "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
           "author": "Lemonsaurus",
           "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
-          "order": 51
+          "order": 52
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -15341,7 +15341,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -15401,7 +15401,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -15459,7 +15459,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -15513,7 +15513,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -15567,7 +15567,7 @@
           "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
           "author": "Lemonsaurus",
           "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
-          "order": 51
+          "order": 52
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -15625,7 +15625,7 @@
           "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
           "author": "Lemonsaurus",
           "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
-          "order": 51
+          "order": 52
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -15679,7 +15679,7 @@
           "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
           "author": "Lemonsaurus",
           "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
-          "order": 51
+          "order": 52
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -15733,7 +15733,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -15787,7 +15787,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -15841,7 +15841,7 @@
           "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
           "author": "Lemonsaurus",
           "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
-          "order": 51
+          "order": 52
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -15895,7 +15895,7 @@
           "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
           "author": "Lemonsaurus",
           "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
-          "order": 51
+          "order": 52
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -15968,7 +15968,7 @@
           "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
           "author": "Lemonsaurus",
           "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
-          "order": 51
+          "order": 52
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -16045,7 +16045,7 @@
           "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
           "author": "Lemonsaurus",
           "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
-          "order": 51
+          "order": 52
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -16099,7 +16099,7 @@
           "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
           "author": "Lemonsaurus",
           "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
-          "order": 51
+          "order": 52
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -16153,7 +16153,7 @@
           "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
           "author": "Lemonsaurus",
           "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
-          "order": 51
+          "order": 52
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -16218,7 +16218,7 @@
           "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
           "author": "Lemonsaurus",
           "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
-          "order": 13
+          "order": 14
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -16272,7 +16272,7 @@
           "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
           "author": "Lemonsaurus",
           "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
-          "order": 51
+          "order": 52
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -16326,7 +16326,7 @@
           "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
           "author": "Lemonsaurus",
           "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
-          "order": 13
+          "order": 14
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -16380,7 +16380,7 @@
           "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
           "author": "Lemonsaurus",
           "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
-          "order": 51
+          "order": 52
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -16434,7 +16434,7 @@
           "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
           "author": "Lemonsaurus",
           "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
-          "order": 51
+          "order": 52
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -16492,7 +16492,7 @@
           "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
           "author": "Lemonsaurus",
           "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
-          "order": 51
+          "order": 52
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -16546,7 +16546,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -16600,7 +16600,7 @@
           "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
           "author": "Lemonsaurus",
           "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
-          "order": 51
+          "order": 52
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -16654,7 +16654,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -16723,7 +16723,7 @@
           "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
           "author": "Lemonsaurus",
           "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
-          "order": 51
+          "order": 52
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -16777,7 +16777,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -16831,7 +16831,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -16889,7 +16889,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -16947,7 +16947,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -17001,7 +17001,7 @@
           "revision": "a3d978a0845b4f6aaaad634351847d4dd87923f3",
           "author": "Lemonsaurus",
           "message": "feat(upgrade-tree): lay out the full 61-node void tree\nRefs #4",
-          "order": 11
+          "order": 12
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -17055,7 +17055,7 @@
           "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
           "author": "Lemonsaurus",
           "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
-          "order": 13
+          "order": 14
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -17109,7 +17109,7 @@
           "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
           "author": "Lemonsaurus",
           "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
-          "order": 13
+          "order": 14
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -17178,7 +17178,7 @@
           "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
           "author": "Lemonsaurus",
           "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
-          "order": 13
+          "order": 14
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -17232,7 +17232,7 @@
           "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
           "author": "Lemonsaurus",
           "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
-          "order": 13
+          "order": 14
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -17286,7 +17286,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -17348,7 +17348,7 @@
           "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
           "author": "Lemonsaurus",
           "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
-          "order": 51
+          "order": 52
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -17402,7 +17402,7 @@
           "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
           "author": "Lemonsaurus",
           "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
-          "order": 51
+          "order": 52
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -17456,7 +17456,7 @@
           "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
           "author": "Lemonsaurus",
           "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
-          "order": 51
+          "order": 52
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -17510,7 +17510,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -17564,7 +17564,7 @@
           "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
           "author": "Lemonsaurus",
           "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
-          "order": 51
+          "order": 52
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -17618,7 +17618,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -17687,7 +17687,7 @@
           "revision": "4e3b10679d8f100107bf8af7e92a295a7d6fdfa3",
           "author": "Lemonsaurus",
           "message": "Tidy star icon variants into skill_icons/stars",
-          "order": 71
+          "order": 72
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -17753,7 +17753,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -17807,7 +17807,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -17861,7 +17861,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -17915,7 +17915,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -17969,7 +17969,7 @@
           "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
           "author": "Lemonsaurus",
           "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
-          "order": 13
+          "order": 14
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -18023,7 +18023,7 @@
           "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
           "author": "Lemonsaurus",
           "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
-          "order": 13
+          "order": 14
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -18077,7 +18077,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -18131,7 +18131,7 @@
           "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
           "author": "Lemonsaurus",
           "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
-          "order": 13
+          "order": 14
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -18185,7 +18185,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -18251,7 +18251,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -18305,7 +18305,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -18363,7 +18363,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -18417,7 +18417,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -18471,7 +18471,7 @@
           "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
           "author": "Lemonsaurus",
           "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
-          "order": 13
+          "order": 14
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -18525,7 +18525,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -18579,7 +18579,7 @@
           "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
           "author": "Lemonsaurus",
           "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
-          "order": 13
+          "order": 14
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -18633,7 +18633,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -18687,7 +18687,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -18790,7 +18790,7 @@
           "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
           "author": "Lemonsaurus",
           "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
-          "order": 13
+          "order": 14
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -18855,7 +18855,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -18909,7 +18909,7 @@
           "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
           "author": "Lemonsaurus",
           "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
-          "order": 13
+          "order": 14
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -18963,7 +18963,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -19017,7 +19017,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -19086,7 +19086,7 @@
           "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
           "author": "Lemonsaurus",
           "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
-          "order": 13
+          "order": 14
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -19140,7 +19140,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -19194,7 +19194,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -19259,7 +19259,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -19313,7 +19313,7 @@
           "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
           "author": "Lemonsaurus",
           "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
-          "order": 13
+          "order": 14
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -19367,7 +19367,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -19421,7 +19421,7 @@
           "revision": "a3d978a0845b4f6aaaad634351847d4dd87923f3",
           "author": "Lemonsaurus",
           "message": "feat(upgrade-tree): lay out the full 61-node void tree\nRefs #4",
-          "order": 11
+          "order": 12
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -19479,7 +19479,7 @@
           "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
           "author": "Lemonsaurus",
           "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
-          "order": 13
+          "order": 14
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -19533,7 +19533,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -19587,7 +19587,7 @@
           "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
           "author": "Lemonsaurus",
           "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
-          "order": 13
+          "order": 14
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -19641,7 +19641,7 @@
           "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
           "author": "Lemonsaurus",
           "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
-          "order": 13
+          "order": 14
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -19695,7 +19695,7 @@
           "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
           "author": "Lemonsaurus",
           "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
-          "order": 13
+          "order": 14
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -19749,7 +19749,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -19803,7 +19803,7 @@
           "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
           "author": "Lemonsaurus",
           "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
-          "order": 13
+          "order": 14
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -19857,7 +19857,7 @@
           "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
           "author": "Lemonsaurus",
           "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
-          "order": 13
+          "order": 14
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -19915,7 +19915,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -19945,11 +19945,16 @@
         }
       ],
       "paragraphs": [
-        "Hold the left mouse button to wind up a swing and let go to strike. Every wound-up swing takes a bite out of the green stamina bar, and it fills back up while you rest.",
-        "Pennyroyal likes the sword warm, and its comfortable heat range is wide. Right click works the bellows.",
-        "Quick little taps are free. They chip Steel armor off without touching your stamina."
+        "Hold the left mouse button to wind up a swing and let go to strike. Pennyroyal likes the sword warm, and its comfortable heat range is wide. Right click works the bellows."
       ],
       "capture": "hammer-pennyroyal",
+      "sections": [
+        {
+          "title": "The stamina bar",
+          "hud": true,
+          "text": "Every wound-up swing takes a bite out of the green stamina bar, and it fills back up while you rest. Quick little taps are free, and they chip Steel armor off without touching it."
+        }
+      ],
       "hammer": {
         "image": {
           "src": "/wiki/hammerbound/assets/hammer-pennyroyal.png",
@@ -20044,7 +20049,7 @@
           "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
           "author": "Lemonsaurus",
           "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
-          "order": 51
+          "order": 52
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -20146,7 +20151,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -20180,6 +20185,7 @@
       "sections": [
         {
           "title": "Hotter hits harder",
+          "hud": true,
           "text": "Your bar is a heat meter. Every strike pushes it up, and it creeps up by itself too. The higher it is, the more damage each hit does, and the best hits sit just below the top."
         },
         {
@@ -20308,7 +20314,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -20337,10 +20343,7 @@
           "symbol": "AMPLIFIED_HAMMERS"
         }
       ],
-      "paragraphs": [
-        "A cursor sweeps back and forth over a bar split into elements. Tap the bump while the cursor is over fire or magic to collect it.",
-        "Collect the same element again and your stack grows. A different element wipes it. With enough of one kind, hold right click to cast."
-      ],
+      "paragraphs": [],
       "capture": "hammer-hex",
       "sections": [
         {
@@ -20513,7 +20516,7 @@
           "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
           "author": "Lemonsaurus",
           "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
-          "order": 13
+          "order": 14
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -20543,11 +20546,15 @@
         }
       ],
       "paragraphs": [
-        "Coup de Grâce plays just like Pennyroyal: wind up, let go, and keep the sword at the right heat.",
         "Every good hit lands 30% harder. A single mistake breaks the hammer and the sword at once and ends the run, and upgrades that forgive mistakes are ignored."
       ],
       "capture": "hammer-coup-de-grace",
       "sections": [
+        {
+          "title": "Stamina and heat",
+          "hud": true,
+          "text": "Coup de Grâce plays just like Pennyroyal: wind up, let go, and keep the sword at the right heat. Every wound-up swing spends some of the green stamina bar."
+        },
         {
           "title": "One mistake",
           "capture": "hammer-coup-de-grace-break",
@@ -20644,7 +20651,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -20673,12 +20680,14 @@
           "symbol": "AMPLIFIED_HAMMERS"
         }
       ],
-      "paragraphs": [
-        "Hold left click and the charge meter fills. Let go while it's inside the purple zone for a superhit: one huge blow that usually fixes the whole sword in one go.",
-        "Let go too early and the hammer fumbles. Hold on too long and the blade shatters."
-      ],
+      "paragraphs": [],
       "capture": "hammer-singularity",
       "sections": [
+        {
+          "title": "The charge meter",
+          "hud": true,
+          "text": "Hold left click and the charge meter fills. Let go while it's inside the purple zone for a superhit: one huge blow that usually fixes the whole sword in one go. Let go too early and the hammer fumbles. Hold on too long and the blade shatters."
+        },
         {
           "title": "The superhit streak",
           "capture": "hammer-singularity-superhit",
@@ -20776,7 +20785,7 @@
           "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
           "author": "Lemonsaurus",
           "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
-          "order": 51
+          "order": 52
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -20844,7 +20853,7 @@
                 "revision": "373cc07f53eb6efd4fc1e9945040b051cc3b7b6f",
                 "author": "Lemonsaurus",
                 "message": "🎨 Update sword sprites with taller bump dimensions\nExpanded all sword spritesheets to accommodate taller bump regions.\nUpdated blade part scene region rects from (0,4,8,15) to (0,0,8,23)\nto capture full sprite height including wavy sword variants.",
-                "order": 114
+                "order": 115
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -20869,7 +20878,7 @@
                 "revision": "373cc07f53eb6efd4fc1e9945040b051cc3b7b6f",
                 "author": "Lemonsaurus",
                 "message": "🎨 Update sword sprites with taller bump dimensions\nExpanded all sword spritesheets to accommodate taller bump regions.\nUpdated blade part scene region rects from (0,4,8,15) to (0,0,8,23)\nto capture full sprite height including wavy sword variants.",
-                "order": 114
+                "order": 115
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -20894,7 +20903,7 @@
                 "revision": "1636af2b6c9bafe31662dcb1827a6160411ca0cb",
                 "author": "Lemonsaurus",
                 "message": "✨ Add wavy sword shape and improve bellows responsiveness\nAdd new WAVY shape variant for all sword metals with taller bump sprites.\nAdjust bump sprite region to 32px height to accommodate wavy blades.\nMake bellows cursor switch back immediately after pump completes rather\nthan waiting for wind particles to finish.",
-                "order": 115
+                "order": 116
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -20906,13 +20915,6 @@
             }
           }
         ]
-      },
-      "animation": {
-        "src": "/wiki/hammerbound/assets/metals/copper-fix.png",
-        "frameWidth": 150,
-        "frameHeight": 40,
-        "frames": 8,
-        "fps": 4
       },
       "paragraphs": [
         "Hit the bump the way your hammer likes until it's flat."
@@ -20938,7 +20940,7 @@
           "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
           "author": "Lemonsaurus",
           "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
-          "order": 51
+          "order": 52
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -21022,7 +21024,7 @@
                 "revision": "373cc07f53eb6efd4fc1e9945040b051cc3b7b6f",
                 "author": "Lemonsaurus",
                 "message": "🎨 Update sword sprites with taller bump dimensions\nExpanded all sword spritesheets to accommodate taller bump regions.\nUpdated blade part scene region rects from (0,4,8,15) to (0,0,8,23)\nto capture full sprite height including wavy sword variants.",
-                "order": 114
+                "order": 115
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -21047,7 +21049,7 @@
                 "revision": "373cc07f53eb6efd4fc1e9945040b051cc3b7b6f",
                 "author": "Lemonsaurus",
                 "message": "🎨 Update sword sprites with taller bump dimensions\nExpanded all sword spritesheets to accommodate taller bump regions.\nUpdated blade part scene region rects from (0,4,8,15) to (0,0,8,23)\nto capture full sprite height including wavy sword variants.",
-                "order": 114
+                "order": 115
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -21072,7 +21074,7 @@
                 "revision": "1636af2b6c9bafe31662dcb1827a6160411ca0cb",
                 "author": "Lemonsaurus",
                 "message": "✨ Add wavy sword shape and improve bellows responsiveness\nAdd new WAVY shape variant for all sword metals with taller bump sprites.\nAdjust bump sprite region to 32px height to accommodate wavy blades.\nMake bellows cursor switch back immediately after pump completes rather\nthan waiting for wind particles to finish.",
-                "order": 115
+                "order": 116
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -21084,13 +21086,6 @@
             }
           }
         ]
-      },
-      "animation": {
-        "src": "/wiki/hammerbound/assets/metals/steel-armor.png",
-        "frameWidth": 150,
-        "frameHeight": 40,
-        "frames": 11,
-        "fps": 4
       },
       "paragraphs": [
         "A plate of armor sits over the bump. Each hit knocks off one piece, however hard you swing, and it takes 5 hits to clear it.",
@@ -21117,7 +21112,7 @@
           "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
           "author": "Lemonsaurus",
           "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
-          "order": 51
+          "order": 52
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -21204,7 +21199,7 @@
                 "revision": "373cc07f53eb6efd4fc1e9945040b051cc3b7b6f",
                 "author": "Lemonsaurus",
                 "message": "🎨 Update sword sprites with taller bump dimensions\nExpanded all sword spritesheets to accommodate taller bump regions.\nUpdated blade part scene region rects from (0,4,8,15) to (0,0,8,23)\nto capture full sprite height including wavy sword variants.",
-                "order": 114
+                "order": 115
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -21229,7 +21224,7 @@
                 "revision": "373cc07f53eb6efd4fc1e9945040b051cc3b7b6f",
                 "author": "Lemonsaurus",
                 "message": "🎨 Update sword sprites with taller bump dimensions\nExpanded all sword spritesheets to accommodate taller bump regions.\nUpdated blade part scene region rects from (0,4,8,15) to (0,0,8,23)\nto capture full sprite height including wavy sword variants.",
-                "order": 114
+                "order": 115
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -21254,7 +21249,7 @@
                 "revision": "1636af2b6c9bafe31662dcb1827a6160411ca0cb",
                 "author": "Lemonsaurus",
                 "message": "✨ Add wavy sword shape and improve bellows responsiveness\nAdd new WAVY shape variant for all sword metals with taller bump sprites.\nAdjust bump sprite region to 32px height to accommodate wavy blades.\nMake bellows cursor switch back immediately after pump completes rather\nthan waiting for wind particles to finish.",
-                "order": 115
+                "order": 116
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -21266,13 +21261,6 @@
             }
           }
         ]
-      },
-      "animation": {
-        "src": "/wiki/hammerbound/assets/metals/gold-spring-back.png",
-        "frameWidth": 150,
-        "frameHeight": 40,
-        "frames": 15,
-        "fps": 5
       },
       "paragraphs": [
         "Fix the bump as usual. On the finishing hit it may sit flat for a moment, then spring right back up to full.",
@@ -21299,7 +21287,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -21372,7 +21360,7 @@
                 "revision": "373cc07f53eb6efd4fc1e9945040b051cc3b7b6f",
                 "author": "Lemonsaurus",
                 "message": "🎨 Update sword sprites with taller bump dimensions\nExpanded all sword spritesheets to accommodate taller bump regions.\nUpdated blade part scene region rects from (0,4,8,15) to (0,0,8,23)\nto capture full sprite height including wavy sword variants.",
-                "order": 114
+                "order": 115
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -21397,7 +21385,7 @@
                 "revision": "373cc07f53eb6efd4fc1e9945040b051cc3b7b6f",
                 "author": "Lemonsaurus",
                 "message": "🎨 Update sword sprites with taller bump dimensions\nExpanded all sword spritesheets to accommodate taller bump regions.\nUpdated blade part scene region rects from (0,4,8,15) to (0,0,8,23)\nto capture full sprite height including wavy sword variants.",
-                "order": 114
+                "order": 115
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -21422,7 +21410,7 @@
                 "revision": "1636af2b6c9bafe31662dcb1827a6160411ca0cb",
                 "author": "Lemonsaurus",
                 "message": "✨ Add wavy sword shape and improve bellows responsiveness\nAdd new WAVY shape variant for all sword metals with taller bump sprites.\nAdjust bump sprite region to 32px height to accommodate wavy blades.\nMake bellows cursor switch back immediately after pump completes rather\nthan waiting for wind particles to finish.",
-                "order": 115
+                "order": 116
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -21434,13 +21422,6 @@
             }
           }
         ]
-      },
-      "animation": {
-        "src": "/wiki/hammerbound/assets/metals/mithril-seesaw.png",
-        "frameWidth": 150,
-        "frameHeight": 40,
-        "frames": 7,
-        "fps": 3
       },
       "paragraphs": [
         "Hit one bump and it sinks while the other rises, so keep switching sides.",
@@ -21467,7 +21448,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -21540,7 +21521,7 @@
                 "revision": "373cc07f53eb6efd4fc1e9945040b051cc3b7b6f",
                 "author": "Lemonsaurus",
                 "message": "🎨 Update sword sprites with taller bump dimensions\nExpanded all sword spritesheets to accommodate taller bump regions.\nUpdated blade part scene region rects from (0,4,8,15) to (0,0,8,23)\nto capture full sprite height including wavy sword variants.",
-                "order": 114
+                "order": 115
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -21565,7 +21546,7 @@
                 "revision": "373cc07f53eb6efd4fc1e9945040b051cc3b7b6f",
                 "author": "Lemonsaurus",
                 "message": "🎨 Update sword sprites with taller bump dimensions\nExpanded all sword spritesheets to accommodate taller bump regions.\nUpdated blade part scene region rects from (0,4,8,15) to (0,0,8,23)\nto capture full sprite height including wavy sword variants.",
-                "order": 114
+                "order": 115
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -21590,7 +21571,7 @@
                 "revision": "1636af2b6c9bafe31662dcb1827a6160411ca0cb",
                 "author": "Lemonsaurus",
                 "message": "✨ Add wavy sword shape and improve bellows responsiveness\nAdd new WAVY shape variant for all sword metals with taller bump sprites.\nAdjust bump sprite region to 32px height to accommodate wavy blades.\nMake bellows cursor switch back immediately after pump completes rather\nthan waiting for wind particles to finish.",
-                "order": 115
+                "order": 116
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -21602,13 +21583,6 @@
             }
           }
         ]
-      },
-      "animation": {
-        "src": "/wiki/hammerbound/assets/metals/kingsbane-evil-bump.png",
-        "frameWidth": 150,
-        "frameHeight": 40,
-        "frames": 4,
-        "fps": 4
       },
       "paragraphs": [
         "The bump glows with a cursed light. Hit it and your hammer shatters on the spot, and the run is over.",
@@ -21642,7 +21616,7 @@
           "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
           "author": "Lemonsaurus",
           "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
-          "order": 13
+          "order": 14
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -21715,7 +21689,7 @@
                 "revision": "373cc07f53eb6efd4fc1e9945040b051cc3b7b6f",
                 "author": "Lemonsaurus",
                 "message": "🎨 Update sword sprites with taller bump dimensions\nExpanded all sword spritesheets to accommodate taller bump regions.\nUpdated blade part scene region rects from (0,4,8,15) to (0,0,8,23)\nto capture full sprite height including wavy sword variants.",
-                "order": 114
+                "order": 115
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -21740,7 +21714,7 @@
                 "revision": "373cc07f53eb6efd4fc1e9945040b051cc3b7b6f",
                 "author": "Lemonsaurus",
                 "message": "🎨 Update sword sprites with taller bump dimensions\nExpanded all sword spritesheets to accommodate taller bump regions.\nUpdated blade part scene region rects from (0,4,8,15) to (0,0,8,23)\nto capture full sprite height including wavy sword variants.",
-                "order": 114
+                "order": 115
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -21765,7 +21739,7 @@
                 "revision": "1636af2b6c9bafe31662dcb1827a6160411ca0cb",
                 "author": "Lemonsaurus",
                 "message": "✨ Add wavy sword shape and improve bellows responsiveness\nAdd new WAVY shape variant for all sword metals with taller bump sprites.\nAdjust bump sprite region to 32px height to accommodate wavy blades.\nMake bellows cursor switch back immediately after pump completes rather\nthan waiting for wind particles to finish.",
-                "order": 115
+                "order": 116
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -21821,7 +21795,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -21894,7 +21868,7 @@
                 "revision": "373cc07f53eb6efd4fc1e9945040b051cc3b7b6f",
                 "author": "Lemonsaurus",
                 "message": "🎨 Update sword sprites with taller bump dimensions\nExpanded all sword spritesheets to accommodate taller bump regions.\nUpdated blade part scene region rects from (0,4,8,15) to (0,0,8,23)\nto capture full sprite height including wavy sword variants.",
-                "order": 114
+                "order": 115
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -21919,7 +21893,7 @@
                 "revision": "373cc07f53eb6efd4fc1e9945040b051cc3b7b6f",
                 "author": "Lemonsaurus",
                 "message": "🎨 Update sword sprites with taller bump dimensions\nExpanded all sword spritesheets to accommodate taller bump regions.\nUpdated blade part scene region rects from (0,4,8,15) to (0,0,8,23)\nto capture full sprite height including wavy sword variants.",
-                "order": 114
+                "order": 115
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -21944,7 +21918,7 @@
                 "revision": "1636af2b6c9bafe31662dcb1827a6160411ca0cb",
                 "author": "Lemonsaurus",
                 "message": "✨ Add wavy sword shape and improve bellows responsiveness\nAdd new WAVY shape variant for all sword metals with taller bump sprites.\nAdjust bump sprite region to 32px height to accommodate wavy blades.\nMake bellows cursor switch back immediately after pump completes rather\nthan waiting for wind particles to finish.",
-                "order": 115
+                "order": 116
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -21961,8 +21935,8 @@
         "src": "/wiki/hammerbound/assets/metals/voidstone-bumpocalypse.png",
         "frameWidth": 150,
         "frameHeight": 40,
-        "frames": 18,
-        "fps": 4
+        "frames": 42,
+        "fps": 6
       },
       "paragraphs": [
         "One or two small bumps show up at a time, in random spots, and one hit flattens each one.",
@@ -22000,7 +21974,7 @@
           "revision": "f51bbc30850d1d0d1a2a6772d92f46d606094233",
           "author": "Lemonsaurus",
           "message": "feat(cooking): serve steak orders from a pan you toss and catch\nRefs #14",
-          "order": 41
+          "order": 42
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
         "frame": {
@@ -22127,7 +22101,7 @@
           "revision": "62e708b1eaefed1e3f6b37728797b39d182e932c",
           "author": "Lemonsaurus",
           "message": "feat(cooking): add banana, egg, pancake and waffle orders\nRefs #14",
-          "order": 34
+          "order": 35
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
         "frame": {
@@ -22254,7 +22228,7 @@
           "revision": "62e708b1eaefed1e3f6b37728797b39d182e932c",
           "author": "Lemonsaurus",
           "message": "feat(cooking): add banana, egg, pancake and waffle orders\nRefs #14",
-          "order": 34
+          "order": 35
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
         "frame": {
@@ -22334,27 +22308,7 @@
       "title": "Wine",
       "summary": "Pour the wine to the line in one go.",
       "status": "available",
-      "icon": {
-        "src": "/wiki/hammerbound/assets/game/forge/food/goblet.png",
-        "source": "assets/visual/forge/food/goblet.png",
-        "width": 40,
-        "height": 52,
-        "sha256": "72c3fae483c723eb22db594ab41d50f7a09d673a89e60fab99b8689a4e1d7c16",
-        "provenance": "game-original",
-        "commit": {
-          "revision": "0264e4c0495cf2cedd0a3f63fd7f01659e2ae43c",
-          "author": "Lemonsaurus",
-          "message": "chore(cooking): redraw the wine goblet and jug placeholders as drawn neon art\nRefs #14",
-          "order": 14
-        },
-        "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
-        "frame": {
-          "x": 0,
-          "y": 0,
-          "width": 40,
-          "height": 52
-        }
-      },
+      "icon": null,
       "facts": [
         {
           "label": "Tool",
@@ -22414,8 +22368,7 @@
       "paragraphs": [
         "Hold left click to pour and let go to stop. Aim the stream into the goblet.",
         "The wine sloshes, so it's judged once it settles. Spill over the rim and the order is ruined."
-      ],
-      "capture": "dish-wine"
+      ]
     },
     {
       "id": "cooksmithing/popcorn",
@@ -22495,8 +22448,7 @@
       "paragraphs": [
         "Kernels pop out one by one, faster and faster. Slide the crucible under each one to catch it.",
         "You're paid for how many you catch."
-      ],
-      "capture": "dish-popcorn"
+      ]
     },
     {
       "id": "cooksmithing/roast",
@@ -22506,27 +22458,7 @@
       "title": "Roast",
       "summary": "Salt the roast before time runs out.",
       "status": "available",
-      "icon": {
-        "src": "/wiki/hammerbound/assets/game/forge/food/roast.png",
-        "source": "assets/visual/forge/food/roast.png",
-        "width": 56,
-        "height": 26,
-        "sha256": "10ea593edaf2d59411bfcb803d82713fcce57c49c4d82bdeaaab9d7bb005010a",
-        "provenance": "game-original",
-        "commit": {
-          "revision": "dcbecadda3659d4bbfcdc03773c95799d92accb6",
-          "author": "Lemonsaurus",
-          "message": "chore(cooking): redraw the roast placeholder as a tied joint with a bone\nRefs #14",
-          "order": 17
-        },
-        "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
-        "frame": {
-          "x": 0,
-          "y": 0,
-          "width": 56,
-          "height": 26
-        }
-      },
+      "icon": null,
       "facts": [
         {
           "label": "Tool",
@@ -22607,8 +22539,7 @@
       "paragraphs": [
         "Wiggle the mouse back and forth fast to shake the salt box. Every shake drops a pinch.",
         "Land enough pinches before the timer ends for a perfect roast."
-      ],
-      "capture": "dish-roast"
+      ]
     },
     {
       "id": "smashing/piggy-bank",
@@ -22629,7 +22560,7 @@
           "revision": "3e255d668ea3bf032b57d924894191979cf04932",
           "author": "Lemonsaurus",
           "message": "fix(smashables): use Lara's revised piggy bank, cracked when it flinches\nRefs #156",
-          "order": 3
+          "order": 4
         },
         "reason": "Lara's per-file replacement is newer than the AI-art evidence.",
         "frame": {
@@ -22770,7 +22701,7 @@
           "revision": "527097b370e345b6e7c3da3a160e9c943b7b9aab",
           "author": "Lemonsaurus",
           "message": "feat(smashables): add Lara's vase art\nRefs #156",
-          "order": 9
+          "order": 10
         },
         "reason": "Lara's per-file replacement is newer than the AI-art evidence.",
         "frame": {
@@ -22900,7 +22831,7 @@
           "revision": "0c4705d42902b218518cd868d2b86abf0ebd44b8",
           "author": "Lemonsaurus",
           "message": "feat(smashables): add Lara's teapot art\nRefs #156",
-          "order": 8
+          "order": 9
         },
         "reason": "Lara's per-file replacement is newer than the AI-art evidence.",
         "frame": {
@@ -22975,7 +22906,7 @@
           "revision": "3a0807d961bf14a8b85e415897463f6fa87bb294",
           "author": "Lemonsaurus",
           "message": "feat(smashables): add Lara's watermelon art\nRefs #156",
-          "order": 7
+          "order": 8
         },
         "reason": "Lara's per-file replacement is newer than the AI-art evidence.",
         "frame": {
@@ -23050,7 +22981,7 @@
           "revision": "d6df2d45a2d5a69dfa4fde6a3d1a75f13099dc18",
           "author": "Lemonsaurus",
           "message": "feat(smashables): add Lara's rubber duck art\nRefs #156",
-          "order": 6
+          "order": 7
         },
         "reason": "Lara's per-file replacement is newer than the AI-art evidence.",
         "frame": {
@@ -23476,7 +23407,7 @@
           "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
           "author": "Lemonsaurus",
           "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 102
+          "order": 103
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -23692,7 +23623,7 @@
           "revision": "328a4dd72158df35f08dcb1fc17886d6192bf6d6",
           "author": "Lemonsaurus",
           "message": "🎨 Add new skill icons, UI elements, and placeholder assets\nNew hammer icons for all metal types, menu UI components\n(scrollbars, sliders, toggles, arrows), and placeholder graphics.",
-          "order": 107
+          "order": 108
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
         "frame": {
@@ -23785,7 +23716,7 @@
                 "revision": "75867a2b051c8ad6f009c3a7b9524b172f2fb3a2",
                 "author": "Lemonsaurus",
                 "message": "💰 Extend currency ladder to 39 denominations across 6 marble tiers\nReplaces the single big_round spritesheet with six tier scenes (pebble,\ntrible, emerarble, marble, starble, sparkle), each with its own\nspritesheet, hframes, and collision radius baked in. The ladder now runs\nfrom 1 (pebble) through 100 trillion (sparkle), so the safe currency\nceiling jumps from ~10M to ~10 quadrillion.\n\nThe denomination algorithm gets MIN/MAX bookends (both at 75) so the jar\nfills up across most of the playable range and hard-caps before physics\ngets unhappy. Smallest denominations drop first when over the cap, so the\ntop tiers stay visible at extreme amounts.\n\nmarble.gd is now tier-agnostic: each tier scene pre-configures its\nsprite and shape, the script just picks the frame index per type. The\ncontainer picks the right scene by splitting the type-name prefix.\n\nCLAUDE.md gets a Working Together section: Lemon paints, Claude does\nthe laundry. Visual polish (frame alignment, collision feel, asset\npositioning) is a human task.",
-                "order": 97
+                "order": 98
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -23810,7 +23741,7 @@
                 "revision": "75867a2b051c8ad6f009c3a7b9524b172f2fb3a2",
                 "author": "Lemonsaurus",
                 "message": "💰 Extend currency ladder to 39 denominations across 6 marble tiers\nReplaces the single big_round spritesheet with six tier scenes (pebble,\ntrible, emerarble, marble, starble, sparkle), each with its own\nspritesheet, hframes, and collision radius baked in. The ladder now runs\nfrom 1 (pebble) through 100 trillion (sparkle), so the safe currency\nceiling jumps from ~10M to ~10 quadrillion.\n\nThe denomination algorithm gets MIN/MAX bookends (both at 75) so the jar\nfills up across most of the playable range and hard-caps before physics\ngets unhappy. Smallest denominations drop first when over the cap, so the\ntop tiers stay visible at extreme amounts.\n\nmarble.gd is now tier-agnostic: each tier scene pre-configures its\nsprite and shape, the script just picks the frame index per type. The\ncontainer picks the right scene by splitting the type-name prefix.\n\nCLAUDE.md gets a Working Together section: Lemon paints, Claude does\nthe laundry. Visual polish (frame alignment, collision feel, asset\npositioning) is a human task.",
-                "order": 97
+                "order": 98
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -23835,7 +23766,7 @@
                 "revision": "75867a2b051c8ad6f009c3a7b9524b172f2fb3a2",
                 "author": "Lemonsaurus",
                 "message": "💰 Extend currency ladder to 39 denominations across 6 marble tiers\nReplaces the single big_round spritesheet with six tier scenes (pebble,\ntrible, emerarble, marble, starble, sparkle), each with its own\nspritesheet, hframes, and collision radius baked in. The ladder now runs\nfrom 1 (pebble) through 100 trillion (sparkle), so the safe currency\nceiling jumps from ~10M to ~10 quadrillion.\n\nThe denomination algorithm gets MIN/MAX bookends (both at 75) so the jar\nfills up across most of the playable range and hard-caps before physics\ngets unhappy. Smallest denominations drop first when over the cap, so the\ntop tiers stay visible at extreme amounts.\n\nmarble.gd is now tier-agnostic: each tier scene pre-configures its\nsprite and shape, the script just picks the frame index per type. The\ncontainer picks the right scene by splitting the type-name prefix.\n\nCLAUDE.md gets a Working Together section: Lemon paints, Claude does\nthe laundry. Visual polish (frame alignment, collision feel, asset\npositioning) is a human task.",
-                "order": 97
+                "order": 98
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -23860,7 +23791,7 @@
                 "revision": "75867a2b051c8ad6f009c3a7b9524b172f2fb3a2",
                 "author": "Lemonsaurus",
                 "message": "💰 Extend currency ladder to 39 denominations across 6 marble tiers\nReplaces the single big_round spritesheet with six tier scenes (pebble,\ntrible, emerarble, marble, starble, sparkle), each with its own\nspritesheet, hframes, and collision radius baked in. The ladder now runs\nfrom 1 (pebble) through 100 trillion (sparkle), so the safe currency\nceiling jumps from ~10M to ~10 quadrillion.\n\nThe denomination algorithm gets MIN/MAX bookends (both at 75) so the jar\nfills up across most of the playable range and hard-caps before physics\ngets unhappy. Smallest denominations drop first when over the cap, so the\ntop tiers stay visible at extreme amounts.\n\nmarble.gd is now tier-agnostic: each tier scene pre-configures its\nsprite and shape, the script just picks the frame index per type. The\ncontainer picks the right scene by splitting the type-name prefix.\n\nCLAUDE.md gets a Working Together section: Lemon paints, Claude does\nthe laundry. Visual polish (frame alignment, collision feel, asset\npositioning) is a human task.",
-                "order": 97
+                "order": 98
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -23885,7 +23816,7 @@
                 "revision": "75867a2b051c8ad6f009c3a7b9524b172f2fb3a2",
                 "author": "Lemonsaurus",
                 "message": "💰 Extend currency ladder to 39 denominations across 6 marble tiers\nReplaces the single big_round spritesheet with six tier scenes (pebble,\ntrible, emerarble, marble, starble, sparkle), each with its own\nspritesheet, hframes, and collision radius baked in. The ladder now runs\nfrom 1 (pebble) through 100 trillion (sparkle), so the safe currency\nceiling jumps from ~10M to ~10 quadrillion.\n\nThe denomination algorithm gets MIN/MAX bookends (both at 75) so the jar\nfills up across most of the playable range and hard-caps before physics\ngets unhappy. Smallest denominations drop first when over the cap, so the\ntop tiers stay visible at extreme amounts.\n\nmarble.gd is now tier-agnostic: each tier scene pre-configures its\nsprite and shape, the script just picks the frame index per type. The\ncontainer picks the right scene by splitting the type-name prefix.\n\nCLAUDE.md gets a Working Together section: Lemon paints, Claude does\nthe laundry. Visual polish (frame alignment, collision feel, asset\npositioning) is a human task.",
-                "order": 97
+                "order": 98
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -23910,7 +23841,7 @@
                 "revision": "75867a2b051c8ad6f009c3a7b9524b172f2fb3a2",
                 "author": "Lemonsaurus",
                 "message": "💰 Extend currency ladder to 39 denominations across 6 marble tiers\nReplaces the single big_round spritesheet with six tier scenes (pebble,\ntrible, emerarble, marble, starble, sparkle), each with its own\nspritesheet, hframes, and collision radius baked in. The ladder now runs\nfrom 1 (pebble) through 100 trillion (sparkle), so the safe currency\nceiling jumps from ~10M to ~10 quadrillion.\n\nThe denomination algorithm gets MIN/MAX bookends (both at 75) so the jar\nfills up across most of the playable range and hard-caps before physics\ngets unhappy. Smallest denominations drop first when over the cap, so the\ntop tiers stay visible at extreme amounts.\n\nmarble.gd is now tier-agnostic: each tier scene pre-configures its\nsprite and shape, the script just picks the frame index per type. The\ncontainer picks the right scene by splitting the type-name prefix.\n\nCLAUDE.md gets a Working Together section: Lemon paints, Claude does\nthe laundry. Visual polish (frame alignment, collision feel, asset\npositioning) is a human task.",
-                "order": 97
+                "order": 98
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -23935,7 +23866,7 @@
                 "revision": "75867a2b051c8ad6f009c3a7b9524b172f2fb3a2",
                 "author": "Lemonsaurus",
                 "message": "💰 Extend currency ladder to 39 denominations across 6 marble tiers\nReplaces the single big_round spritesheet with six tier scenes (pebble,\ntrible, emerarble, marble, starble, sparkle), each with its own\nspritesheet, hframes, and collision radius baked in. The ladder now runs\nfrom 1 (pebble) through 100 trillion (sparkle), so the safe currency\nceiling jumps from ~10M to ~10 quadrillion.\n\nThe denomination algorithm gets MIN/MAX bookends (both at 75) so the jar\nfills up across most of the playable range and hard-caps before physics\ngets unhappy. Smallest denominations drop first when over the cap, so the\ntop tiers stay visible at extreme amounts.\n\nmarble.gd is now tier-agnostic: each tier scene pre-configures its\nsprite and shape, the script just picks the frame index per type. The\ncontainer picks the right scene by splitting the type-name prefix.\n\nCLAUDE.md gets a Working Together section: Lemon paints, Claude does\nthe laundry. Visual polish (frame alignment, collision feel, asset\npositioning) is a human task.",
-                "order": 97
+                "order": 98
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -23960,7 +23891,7 @@
                 "revision": "75867a2b051c8ad6f009c3a7b9524b172f2fb3a2",
                 "author": "Lemonsaurus",
                 "message": "💰 Extend currency ladder to 39 denominations across 6 marble tiers\nReplaces the single big_round spritesheet with six tier scenes (pebble,\ntrible, emerarble, marble, starble, sparkle), each with its own\nspritesheet, hframes, and collision radius baked in. The ladder now runs\nfrom 1 (pebble) through 100 trillion (sparkle), so the safe currency\nceiling jumps from ~10M to ~10 quadrillion.\n\nThe denomination algorithm gets MIN/MAX bookends (both at 75) so the jar\nfills up across most of the playable range and hard-caps before physics\ngets unhappy. Smallest denominations drop first when over the cap, so the\ntop tiers stay visible at extreme amounts.\n\nmarble.gd is now tier-agnostic: each tier scene pre-configures its\nsprite and shape, the script just picks the frame index per type. The\ncontainer picks the right scene by splitting the type-name prefix.\n\nCLAUDE.md gets a Working Together section: Lemon paints, Claude does\nthe laundry. Visual polish (frame alignment, collision feel, asset\npositioning) is a human task.",
-                "order": 97
+                "order": 98
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -23985,7 +23916,7 @@
                 "revision": "75867a2b051c8ad6f009c3a7b9524b172f2fb3a2",
                 "author": "Lemonsaurus",
                 "message": "💰 Extend currency ladder to 39 denominations across 6 marble tiers\nReplaces the single big_round spritesheet with six tier scenes (pebble,\ntrible, emerarble, marble, starble, sparkle), each with its own\nspritesheet, hframes, and collision radius baked in. The ladder now runs\nfrom 1 (pebble) through 100 trillion (sparkle), so the safe currency\nceiling jumps from ~10M to ~10 quadrillion.\n\nThe denomination algorithm gets MIN/MAX bookends (both at 75) so the jar\nfills up across most of the playable range and hard-caps before physics\ngets unhappy. Smallest denominations drop first when over the cap, so the\ntop tiers stay visible at extreme amounts.\n\nmarble.gd is now tier-agnostic: each tier scene pre-configures its\nsprite and shape, the script just picks the frame index per type. The\ncontainer picks the right scene by splitting the type-name prefix.\n\nCLAUDE.md gets a Working Together section: Lemon paints, Claude does\nthe laundry. Visual polish (frame alignment, collision feel, asset\npositioning) is a human task.",
-                "order": 97
+                "order": 98
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -24010,7 +23941,7 @@
                 "revision": "75867a2b051c8ad6f009c3a7b9524b172f2fb3a2",
                 "author": "Lemonsaurus",
                 "message": "💰 Extend currency ladder to 39 denominations across 6 marble tiers\nReplaces the single big_round spritesheet with six tier scenes (pebble,\ntrible, emerarble, marble, starble, sparkle), each with its own\nspritesheet, hframes, and collision radius baked in. The ladder now runs\nfrom 1 (pebble) through 100 trillion (sparkle), so the safe currency\nceiling jumps from ~10M to ~10 quadrillion.\n\nThe denomination algorithm gets MIN/MAX bookends (both at 75) so the jar\nfills up across most of the playable range and hard-caps before physics\ngets unhappy. Smallest denominations drop first when over the cap, so the\ntop tiers stay visible at extreme amounts.\n\nmarble.gd is now tier-agnostic: each tier scene pre-configures its\nsprite and shape, the script just picks the frame index per type. The\ncontainer picks the right scene by splitting the type-name prefix.\n\nCLAUDE.md gets a Working Together section: Lemon paints, Claude does\nthe laundry. Visual polish (frame alignment, collision feel, asset\npositioning) is a human task.",
-                "order": 97
+                "order": 98
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -24035,7 +23966,7 @@
                 "revision": "75867a2b051c8ad6f009c3a7b9524b172f2fb3a2",
                 "author": "Lemonsaurus",
                 "message": "💰 Extend currency ladder to 39 denominations across 6 marble tiers\nReplaces the single big_round spritesheet with six tier scenes (pebble,\ntrible, emerarble, marble, starble, sparkle), each with its own\nspritesheet, hframes, and collision radius baked in. The ladder now runs\nfrom 1 (pebble) through 100 trillion (sparkle), so the safe currency\nceiling jumps from ~10M to ~10 quadrillion.\n\nThe denomination algorithm gets MIN/MAX bookends (both at 75) so the jar\nfills up across most of the playable range and hard-caps before physics\ngets unhappy. Smallest denominations drop first when over the cap, so the\ntop tiers stay visible at extreme amounts.\n\nmarble.gd is now tier-agnostic: each tier scene pre-configures its\nsprite and shape, the script just picks the frame index per type. The\ncontainer picks the right scene by splitting the type-name prefix.\n\nCLAUDE.md gets a Working Together section: Lemon paints, Claude does\nthe laundry. Visual polish (frame alignment, collision feel, asset\npositioning) is a human task.",
-                "order": 97
+                "order": 98
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -24060,7 +23991,7 @@
                 "revision": "75867a2b051c8ad6f009c3a7b9524b172f2fb3a2",
                 "author": "Lemonsaurus",
                 "message": "💰 Extend currency ladder to 39 denominations across 6 marble tiers\nReplaces the single big_round spritesheet with six tier scenes (pebble,\ntrible, emerarble, marble, starble, sparkle), each with its own\nspritesheet, hframes, and collision radius baked in. The ladder now runs\nfrom 1 (pebble) through 100 trillion (sparkle), so the safe currency\nceiling jumps from ~10M to ~10 quadrillion.\n\nThe denomination algorithm gets MIN/MAX bookends (both at 75) so the jar\nfills up across most of the playable range and hard-caps before physics\ngets unhappy. Smallest denominations drop first when over the cap, so the\ntop tiers stay visible at extreme amounts.\n\nmarble.gd is now tier-agnostic: each tier scene pre-configures its\nsprite and shape, the script just picks the frame index per type. The\ncontainer picks the right scene by splitting the type-name prefix.\n\nCLAUDE.md gets a Working Together section: Lemon paints, Claude does\nthe laundry. Visual polish (frame alignment, collision feel, asset\npositioning) is a human task.",
-                "order": 97
+                "order": 98
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -24085,7 +24016,7 @@
                 "revision": "75867a2b051c8ad6f009c3a7b9524b172f2fb3a2",
                 "author": "Lemonsaurus",
                 "message": "💰 Extend currency ladder to 39 denominations across 6 marble tiers\nReplaces the single big_round spritesheet with six tier scenes (pebble,\ntrible, emerarble, marble, starble, sparkle), each with its own\nspritesheet, hframes, and collision radius baked in. The ladder now runs\nfrom 1 (pebble) through 100 trillion (sparkle), so the safe currency\nceiling jumps from ~10M to ~10 quadrillion.\n\nThe denomination algorithm gets MIN/MAX bookends (both at 75) so the jar\nfills up across most of the playable range and hard-caps before physics\ngets unhappy. Smallest denominations drop first when over the cap, so the\ntop tiers stay visible at extreme amounts.\n\nmarble.gd is now tier-agnostic: each tier scene pre-configures its\nsprite and shape, the script just picks the frame index per type. The\ncontainer picks the right scene by splitting the type-name prefix.\n\nCLAUDE.md gets a Working Together section: Lemon paints, Claude does\nthe laundry. Visual polish (frame alignment, collision feel, asset\npositioning) is a human task.",
-                "order": 97
+                "order": 98
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -24110,7 +24041,7 @@
                 "revision": "75867a2b051c8ad6f009c3a7b9524b172f2fb3a2",
                 "author": "Lemonsaurus",
                 "message": "💰 Extend currency ladder to 39 denominations across 6 marble tiers\nReplaces the single big_round spritesheet with six tier scenes (pebble,\ntrible, emerarble, marble, starble, sparkle), each with its own\nspritesheet, hframes, and collision radius baked in. The ladder now runs\nfrom 1 (pebble) through 100 trillion (sparkle), so the safe currency\nceiling jumps from ~10M to ~10 quadrillion.\n\nThe denomination algorithm gets MIN/MAX bookends (both at 75) so the jar\nfills up across most of the playable range and hard-caps before physics\ngets unhappy. Smallest denominations drop first when over the cap, so the\ntop tiers stay visible at extreme amounts.\n\nmarble.gd is now tier-agnostic: each tier scene pre-configures its\nsprite and shape, the script just picks the frame index per type. The\ncontainer picks the right scene by splitting the type-name prefix.\n\nCLAUDE.md gets a Working Together section: Lemon paints, Claude does\nthe laundry. Visual polish (frame alignment, collision feel, asset\npositioning) is a human task.",
-                "order": 97
+                "order": 98
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -24135,7 +24066,7 @@
                 "revision": "75867a2b051c8ad6f009c3a7b9524b172f2fb3a2",
                 "author": "Lemonsaurus",
                 "message": "💰 Extend currency ladder to 39 denominations across 6 marble tiers\nReplaces the single big_round spritesheet with six tier scenes (pebble,\ntrible, emerarble, marble, starble, sparkle), each with its own\nspritesheet, hframes, and collision radius baked in. The ladder now runs\nfrom 1 (pebble) through 100 trillion (sparkle), so the safe currency\nceiling jumps from ~10M to ~10 quadrillion.\n\nThe denomination algorithm gets MIN/MAX bookends (both at 75) so the jar\nfills up across most of the playable range and hard-caps before physics\ngets unhappy. Smallest denominations drop first when over the cap, so the\ntop tiers stay visible at extreme amounts.\n\nmarble.gd is now tier-agnostic: each tier scene pre-configures its\nsprite and shape, the script just picks the frame index per type. The\ncontainer picks the right scene by splitting the type-name prefix.\n\nCLAUDE.md gets a Working Together section: Lemon paints, Claude does\nthe laundry. Visual polish (frame alignment, collision feel, asset\npositioning) is a human task.",
-                "order": 97
+                "order": 98
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -24160,7 +24091,7 @@
                 "revision": "75867a2b051c8ad6f009c3a7b9524b172f2fb3a2",
                 "author": "Lemonsaurus",
                 "message": "💰 Extend currency ladder to 39 denominations across 6 marble tiers\nReplaces the single big_round spritesheet with six tier scenes (pebble,\ntrible, emerarble, marble, starble, sparkle), each with its own\nspritesheet, hframes, and collision radius baked in. The ladder now runs\nfrom 1 (pebble) through 100 trillion (sparkle), so the safe currency\nceiling jumps from ~10M to ~10 quadrillion.\n\nThe denomination algorithm gets MIN/MAX bookends (both at 75) so the jar\nfills up across most of the playable range and hard-caps before physics\ngets unhappy. Smallest denominations drop first when over the cap, so the\ntop tiers stay visible at extreme amounts.\n\nmarble.gd is now tier-agnostic: each tier scene pre-configures its\nsprite and shape, the script just picks the frame index per type. The\ncontainer picks the right scene by splitting the type-name prefix.\n\nCLAUDE.md gets a Working Together section: Lemon paints, Claude does\nthe laundry. Visual polish (frame alignment, collision feel, asset\npositioning) is a human task.",
-                "order": 97
+                "order": 98
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -24185,7 +24116,7 @@
                 "revision": "75867a2b051c8ad6f009c3a7b9524b172f2fb3a2",
                 "author": "Lemonsaurus",
                 "message": "💰 Extend currency ladder to 39 denominations across 6 marble tiers\nReplaces the single big_round spritesheet with six tier scenes (pebble,\ntrible, emerarble, marble, starble, sparkle), each with its own\nspritesheet, hframes, and collision radius baked in. The ladder now runs\nfrom 1 (pebble) through 100 trillion (sparkle), so the safe currency\nceiling jumps from ~10M to ~10 quadrillion.\n\nThe denomination algorithm gets MIN/MAX bookends (both at 75) so the jar\nfills up across most of the playable range and hard-caps before physics\ngets unhappy. Smallest denominations drop first when over the cap, so the\ntop tiers stay visible at extreme amounts.\n\nmarble.gd is now tier-agnostic: each tier scene pre-configures its\nsprite and shape, the script just picks the frame index per type. The\ncontainer picks the right scene by splitting the type-name prefix.\n\nCLAUDE.md gets a Working Together section: Lemon paints, Claude does\nthe laundry. Visual polish (frame alignment, collision feel, asset\npositioning) is a human task.",
-                "order": 97
+                "order": 98
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -24210,7 +24141,7 @@
                 "revision": "328a4dd72158df35f08dcb1fc17886d6192bf6d6",
                 "author": "Lemonsaurus",
                 "message": "🎨 Add new skill icons, UI elements, and placeholder assets\nNew hammer icons for all metal types, menu UI components\n(scrollbars, sliders, toggles, arrows), and placeholder graphics.",
-                "order": 107
+                "order": 108
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -24235,7 +24166,7 @@
                 "revision": "328a4dd72158df35f08dcb1fc17886d6192bf6d6",
                 "author": "Lemonsaurus",
                 "message": "🎨 Add new skill icons, UI elements, and placeholder assets\nNew hammer icons for all metal types, menu UI components\n(scrollbars, sliders, toggles, arrows), and placeholder graphics.",
-                "order": 107
+                "order": 108
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -24260,7 +24191,7 @@
                 "revision": "328a4dd72158df35f08dcb1fc17886d6192bf6d6",
                 "author": "Lemonsaurus",
                 "message": "🎨 Add new skill icons, UI elements, and placeholder assets\nNew hammer icons for all metal types, menu UI components\n(scrollbars, sliders, toggles, arrows), and placeholder graphics.",
-                "order": 107
+                "order": 108
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -24285,7 +24216,7 @@
                 "revision": "328a4dd72158df35f08dcb1fc17886d6192bf6d6",
                 "author": "Lemonsaurus",
                 "message": "🎨 Add new skill icons, UI elements, and placeholder assets\nNew hammer icons for all metal types, menu UI components\n(scrollbars, sliders, toggles, arrows), and placeholder graphics.",
-                "order": 107
+                "order": 108
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -24310,7 +24241,7 @@
                 "revision": "328a4dd72158df35f08dcb1fc17886d6192bf6d6",
                 "author": "Lemonsaurus",
                 "message": "🎨 Add new skill icons, UI elements, and placeholder assets\nNew hammer icons for all metal types, menu UI components\n(scrollbars, sliders, toggles, arrows), and placeholder graphics.",
-                "order": 107
+                "order": 108
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -24335,7 +24266,7 @@
                 "revision": "328a4dd72158df35f08dcb1fc17886d6192bf6d6",
                 "author": "Lemonsaurus",
                 "message": "🎨 Add new skill icons, UI elements, and placeholder assets\nNew hammer icons for all metal types, menu UI components\n(scrollbars, sliders, toggles, arrows), and placeholder graphics.",
-                "order": 107
+                "order": 108
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -24360,7 +24291,7 @@
                 "revision": "328a4dd72158df35f08dcb1fc17886d6192bf6d6",
                 "author": "Lemonsaurus",
                 "message": "🎨 Add new skill icons, UI elements, and placeholder assets\nNew hammer icons for all metal types, menu UI components\n(scrollbars, sliders, toggles, arrows), and placeholder graphics.",
-                "order": 107
+                "order": 108
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -24385,7 +24316,7 @@
                 "revision": "328a4dd72158df35f08dcb1fc17886d6192bf6d6",
                 "author": "Lemonsaurus",
                 "message": "🎨 Add new skill icons, UI elements, and placeholder assets\nNew hammer icons for all metal types, menu UI components\n(scrollbars, sliders, toggles, arrows), and placeholder graphics.",
-                "order": 107
+                "order": 108
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -24410,7 +24341,7 @@
                 "revision": "328a4dd72158df35f08dcb1fc17886d6192bf6d6",
                 "author": "Lemonsaurus",
                 "message": "🎨 Add new skill icons, UI elements, and placeholder assets\nNew hammer icons for all metal types, menu UI components\n(scrollbars, sliders, toggles, arrows), and placeholder graphics.",
-                "order": 107
+                "order": 108
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -24435,7 +24366,7 @@
                 "revision": "328a4dd72158df35f08dcb1fc17886d6192bf6d6",
                 "author": "Lemonsaurus",
                 "message": "🎨 Add new skill icons, UI elements, and placeholder assets\nNew hammer icons for all metal types, menu UI components\n(scrollbars, sliders, toggles, arrows), and placeholder graphics.",
-                "order": 107
+                "order": 108
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -24460,7 +24391,7 @@
                 "revision": "75867a2b051c8ad6f009c3a7b9524b172f2fb3a2",
                 "author": "Lemonsaurus",
                 "message": "💰 Extend currency ladder to 39 denominations across 6 marble tiers\nReplaces the single big_round spritesheet with six tier scenes (pebble,\ntrible, emerarble, marble, starble, sparkle), each with its own\nspritesheet, hframes, and collision radius baked in. The ladder now runs\nfrom 1 (pebble) through 100 trillion (sparkle), so the safe currency\nceiling jumps from ~10M to ~10 quadrillion.\n\nThe denomination algorithm gets MIN/MAX bookends (both at 75) so the jar\nfills up across most of the playable range and hard-caps before physics\ngets unhappy. Smallest denominations drop first when over the cap, so the\ntop tiers stay visible at extreme amounts.\n\nmarble.gd is now tier-agnostic: each tier scene pre-configures its\nsprite and shape, the script just picks the frame index per type. The\ncontainer picks the right scene by splitting the type-name prefix.\n\nCLAUDE.md gets a Working Together section: Lemon paints, Claude does\nthe laundry. Visual polish (frame alignment, collision feel, asset\npositioning) is a human task.",
-                "order": 97
+                "order": 98
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -24485,7 +24416,7 @@
                 "revision": "75867a2b051c8ad6f009c3a7b9524b172f2fb3a2",
                 "author": "Lemonsaurus",
                 "message": "💰 Extend currency ladder to 39 denominations across 6 marble tiers\nReplaces the single big_round spritesheet with six tier scenes (pebble,\ntrible, emerarble, marble, starble, sparkle), each with its own\nspritesheet, hframes, and collision radius baked in. The ladder now runs\nfrom 1 (pebble) through 100 trillion (sparkle), so the safe currency\nceiling jumps from ~10M to ~10 quadrillion.\n\nThe denomination algorithm gets MIN/MAX bookends (both at 75) so the jar\nfills up across most of the playable range and hard-caps before physics\ngets unhappy. Smallest denominations drop first when over the cap, so the\ntop tiers stay visible at extreme amounts.\n\nmarble.gd is now tier-agnostic: each tier scene pre-configures its\nsprite and shape, the script just picks the frame index per type. The\ncontainer picks the right scene by splitting the type-name prefix.\n\nCLAUDE.md gets a Working Together section: Lemon paints, Claude does\nthe laundry. Visual polish (frame alignment, collision feel, asset\npositioning) is a human task.",
-                "order": 97
+                "order": 98
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -24510,7 +24441,7 @@
                 "revision": "75867a2b051c8ad6f009c3a7b9524b172f2fb3a2",
                 "author": "Lemonsaurus",
                 "message": "💰 Extend currency ladder to 39 denominations across 6 marble tiers\nReplaces the single big_round spritesheet with six tier scenes (pebble,\ntrible, emerarble, marble, starble, sparkle), each with its own\nspritesheet, hframes, and collision radius baked in. The ladder now runs\nfrom 1 (pebble) through 100 trillion (sparkle), so the safe currency\nceiling jumps from ~10M to ~10 quadrillion.\n\nThe denomination algorithm gets MIN/MAX bookends (both at 75) so the jar\nfills up across most of the playable range and hard-caps before physics\ngets unhappy. Smallest denominations drop first when over the cap, so the\ntop tiers stay visible at extreme amounts.\n\nmarble.gd is now tier-agnostic: each tier scene pre-configures its\nsprite and shape, the script just picks the frame index per type. The\ncontainer picks the right scene by splitting the type-name prefix.\n\nCLAUDE.md gets a Working Together section: Lemon paints, Claude does\nthe laundry. Visual polish (frame alignment, collision feel, asset\npositioning) is a human task.",
-                "order": 97
+                "order": 98
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -24535,7 +24466,7 @@
                 "revision": "75867a2b051c8ad6f009c3a7b9524b172f2fb3a2",
                 "author": "Lemonsaurus",
                 "message": "💰 Extend currency ladder to 39 denominations across 6 marble tiers\nReplaces the single big_round spritesheet with six tier scenes (pebble,\ntrible, emerarble, marble, starble, sparkle), each with its own\nspritesheet, hframes, and collision radius baked in. The ladder now runs\nfrom 1 (pebble) through 100 trillion (sparkle), so the safe currency\nceiling jumps from ~10M to ~10 quadrillion.\n\nThe denomination algorithm gets MIN/MAX bookends (both at 75) so the jar\nfills up across most of the playable range and hard-caps before physics\ngets unhappy. Smallest denominations drop first when over the cap, so the\ntop tiers stay visible at extreme amounts.\n\nmarble.gd is now tier-agnostic: each tier scene pre-configures its\nsprite and shape, the script just picks the frame index per type. The\ncontainer picks the right scene by splitting the type-name prefix.\n\nCLAUDE.md gets a Working Together section: Lemon paints, Claude does\nthe laundry. Visual polish (frame alignment, collision feel, asset\npositioning) is a human task.",
-                "order": 97
+                "order": 98
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -24560,7 +24491,7 @@
                 "revision": "75867a2b051c8ad6f009c3a7b9524b172f2fb3a2",
                 "author": "Lemonsaurus",
                 "message": "💰 Extend currency ladder to 39 denominations across 6 marble tiers\nReplaces the single big_round spritesheet with six tier scenes (pebble,\ntrible, emerarble, marble, starble, sparkle), each with its own\nspritesheet, hframes, and collision radius baked in. The ladder now runs\nfrom 1 (pebble) through 100 trillion (sparkle), so the safe currency\nceiling jumps from ~10M to ~10 quadrillion.\n\nThe denomination algorithm gets MIN/MAX bookends (both at 75) so the jar\nfills up across most of the playable range and hard-caps before physics\ngets unhappy. Smallest denominations drop first when over the cap, so the\ntop tiers stay visible at extreme amounts.\n\nmarble.gd is now tier-agnostic: each tier scene pre-configures its\nsprite and shape, the script just picks the frame index per type. The\ncontainer picks the right scene by splitting the type-name prefix.\n\nCLAUDE.md gets a Working Together section: Lemon paints, Claude does\nthe laundry. Visual polish (frame alignment, collision feel, asset\npositioning) is a human task.",
-                "order": 97
+                "order": 98
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -24585,7 +24516,7 @@
                 "revision": "75867a2b051c8ad6f009c3a7b9524b172f2fb3a2",
                 "author": "Lemonsaurus",
                 "message": "💰 Extend currency ladder to 39 denominations across 6 marble tiers\nReplaces the single big_round spritesheet with six tier scenes (pebble,\ntrible, emerarble, marble, starble, sparkle), each with its own\nspritesheet, hframes, and collision radius baked in. The ladder now runs\nfrom 1 (pebble) through 100 trillion (sparkle), so the safe currency\nceiling jumps from ~10M to ~10 quadrillion.\n\nThe denomination algorithm gets MIN/MAX bookends (both at 75) so the jar\nfills up across most of the playable range and hard-caps before physics\ngets unhappy. Smallest denominations drop first when over the cap, so the\ntop tiers stay visible at extreme amounts.\n\nmarble.gd is now tier-agnostic: each tier scene pre-configures its\nsprite and shape, the script just picks the frame index per type. The\ncontainer picks the right scene by splitting the type-name prefix.\n\nCLAUDE.md gets a Working Together section: Lemon paints, Claude does\nthe laundry. Visual polish (frame alignment, collision feel, asset\npositioning) is a human task.",
-                "order": 97
+                "order": 98
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -24610,7 +24541,7 @@
                 "revision": "75867a2b051c8ad6f009c3a7b9524b172f2fb3a2",
                 "author": "Lemonsaurus",
                 "message": "💰 Extend currency ladder to 39 denominations across 6 marble tiers\nReplaces the single big_round spritesheet with six tier scenes (pebble,\ntrible, emerarble, marble, starble, sparkle), each with its own\nspritesheet, hframes, and collision radius baked in. The ladder now runs\nfrom 1 (pebble) through 100 trillion (sparkle), so the safe currency\nceiling jumps from ~10M to ~10 quadrillion.\n\nThe denomination algorithm gets MIN/MAX bookends (both at 75) so the jar\nfills up across most of the playable range and hard-caps before physics\ngets unhappy. Smallest denominations drop first when over the cap, so the\ntop tiers stay visible at extreme amounts.\n\nmarble.gd is now tier-agnostic: each tier scene pre-configures its\nsprite and shape, the script just picks the frame index per type. The\ncontainer picks the right scene by splitting the type-name prefix.\n\nCLAUDE.md gets a Working Together section: Lemon paints, Claude does\nthe laundry. Visual polish (frame alignment, collision feel, asset\npositioning) is a human task.",
-                "order": 97
+                "order": 98
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -24635,7 +24566,7 @@
                 "revision": "75867a2b051c8ad6f009c3a7b9524b172f2fb3a2",
                 "author": "Lemonsaurus",
                 "message": "💰 Extend currency ladder to 39 denominations across 6 marble tiers\nReplaces the single big_round spritesheet with six tier scenes (pebble,\ntrible, emerarble, marble, starble, sparkle), each with its own\nspritesheet, hframes, and collision radius baked in. The ladder now runs\nfrom 1 (pebble) through 100 trillion (sparkle), so the safe currency\nceiling jumps from ~10M to ~10 quadrillion.\n\nThe denomination algorithm gets MIN/MAX bookends (both at 75) so the jar\nfills up across most of the playable range and hard-caps before physics\ngets unhappy. Smallest denominations drop first when over the cap, so the\ntop tiers stay visible at extreme amounts.\n\nmarble.gd is now tier-agnostic: each tier scene pre-configures its\nsprite and shape, the script just picks the frame index per type. The\ncontainer picks the right scene by splitting the type-name prefix.\n\nCLAUDE.md gets a Working Together section: Lemon paints, Claude does\nthe laundry. Visual polish (frame alignment, collision feel, asset\npositioning) is a human task.",
-                "order": 97
+                "order": 98
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -24660,7 +24591,7 @@
                 "revision": "75867a2b051c8ad6f009c3a7b9524b172f2fb3a2",
                 "author": "Lemonsaurus",
                 "message": "💰 Extend currency ladder to 39 denominations across 6 marble tiers\nReplaces the single big_round spritesheet with six tier scenes (pebble,\ntrible, emerarble, marble, starble, sparkle), each with its own\nspritesheet, hframes, and collision radius baked in. The ladder now runs\nfrom 1 (pebble) through 100 trillion (sparkle), so the safe currency\nceiling jumps from ~10M to ~10 quadrillion.\n\nThe denomination algorithm gets MIN/MAX bookends (both at 75) so the jar\nfills up across most of the playable range and hard-caps before physics\ngets unhappy. Smallest denominations drop first when over the cap, so the\ntop tiers stay visible at extreme amounts.\n\nmarble.gd is now tier-agnostic: each tier scene pre-configures its\nsprite and shape, the script just picks the frame index per type. The\ncontainer picks the right scene by splitting the type-name prefix.\n\nCLAUDE.md gets a Working Together section: Lemon paints, Claude does\nthe laundry. Visual polish (frame alignment, collision feel, asset\npositioning) is a human task.",
-                "order": 97
+                "order": 98
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -24685,7 +24616,7 @@
                 "revision": "75867a2b051c8ad6f009c3a7b9524b172f2fb3a2",
                 "author": "Lemonsaurus",
                 "message": "💰 Extend currency ladder to 39 denominations across 6 marble tiers\nReplaces the single big_round spritesheet with six tier scenes (pebble,\ntrible, emerarble, marble, starble, sparkle), each with its own\nspritesheet, hframes, and collision radius baked in. The ladder now runs\nfrom 1 (pebble) through 100 trillion (sparkle), so the safe currency\nceiling jumps from ~10M to ~10 quadrillion.\n\nThe denomination algorithm gets MIN/MAX bookends (both at 75) so the jar\nfills up across most of the playable range and hard-caps before physics\ngets unhappy. Smallest denominations drop first when over the cap, so the\ntop tiers stay visible at extreme amounts.\n\nmarble.gd is now tier-agnostic: each tier scene pre-configures its\nsprite and shape, the script just picks the frame index per type. The\ncontainer picks the right scene by splitting the type-name prefix.\n\nCLAUDE.md gets a Working Together section: Lemon paints, Claude does\nthe laundry. Visual polish (frame alignment, collision feel, asset\npositioning) is a human task.",
-                "order": 97
+                "order": 98
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -24710,7 +24641,7 @@
                 "revision": "75867a2b051c8ad6f009c3a7b9524b172f2fb3a2",
                 "author": "Lemonsaurus",
                 "message": "💰 Extend currency ladder to 39 denominations across 6 marble tiers\nReplaces the single big_round spritesheet with six tier scenes (pebble,\ntrible, emerarble, marble, starble, sparkle), each with its own\nspritesheet, hframes, and collision radius baked in. The ladder now runs\nfrom 1 (pebble) through 100 trillion (sparkle), so the safe currency\nceiling jumps from ~10M to ~10 quadrillion.\n\nThe denomination algorithm gets MIN/MAX bookends (both at 75) so the jar\nfills up across most of the playable range and hard-caps before physics\ngets unhappy. Smallest denominations drop first when over the cap, so the\ntop tiers stay visible at extreme amounts.\n\nmarble.gd is now tier-agnostic: each tier scene pre-configures its\nsprite and shape, the script just picks the frame index per type. The\ncontainer picks the right scene by splitting the type-name prefix.\n\nCLAUDE.md gets a Working Together section: Lemon paints, Claude does\nthe laundry. Visual polish (frame alignment, collision feel, asset\npositioning) is a human task.",
-                "order": 97
+                "order": 98
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -24735,7 +24666,7 @@
                 "revision": "75867a2b051c8ad6f009c3a7b9524b172f2fb3a2",
                 "author": "Lemonsaurus",
                 "message": "💰 Extend currency ladder to 39 denominations across 6 marble tiers\nReplaces the single big_round spritesheet with six tier scenes (pebble,\ntrible, emerarble, marble, starble, sparkle), each with its own\nspritesheet, hframes, and collision radius baked in. The ladder now runs\nfrom 1 (pebble) through 100 trillion (sparkle), so the safe currency\nceiling jumps from ~10M to ~10 quadrillion.\n\nThe denomination algorithm gets MIN/MAX bookends (both at 75) so the jar\nfills up across most of the playable range and hard-caps before physics\ngets unhappy. Smallest denominations drop first when over the cap, so the\ntop tiers stay visible at extreme amounts.\n\nmarble.gd is now tier-agnostic: each tier scene pre-configures its\nsprite and shape, the script just picks the frame index per type. The\ncontainer picks the right scene by splitting the type-name prefix.\n\nCLAUDE.md gets a Working Together section: Lemon paints, Claude does\nthe laundry. Visual polish (frame alignment, collision feel, asset\npositioning) is a human task.",
-                "order": 97
+                "order": 98
               },
               "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
               "frame": {
@@ -24781,7 +24712,7 @@
           "revision": "4e3b10679d8f100107bf8af7e92a295a7d6fdfa3",
           "author": "Lemonsaurus",
           "message": "Tidy star icon variants into skill_icons/stars",
-          "order": 71
+          "order": 72
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -24871,7 +24802,7 @@
           "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
           "author": "Lemonsaurus",
           "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
-          "order": 0
+          "order": 1
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -24912,7 +24843,7 @@
           "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
           "author": "Lemonsaurus",
           "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
-          "order": 0
+          "order": 1
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -24953,7 +24884,7 @@
           "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
           "author": "Lemonsaurus",
           "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
-          "order": 0
+          "order": 1
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -24994,7 +24925,7 @@
           "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
           "author": "Lemonsaurus",
           "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
-          "order": 0
+          "order": 1
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -25035,7 +24966,7 @@
           "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
           "author": "Lemonsaurus",
           "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
-          "order": 0
+          "order": 1
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -25076,7 +25007,7 @@
           "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
           "author": "Lemonsaurus",
           "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
-          "order": 0
+          "order": 1
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -25117,7 +25048,7 @@
           "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
           "author": "Lemonsaurus",
           "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
-          "order": 0
+          "order": 1
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -25152,12 +25083,12 @@
         "source": "assets/visual/achievements/ACH_LOST_IN_THE_VOID.png",
         "width": 256,
         "height": 256,
-        "sha256": "2fa48ae3236d3739710c6e336b793c4feb9f3061b4a031523cf41c75bc19175e",
+        "sha256": "17469a0f78c44a77ffcd10929724f28415e0bc44c8a3c240ba7251536af27f78",
         "provenance": "game-original",
         "commit": {
-          "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
+          "revision": "225e11a055a6221e49fd320fa45600706fb1911d",
           "author": "Lemonsaurus",
-          "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
+          "message": "fix(achievements): put every icon on the same beige tile\nRefs #35",
           "order": 0
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
@@ -25193,12 +25124,12 @@
         "source": "assets/visual/achievements/ACH_ABYSS.png",
         "width": 256,
         "height": 256,
-        "sha256": "46cf0a7da3b80a21a3465df8b05f40b9c586c5afae5c75d69951e672de423ee6",
+        "sha256": "6f836451ae92808c42fe048702b53b85a6f779a1227117c1c08c3d18a885d9db",
         "provenance": "game-original",
         "commit": {
-          "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
+          "revision": "225e11a055a6221e49fd320fa45600706fb1911d",
           "author": "Lemonsaurus",
-          "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
+          "message": "fix(achievements): put every icon on the same beige tile\nRefs #35",
           "order": 0
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
@@ -25240,7 +25171,7 @@
           "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
           "author": "Lemonsaurus",
           "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
-          "order": 0
+          "order": 1
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -25281,7 +25212,7 @@
           "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
           "author": "Lemonsaurus",
           "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
-          "order": 0
+          "order": 1
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -25322,7 +25253,7 @@
           "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
           "author": "Lemonsaurus",
           "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
-          "order": 0
+          "order": 1
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -25363,7 +25294,7 @@
           "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
           "author": "Lemonsaurus",
           "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
-          "order": 0
+          "order": 1
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -25404,7 +25335,7 @@
           "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
           "author": "Lemonsaurus",
           "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
-          "order": 0
+          "order": 1
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -25439,12 +25370,12 @@
         "source": "assets/visual/achievements/ACH_SCRAP_METAL_DEALER.png",
         "width": 256,
         "height": 256,
-        "sha256": "b0b83c2880097006cc9c74a18d829787f11998d70a51211cce853eef98c5d1c9",
+        "sha256": "67eefdb8aaeec272690c4ff8915a905d0f859055a43da101068ba367001b450d",
         "provenance": "game-original",
         "commit": {
-          "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
+          "revision": "225e11a055a6221e49fd320fa45600706fb1911d",
           "author": "Lemonsaurus",
-          "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
+          "message": "fix(achievements): put every icon on the same beige tile\nRefs #35",
           "order": 0
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
@@ -25486,7 +25417,7 @@
           "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
           "author": "Lemonsaurus",
           "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
-          "order": 0
+          "order": 1
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -25527,7 +25458,7 @@
           "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
           "author": "Lemonsaurus",
           "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
-          "order": 0
+          "order": 1
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -25568,7 +25499,7 @@
           "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
           "author": "Lemonsaurus",
           "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
-          "order": 0
+          "order": 1
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -25609,7 +25540,7 @@
           "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
           "author": "Lemonsaurus",
           "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
-          "order": 0
+          "order": 1
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -25650,7 +25581,7 @@
           "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
           "author": "Lemonsaurus",
           "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
-          "order": 0
+          "order": 1
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -25691,7 +25622,7 @@
           "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
           "author": "Lemonsaurus",
           "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
-          "order": 0
+          "order": 1
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -25732,7 +25663,7 @@
           "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
           "author": "Lemonsaurus",
           "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
-          "order": 0
+          "order": 1
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -25773,7 +25704,7 @@
           "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
           "author": "Lemonsaurus",
           "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
-          "order": 0
+          "order": 1
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -25814,7 +25745,7 @@
           "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
           "author": "Lemonsaurus",
           "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
-          "order": 0
+          "order": 1
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -25849,12 +25780,12 @@
         "source": "assets/visual/achievements/ACH_FIRST_BREAK.png",
         "width": 256,
         "height": 256,
-        "sha256": "78d60bec654a335cd9237c1bb6c3a44d9d3b6bce75aa7e224e3fdbb242c86952",
+        "sha256": "8dfe62941404dd14134a1d5cd5416a8d15bdd6c14eb9c526d40a3266a90cefe8",
         "provenance": "game-original",
         "commit": {
-          "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
+          "revision": "225e11a055a6221e49fd320fa45600706fb1911d",
           "author": "Lemonsaurus",
-          "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
+          "message": "fix(achievements): put every icon on the same beige tile\nRefs #35",
           "order": 0
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
@@ -25890,12 +25821,12 @@
         "source": "assets/visual/achievements/ACH_HAVE_AN_ICE_DAY.png",
         "width": 256,
         "height": 256,
-        "sha256": "eda44ed2c7962e8495f35b20f4079d131f5c56d4a1dc6174892820c476c35c91",
+        "sha256": "3bc420f50ddf466725ebec650f3bb77deae767bf933c445dc78fb050b81c4cff",
         "provenance": "game-original",
         "commit": {
-          "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
+          "revision": "225e11a055a6221e49fd320fa45600706fb1911d",
           "author": "Lemonsaurus",
-          "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
+          "message": "fix(achievements): put every icon on the same beige tile\nRefs #35",
           "order": 0
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
@@ -25931,12 +25862,12 @@
         "source": "assets/visual/achievements/ACH_INSTANT_REGRET.png",
         "width": 256,
         "height": 256,
-        "sha256": "60b57686ea2b7f8cd71419281407e56f25bfd1c37ebfa8cdc7921530c748f630",
+        "sha256": "2220578f7642240e9774a4d8dde1b6c6f23d0b0fbe49391cacd053335df405b7",
         "provenance": "game-original",
         "commit": {
-          "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
+          "revision": "225e11a055a6221e49fd320fa45600706fb1911d",
           "author": "Lemonsaurus",
-          "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
+          "message": "fix(achievements): put every icon on the same beige tile\nRefs #35",
           "order": 0
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
@@ -25972,12 +25903,12 @@
         "source": "assets/visual/achievements/ACH_ROCK_BOTTOM.png",
         "width": 256,
         "height": 256,
-        "sha256": "d8907bfbf8aba7e7421d3e77c14cb0c6581111e930d854e668633d4dc1362cd9",
+        "sha256": "e738397ac7c1fa6cda9668becb65052c4418a7e6c663a63c66e3f4d0ae6f64fc",
         "provenance": "game-original",
         "commit": {
-          "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
+          "revision": "225e11a055a6221e49fd320fa45600706fb1911d",
           "author": "Lemonsaurus",
-          "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
+          "message": "fix(achievements): put every icon on the same beige tile\nRefs #35",
           "order": 0
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
@@ -26013,12 +25944,12 @@
         "source": "assets/visual/achievements/ACH_MELTDOWN.png",
         "width": 256,
         "height": 256,
-        "sha256": "6f0045d80a1e624df4529337fd569ceab85ae66300b53fd0e385815e9eb21753",
+        "sha256": "1ed2d1e430199c52c21d96038e2c50cdb6a1f601edaf794bd039ba2f929758df",
         "provenance": "game-original",
         "commit": {
-          "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
+          "revision": "225e11a055a6221e49fd320fa45600706fb1911d",
           "author": "Lemonsaurus",
-          "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
+          "message": "fix(achievements): put every icon on the same beige tile\nRefs #35",
           "order": 0
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
@@ -26060,7 +25991,7 @@
           "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
           "author": "Lemonsaurus",
           "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
-          "order": 0
+          "order": 1
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -26095,12 +26026,12 @@
         "source": "assets/visual/achievements/ACH_ALL_HAMMERS.png",
         "width": 256,
         "height": 256,
-        "sha256": "8108177641d430b868557bb64c6fe75706db6d7922339722e9ed4cd67b010f8b",
+        "sha256": "add29741e814a37326fbd8774a2867c69287c61dbca858ac1a8e3ffba9a0760c",
         "provenance": "game-original",
         "commit": {
-          "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
+          "revision": "225e11a055a6221e49fd320fa45600706fb1911d",
           "author": "Lemonsaurus",
-          "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
+          "message": "fix(achievements): put every icon on the same beige tile\nRefs #35",
           "order": 0
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
@@ -26142,7 +26073,7 @@
           "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
           "author": "Lemonsaurus",
           "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
-          "order": 0
+          "order": 1
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -26177,12 +26108,12 @@
         "source": "assets/visual/achievements/ACH_VOID_COMPLETE.png",
         "width": 256,
         "height": 256,
-        "sha256": "112e64f9206ec147a5e195f52e1c0d51aaada5c9da923606d8067a186d406e9b",
+        "sha256": "6ba2689f1ce19d6bac03745746a276102bd6e69bf5e91e14af6c3f5078376899",
         "provenance": "game-original",
         "commit": {
-          "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
+          "revision": "225e11a055a6221e49fd320fa45600706fb1911d",
           "author": "Lemonsaurus",
-          "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
+          "message": "fix(achievements): put every icon on the same beige tile\nRefs #35",
           "order": 0
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
@@ -26351,7 +26282,6 @@
     "assets/visual/swords/sword_voidstone_spiky.png": "0c0510d5913d59ff84c858ac065cced6d4bb5f9a0ebc647ef96d16a8885b48b8",
     "assets/visual/swords/sword_voidstone_wavy.png": "c8bd0cbba3f34fa5023f658f7136514c75afb129a73066b7c2fc7113c4a62ce9",
     "mechanics/forge/sword/blade_part.tscn": "4f34a018d1a964dd0dbbb1fe9b25bfe1e428d8e681aa38b642bfdd1629812c08",
-    "assets/visual/swords/sword_armor_basic.png": "b1e2f4818c32ac756a32172c885fbdaaa438874be8df9afcbde940532b422672",
     "assets/visual/swords/hilts.png": "8ed7d56bbffeaac61771dcd51b1d31cc1087cd4aa12af7cb6582a44856b88972",
     "mechanics/forge/cooking/food_order.gd": "7f10b18b4b59104c700a719c19cfccde72f5b78e4e5308281b5346ffb81607d3",
     "mechanics/forge/cooking/steak.gd": "d41725232a5e60df32535d98c52ae591498ae0ad3bfda7ea9fc2f69333579a77",
@@ -26365,13 +26295,11 @@
     "assets/visual/forge/food/banana.png": "3a3ac070d59ad072dc1ff8ddd3e99d915b3e54fae1897417e59893e10ff4d967",
     "mechanics/forge/cooking/wine.gd": "57c2468cc3b2af57775c32e87c7532141effe95d7435b7b9f7c592de62f39acc",
     "mechanics/forge/cooking/wine.tscn": "9e58ee0a4ff002db44d1757b380127d831916c7a63a4dd8e44bb5987b5295b97",
-    "assets/visual/forge/food/goblet.png": "72c3fae483c723eb22db594ab41d50f7a09d673a89e60fab99b8689a4e1d7c16",
     "mechanics/forge/cooking/popcorn.gd": "41841730df76574b5c4d2950a58263437aa6b30ab34743a81c69a11ee2001ab5",
     "mechanics/forge/cooking/popcorn.tscn": "6ef3960cb13bcf0f6f64f7ad46c62f649ac8667a3531e8257ebc1f7ab6e8960d",
     "mechanics/forge/cooking/kernel.tscn": "69c789ee1caafcbb38e54bf5431903f57c7a04350a100a5701778bfe5f4eef29",
     "mechanics/forge/cooking/roast.gd": "e2768bc34be6912fe0f36df49b2f432b4a00b5e530163a6732945222189ad241",
     "mechanics/forge/cooking/roast.tscn": "29b658c23d0b9753813a20e16ae40e45ce2cedcbf22cb68533c441e34453e360",
-    "assets/visual/forge/food/roast.png": "10ea593edaf2d59411bfcb803d82713fcce57c49c4d82bdeaaab9d7bb005010a",
     "mechanics/forge/smashables/smashable.gd": "1a2c1600cdd24c1dc8f8ca8297928d70db0c6bb0285d69f21269f287d2cea105",
     "assets/visual/smashables/piggy_bank.png": "f260f57e81b60dd639fc2ad7c5d76877ee997503cd39f66dbcd62242ee6d2e54",
     "assets/visual/smashables/vase.png": "c35ea82613f51e29136493a0460d52c682df5716be81438c9ad2ec4ba5d74435",
@@ -26399,7 +26327,7 @@
     "mechanics/currency/sparkle.tscn": "08d7089bbe49566722707c91a1be994dc9789bc654cc2945a5c695f327fe0269",
     "mechanics/currency/sparkle.gd": "679824389d16e423bb6fca470f487f5fef2ec93c768e5a018e2d4171dfe07876",
     "assets/visual/ui/marbles_diamond.png": "9db78784336ad882bcc2f8cac2044273e6ac342e18f9992d013aa47c571e1345",
-    "docs/achievements.md": "91becaf846ef7f8a5fbc42508dc5bb99cda9190c269cf46d7ba38777738c6d1a",
+    "docs/achievements.md": "f1c2514a2633d6fec76e141aa2dbf769d857229b6bf978f1b749b6e80d87f854",
     "assets/visual/achievements/ACH_FIRST_FIX.png": "4ef383338befff731fb5cd3bb6babba146610240b5a930a9d63af9e0c490dfb7",
     "assets/visual/achievements/ACH_STEEL.png": "e20c6dc2bf610cd8afcc5dbc6e4e5ccf5b2da248c912b01ab6614b7e0a841b7f",
     "assets/visual/achievements/ACH_GOLD.png": "482f9d4f0fc761534cfc879735915179c42ad639188768869911ea3d63e1f00d",
@@ -26407,14 +26335,14 @@
     "assets/visual/achievements/ACH_NEW_HAMMER.png": "a1f6b009c5ca6ca755e0103f9f638c97d6dfecb33e8921f49b132535d5c46873",
     "assets/visual/achievements/ACH_ORDER_UP.png": "0d5cbe69f76b11f25dd39b02ce6f5345a65e9d956906cd845e4de0e77a843735",
     "assets/visual/achievements/ACH_CHINA_SHOP.png": "8c3c4f3869e8a63ee2f147d0e3c2b9750b24b88d53990aa9aa49dd95a0f66f3a",
-    "assets/visual/achievements/ACH_LOST_IN_THE_VOID.png": "2fa48ae3236d3739710c6e336b793c4feb9f3061b4a031523cf41c75bc19175e",
-    "assets/visual/achievements/ACH_ABYSS.png": "46cf0a7da3b80a21a3465df8b05f40b9c586c5afae5c75d69951e672de423ee6",
+    "assets/visual/achievements/ACH_LOST_IN_THE_VOID.png": "17469a0f78c44a77ffcd10929724f28415e0bc44c8a3c240ba7251536af27f78",
+    "assets/visual/achievements/ACH_ABYSS.png": "6f836451ae92808c42fe048702b53b85a6f779a1227117c1c08c3d18a885d9db",
     "assets/visual/achievements/ACH_REPEAT_CUSTOMERS.png": "b0a88528c16ad38dd84fa4a78d0102654aef80227ca6247bd6c3ec029d99545a",
     "assets/visual/achievements/ACH_LIFETIME_SERVICE.png": "180da640db2e3c1f0ed38def80306b246dcb739ef86dc345825553121291fab3",
     "assets/visual/achievements/ACH_MARBLE_PILE.png": "53dcbae30e1d1222afe4fafe92c04326a5141d8d5eb31f4a53131307e8c9f3b6",
     "assets/visual/achievements/ACH_MARBLE_MILLIONAIRE.png": "e76a3fc446ece3cdc2dd6759b39324f35c5e63362626a7d037f2b5c3100b619e",
     "assets/visual/achievements/ACH_MARBLE_RAIN.png": "03360427ada2ee58eaa4244658a3e589e837988370ef0463b5b82391c3719510",
-    "assets/visual/achievements/ACH_SCRAP_METAL_DEALER.png": "b0b83c2880097006cc9c74a18d829787f11998d70a51211cce853eef98c5d1c9",
+    "assets/visual/achievements/ACH_SCRAP_METAL_DEALER.png": "67eefdb8aaeec272690c4ff8915a905d0f859055a43da101068ba367001b450d",
     "assets/visual/achievements/ACH_PHOTO_FINISH.png": "5f7e1620f424b235a35909727ea102a071e7ed0fb20c2a5d2abdb1bb29198fa6",
     "assets/visual/achievements/ACH_ONE_HIT_WONDER.png": "ad9f1fd0f269417de151da732be82e05c57492f85946606f39d20794267711ce",
     "assets/visual/achievements/ACH_FLAWLESS.png": "a4932d6453a5bc59265c7382ab91b406fe93113917178e1719977b247358b224",
@@ -26424,15 +26352,15 @@
     "assets/visual/achievements/ACH_CAN_OPENER.png": "c0f29d8371878c6f3bf6191d498d64cadc80a7cc0df3a8c0f917c131f4169ad8",
     "assets/visual/achievements/ACH_LUCKY_THIRTEEN.png": "9832a4b918ad3f929cc38537682c32bb7d6c8a0f4bdbdb63ab82ea8a9eb5a918",
     "assets/visual/achievements/ACH_DEJA_VU.png": "92e1f31c5db0c94963fbf558a69386dd409b78c31968cf7a3b695e78df2d7ec9",
-    "assets/visual/achievements/ACH_FIRST_BREAK.png": "78d60bec654a335cd9237c1bb6c3a44d9d3b6bce75aa7e224e3fdbb242c86952",
-    "assets/visual/achievements/ACH_HAVE_AN_ICE_DAY.png": "eda44ed2c7962e8495f35b20f4079d131f5c56d4a1dc6174892820c476c35c91",
-    "assets/visual/achievements/ACH_INSTANT_REGRET.png": "60b57686ea2b7f8cd71419281407e56f25bfd1c37ebfa8cdc7921530c748f630",
-    "assets/visual/achievements/ACH_ROCK_BOTTOM.png": "d8907bfbf8aba7e7421d3e77c14cb0c6581111e930d854e668633d4dc1362cd9",
-    "assets/visual/achievements/ACH_MELTDOWN.png": "6f0045d80a1e624df4529337fd569ceab85ae66300b53fd0e385815e9eb21753",
+    "assets/visual/achievements/ACH_FIRST_BREAK.png": "8dfe62941404dd14134a1d5cd5416a8d15bdd6c14eb9c526d40a3266a90cefe8",
+    "assets/visual/achievements/ACH_HAVE_AN_ICE_DAY.png": "3bc420f50ddf466725ebec650f3bb77deae767bf933c445dc78fb050b81c4cff",
+    "assets/visual/achievements/ACH_INSTANT_REGRET.png": "2220578f7642240e9774a4d8dde1b6c6f23d0b0fbe49391cacd053335df405b7",
+    "assets/visual/achievements/ACH_ROCK_BOTTOM.png": "e738397ac7c1fa6cda9668becb65052c4418a7e6c663a63c66e3f4d0ae6f64fc",
+    "assets/visual/achievements/ACH_MELTDOWN.png": "1ed2d1e430199c52c21d96038e2c50cdb6a1f601edaf794bd039ba2f929758df",
     "assets/visual/achievements/ACH_CLIMBING_THE_TREE.png": "c6b792eafece2fcba4b40414499b8046d478ebd6a8df2be93f49c5d9f9c70bf2",
-    "assets/visual/achievements/ACH_ALL_HAMMERS.png": "8108177641d430b868557bb64c6fe75706db6d7922339722e9ed4cd67b010f8b",
+    "assets/visual/achievements/ACH_ALL_HAMMERS.png": "add29741e814a37326fbd8774a2867c69287c61dbca858ac1a8e3ffba9a0760c",
     "assets/visual/achievements/ACH_ROYAL_FLUSH.png": "a6e0650b891257518546d72ec30def9d6626f1f191c6c3154a437a15141c245d",
-    "assets/visual/achievements/ACH_VOID_COMPLETE.png": "112e64f9206ec147a5e195f52e1c0d51aaada5c9da923606d8067a186d406e9b",
+    "assets/visual/achievements/ACH_VOID_COMPLETE.png": "6ba2689f1ce19d6bac03745746a276102bd6e69bf5e91e14af6c3f5078376899",
     "assets/visual/skill_icons/stars/star_light_pink.png": "c6f27f063131244cdebd254166649fde041e59c45f600399751f78add5121801",
     "assets/visual/skill_icons/stars/star_light_pink_small.png": "a1f15c2c3ff299a37b6df42628743dbe7391695dc065cfdd72fb4e637b11e2f3",
     "levels/forge.tscn": "b44d91868cc982ec734753dd4c694ef5a0d6e03818bd02c0552cc72033c18c5f",

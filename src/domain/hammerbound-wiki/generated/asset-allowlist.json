@@ -3,30 +3,30 @@
     "revision": "3e255d668ea3bf032b57d924894191979cf04932",
     "author": "Lemonsaurus",
     "message": "fix(smashables): use Lara's revised piggy bank, cracked when it flinches\nRefs #156",
-    "order": 3
+    "order": 4
   },
   "assets/visual/smashables/vase.png": {
     "revision": "527097b370e345b6e7c3da3a160e9c943b7b9aab",
     "author": "Lemonsaurus",
     "message": "feat(smashables): add Lara's vase art\nRefs #156",
-    "order": 9
+    "order": 10
   },
   "assets/visual/smashables/teapot.png": {
     "revision": "0c4705d42902b218518cd868d2b86abf0ebd44b8",
     "author": "Lemonsaurus",
     "message": "feat(smashables): add Lara's teapot art\nRefs #156",
-    "order": 8
+    "order": 9
   },
   "assets/visual/smashables/watermelon.png": {
     "revision": "3a0807d961bf14a8b85e415897463f6fa87bb294",
     "author": "Lemonsaurus",
     "message": "feat(smashables): add Lara's watermelon art\nRefs #156",
-    "order": 7
+    "order": 8
   },
   "assets/visual/smashables/rubber_duck.png": {
     "revision": "d6df2d45a2d5a69dfa4fde6a3d1a75f13099dc18",
     "author": "Lemonsaurus",
     "message": "feat(smashables): add Lara's rubber duck art\nRefs #156",
-    "order": 6
+    "order": 7
   }
 }

@@ -2,7 +2,7 @@ import type { WikiPage } from "../../catalog.types";
 import { formatWikiValue, getWikiPageById, getWikiSection } from "../../lib/catalog";
 import { fitSpriteScale } from "../../lib/inline-sprite-scale";
 import { wikiPageDescription } from "../../lib/seo";
-import { CatalogItem, FittedSprite, WikiSprite } from "./catalog-item";
+import { AnimatedOrStill, CatalogItem, WikiSprite } from "./catalog-item";
 import { CatalogNavigation } from "./catalog-navigation";
 import { CurrencyAmount, WikiFactValue } from "./currency-amount";
 import { MechanicBody, MechanicSections, MechanicVisual } from "./mechanic";
@@ -33,7 +33,7 @@ export function CatalogArticle({ page }: { page: WikiPage }) {
 	return <WikiShell title={page.title} section={section} contents={contents} hatnote={page.hatnote}>
 		<WikiStructuredData title={page.title} description={wikiPageDescription(page)} href={page.href} article />
 		<div className="classic-intro">
-			<aside className="classic-infobox game-card" aria-label={`${page.title} information`}><h2>{page.title}</h2>{page.icon && <div className="classic-catalog-image"><FittedSprite asset={page.icon} box={(page.icon.width ?? 0) >= 128 ? 128 : 112} maxScale={4} /></div>}<h3>Information</h3><dl><div><dt>Category</dt><dd><a href={section?.href}>{section?.title}</a></dd></div>{page.status !== "available" && <div><dt>Status</dt><dd>{page.status === "planned" ? "Planned" : "Coming soon"}</dd></div>}{page.upgrade && <div><dt>Cost</dt><dd><CurrencyAmount amount={page.upgrade.cost} currency={page.upgrade.currency} /></dd></div>}{page.upgrade && page.upgrade.points > 1 && <div><dt>Levels</dt><dd>{page.upgrade.points}</dd></div>}{page.facts.map((fact) => <div key={fact.label}><dt>{fact.label}</dt><dd><WikiFactValue fact={fact} /></dd></div>)}</dl></aside>
+			<aside className="classic-infobox game-card" aria-label={`${page.title} information`}><h2>{page.title}</h2>{page.icon && <div className="classic-catalog-image"><AnimatedOrStill asset={page.icon} box={(page.icon.width ?? 0) >= 128 ? 128 : 112} maxScale={4} animate={page.section === "smashing"} /></div>}<h3>Information</h3><dl><div><dt>Category</dt><dd><a href={section?.href}>{section?.title}</a></dd></div>{page.status !== "available" && <div><dt>Status</dt><dd>{page.status === "planned" ? "Planned" : "Coming soon"}</dd></div>}{page.upgrade && <div><dt>Cost</dt><dd><CurrencyAmount amount={page.upgrade.cost} currency={page.upgrade.currency} /></dd></div>}{page.upgrade && page.upgrade.points > 1 && <div><dt>Levels</dt><dd>{page.upgrade.points}</dd></div>}{page.facts.map((fact) => <div key={fact.label}><dt>{fact.label}</dt><dd><WikiFactValue fact={fact} /></dd></div>)}</dl></aside>
 			<div className="classic-lead">{page.summary && <p className={page.paragraphs ? "classic-hook" : undefined}>{page.summary}</p>}{page.paragraphs && <MechanicVisual page={page} />}<MechanicBody page={page} />{page.status !== "available" && <p>{page.title} is {page.status === "planned" ? "planned" : "coming soon"}.</p>}{page.upgrade && <p>Buy it in the {tree} for <CurrencyAmount amount={page.upgrade.cost} currency={page.upgrade.currency} />.{page.upgrade.points > 1 && ` You can buy it ${page.upgrade.points} times.`}</p>}<Relations page={page} /></div>
 		</div>
 		<MechanicSections page={page} />

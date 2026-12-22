@@ -202,11 +202,9 @@ export async function generateCatalog({ source, images, revision, crescendo }) {
 	const bladePart = await source("mechanics/forge/sword/blade_part.tscn");
 	const bumpStep = sword.match(/Rect2\(frame_idx \* (\d+), (\d+), (\d+), (\d+)\)/);
 	const hiltTexture = swordSceneText.match(/\[ext_resource type="Texture2D"[^\n]*path="res:\/\/([^"]*hilts\.png)"/)?.[1] ?? "assets/visual/swords/hilts.png";
-	const steelScene = await source("mechanics/forge/sword/steel_sword.tscn");
 	const visuals = await metalVisuals({
 		images,
-		armor: await images.copy(steelScene.match(/\[ext_resource type="Texture2D"[^\n]*path="res:\/\/([^"]*armor[^"]*\.png)"/)[1]),
-		sheets: Object.fromEntries(await Promise.all(Object.values(metalNames).map(async (metal) => [metal, await images.copy(sheetPattern.replace("%s", metal).replace("%s", "basic"))]))),
+		sheets: Object.fromEntries(await Promise.all(["nightsilver", "voidstone"].map(async (metal) => [metal, await images.copy(sheetPattern.replace("%s", metal).replace("%s", "basic"))]))),
 		hilts: await images.copy(hiltTexture),
 		regions: { tile: bladePart.match(/region_rect = Rect2\(([^)]+)\)/)[1].split(",").map(Number), point: sceneRegion("PointSprite"), hilt: sceneRegion("HiltSprite"), bump: [0, Number(bumpStep[2]), Number(bumpStep[3]), Number(bumpStep[4])], step: Number(bumpStep[1]), frames: Number(sword.match(/for frame_idx in range\((\d+)\)/)[1]) },
 	});

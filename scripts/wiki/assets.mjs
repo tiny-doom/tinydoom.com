@@ -4,8 +4,6 @@ import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { loadImage } from "@napi-rs/canvas";
 
-const PLACEHOLDERS = { "assets/visual/forge/food/popcorn.png": "Placeholder art: popcorn has no final sprite yet." };
-
 export function assetPipeline({ game, assets, sources }) {
 	const history = execFileSync("git", ["-C", game, "log", "--format=%x1e%H%x1f%an%x1f%s%n%b%x1f", "--name-only", "--", "assets/visual"], { encoding: "utf8", maxBuffer: 16 * 1024 * 1024 });
 	const files = new Map();
@@ -32,7 +30,7 @@ export function assetPipeline({ game, assets, sources }) {
 		const bytes = await readFile(path.join(game, relative));
 		let reason = null;
 		if (evidence && !replacement) reason = evidence.message;
-		if (PLACEHOLDERS[relative]) reason = PLACEHOLDERS[relative];
+		if (relative.startsWith("assets/visual/placeholders/") || /^\w+\([^)]*\): .*\bplaceholders?\b/i.test(history?.latest.message.split("\n")[0] ?? "")) reason = `Placeholder art: ${history?.latest.message.split("\n")[0] ?? relative}`;
 		if (replacement) {
 			const approved = execFileSync("git", ["-C", game, "show", `${history.latest.revision}:${relative}`], { maxBuffer: 16 * 1024 * 1024 });
 			if (!approved.equals(bytes)) reason = "Working-copy bytes differ from the committed human-art replacement.";

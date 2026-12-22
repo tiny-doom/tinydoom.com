@@ -49,6 +49,7 @@ export interface WikiMechanicSection {
 	captures?: string[];
 	stacks?: { element: "frost" | "fire" | "magic"; count: number }[];
 	bar?: { src: string; width: number; height: number };
+	hud?: boolean;
 }
 
 export interface WikiCapture {
