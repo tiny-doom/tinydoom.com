@@ -19,7 +19,6 @@ interface View {
 	scale: number;
 }
 
-const MIN_SCALE = 1;
 const MAX_SCALE = 5;
 
 function loadImage(src: string) {
@@ -35,20 +34,21 @@ export function SkillTreeExplorer({ tree, nodes, currencyIcon }: { tree: WikiTre
 	const stage = useRef<HTMLDivElement>(null);
 	const canvas = useRef<HTMLCanvasElement>(null);
 	const drag = useRef<{ x: number; y: number; viewX: number; viewY: number; moved: boolean } | null>(null);
+	const fit = useRef(1);
 	const [view, setView] = useState<View | null>(null);
 	const [hovered, setHovered] = useState<string | null>(null);
 
 	const clamp = useCallback((next: View): View => {
 		const box = stage.current?.getBoundingClientRect();
 		if (!box) return next;
-		const fit = (offset: number, size: number, room: number) => size <= room ? (room - size) / 2 : Math.min(48, Math.max(room - size - 48, offset));
-		return { scale: next.scale, x: Math.round(fit(next.x, tree.width * next.scale, box.width)), y: Math.round(fit(next.y, tree.height * next.scale, box.height)) };
+		const place = (offset: number, size: number, room: number) => size <= room ? (room - size) / 2 : Math.min(48, Math.max(room - size - 48, offset));
+		return { scale: next.scale, x: Math.round(place(next.x, tree.width * next.scale, box.width)), y: Math.round(place(next.y, tree.height * next.scale, box.height)) };
 	}, [tree.width, tree.height]);
 
 	const zoomAt = useCallback((pointX: number, pointY: number, step: number) => {
 		setView((current) => {
 			if (!current) return current;
-			const next = Math.min(MAX_SCALE, Math.max(MIN_SCALE, current.scale + step));
+			const next = Math.min(MAX_SCALE, Math.max(fit.current, step > 0 ? Math.floor(current.scale) + 1 : Math.ceil(current.scale) - 1));
 			if (next === current.scale) return current;
 			const worldX = (pointX - current.x) / current.scale;
 			const worldY = (pointY - current.y) / current.scale;
@@ -59,8 +59,8 @@ export function SkillTreeExplorer({ tree, nodes, currencyIcon }: { tree: WikiTre
 	useEffect(() => {
 		const box = stage.current?.getBoundingClientRect();
 		if (!box) return;
-		const scale = 2;
-		setView(clamp({ scale, x: 0, y: (box.height - tree.height * scale) / 2 }));
+		fit.current = Math.min(MAX_SCALE, box.width / tree.width);
+		setView(clamp({ scale: fit.current, x: 0, y: 0 }));
 	}, [tree.height, clamp]);
 
 	useEffect(() => {
@@ -82,8 +82,6 @@ export function SkillTreeExplorer({ tree, nodes, currencyIcon }: { tree: WikiTre
 		Promise.all([loadImage(tree.chain.src), tree.slab ? loadImage(tree.slab.src) : null]).then(([chain, slab]) => {
 			if (cancelled) return;
 			context.imageSmoothingEnabled = false;
-			context.fillStyle = tree.sky;
-			context.fillRect(0, 0, tree.width, tree.height);
 			if (slab && tree.slab) context.drawImage(slab, tree.slab.x, tree.slab.y);
 			for (const edge of tree.edges) {
 				context.globalAlpha = edge.alternative ? 0.5 : 1;
@@ -129,7 +127,7 @@ export function SkillTreeExplorer({ tree, nodes, currencyIcon }: { tree: WikiTre
 
 	const tip = hovered && view ? tree.nodes.find((entry) => entry.id === hovered) : null;
 	const tipNode = tip ? nodes[tip.id] : null;
-	return <div className="classic-tree" style={{ background: tree.sky }} ref={stage} onPointerDown={onPointerDown} onPointerMove={onPointerMove} onPointerUp={onPointerUp} onPointerCancel={onPointerUp}>
+	return <div className="classic-tree" ref={stage} onPointerDown={onPointerDown} onPointerMove={onPointerMove} onPointerUp={onPointerUp} onPointerCancel={onPointerUp}>
 		<div className="classic-tree-world" style={{ width: tree.width, height: tree.height, transform: view ? `translate(${view.x}px, ${view.y}px) scale(${view.scale})` : undefined, visibility: view ? "visible" : "hidden" }}>
 			<canvas ref={canvas} width={tree.width} height={tree.height} />
 			{tree.nodes.map((entry) => {

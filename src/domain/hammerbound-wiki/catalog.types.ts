@@ -88,7 +88,6 @@ export interface WikiSection {
 export interface WikiTree {
 	width: number;
 	height: number;
-	sky: string;
 	slab: { src: string; x: number; y: number; width: number; height: number } | null;
 	chain: { src: string; ring: number[]; bar: number[] };
 	nodes: { id: string; position: number[]; size: string; layers: { src: string; width: number; height: number }[] }[];

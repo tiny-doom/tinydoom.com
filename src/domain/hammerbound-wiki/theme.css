@@ -160,7 +160,15 @@
 .classic-gallery strong { font: 15px var(--font-game); }
 .classic-gallery small { color: var(--muted); font-size: 12px; }
 .classic-home-section { display: flex; align-items: center; gap: 8px; }
-.classic-tree { position: relative; height: 460px; margin: 16px 0 8px; overflow: hidden; border: 1px solid var(--line); cursor: grab; touch-action: none; user-select: none; }
+.classic-menu-toggle { position: absolute; opacity: 0; pointer-events: none; }
+.classic-menu-button { cursor: pointer; color: var(--link); margin-right: 6px; user-select: none; }
+.classic-menu-button:hover { text-decoration: underline; }
+.wiki-wide .classic-layout { grid-template-columns: minmax(0, 1fr); position: relative; }
+.wiki-wide .classic-sidebar { display: none; position: absolute; left: 28px; top: 44px; z-index: 20; width: var(--sidebar); box-shadow: 0 6px 16px rgb(25 18 25 / 35%); }
+.wiki-wide .classic-menu-toggle:checked + .classic-layout .classic-sidebar { display: block; }
+.wiki-wide .classic-menu-toggle:focus-visible + .classic-layout .classic-menu-button { outline: 2px solid var(--hb-p20); outline-offset: 3px; }
+.wiki-wide .classic-footer { padding-left: 28px; }
+.classic-tree { position: relative; height: max(420px, calc(100vh - 340px)); margin: 8px -28px 8px; overflow: hidden; cursor: grab; touch-action: none; user-select: none; }
 .classic-tree:active { cursor: grabbing; }
 .classic-tree-world { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
 .classic-tree-world canvas { display: block; image-rendering: pixelated; }
@@ -192,6 +200,7 @@
 @media (max-width: 1000px) {
 	.classic-header { padding: 14px 20px 12px; }
 	.hammerbound-wiki { --sidebar: 188px; }
+	.classic-tree { margin: 8px -20px; }
 	.classic-layout { gap: 20px; padding: 0 20px; }
 	.classic-article { padding: 20px; }
 	.classic-infobox { width: 284px; margin-left: 20px; }
@@ -204,7 +213,9 @@
 	.classic-header { padding: 8px 12px; }
 	.classic-studio img:first-child { width: 40px; height: 44px; }
 	.classic-studio img:last-child { width: 26px; height: 16px; }
-	.classic-tree { height: 360px; }
+	.classic-tree { height: 360px; margin: 8px -17px; }
+	.wiki-wide .classic-sidebar { left: 10px; top: 40px; }
+	.wiki-wide .classic-menu-toggle:checked + .classic-layout .classic-sidebar nav { display: grid; }
 	.classic-layout { display: block; padding: 0 10px; }
 	.classic-sidebar { border-bottom: 0; }
 	.classic-search { margin: 8px; height: 36px; }

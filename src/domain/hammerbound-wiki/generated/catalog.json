@@ -5,7 +5,6 @@
     "skills": {
       "width": 1316,
       "height": 257,
-      "sky": "#2d1948",
       "slab": {
         "src": "/wiki/hammerbound/assets/game/skill_tree/bg_normal.png",
         "x": 28,
@@ -6952,7 +6951,6 @@
     "void-skills": {
       "width": 1592,
       "height": 289,
-      "sky": "#2d1948",
       "slab": null,
       "chain": {
         "src": "/wiki/hammerbound/assets/game/skill_tree/chain.png",

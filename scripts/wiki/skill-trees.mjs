@@ -18,10 +18,6 @@ function node(scene, name) {
 	return entry;
 }
 
-function hex(channels) {
-	return `#${channels.slice(0, 3).map((channel) => Math.round(channel * 255).toString(16).padStart(2, "0")).join("")}`;
-}
-
 function offsets(scene, seed) {
 	const positions = new Map(Object.entries(seed));
 	const entries = sceneNodes(scene);
@@ -65,7 +61,6 @@ export async function buildSkillTrees({ source, images, pages }) {
 	const voidOrigin = node(normal, "VoidTree").properties.position;
 	const slabNode = node(layout, "BgNormal");
 	const slabTexture = layout.match(new RegExp(`\\[ext_resource type="Texture2D"[^\\n]*path="res://([^"]+)"[^\\n]*id="${slabNode.properties.texture.match(/"([^"]+)"/)[1]}"`))[1];
-	const sky = hex(value(layout.slice(layout.indexOf('[sub_resource type="Gradient" id="Gradient_dv3an"]')), "colors"));
 	const chain = await images.copy("assets/visual/skill_tree/chain.png");
 	const spacing = value(chainScript, "link_spacing");
 	const sagRatio = value(chainScript, "sag_ratio");
@@ -121,7 +116,6 @@ export async function buildSkillTrees({ source, images, pages }) {
 		trees[section] = {
 			width: Math.ceil(Math.max(...xs)) + PADDING - left,
 			height: Math.ceil(Math.max(...ys)) + PADDING - top,
-			sky,
 			slab: slab && { src: slab.src, x: slabRect[0] - left, y: slabRect[1] - top, width: slab.width, height: slab.height },
 			chain: { src: chain.src, ring, bar },
 			nodes: nodes.map((entry) => ({ ...entry, position: shift(entry.position) })),
