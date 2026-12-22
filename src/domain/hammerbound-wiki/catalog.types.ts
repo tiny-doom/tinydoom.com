@@ -20,6 +20,7 @@ export interface WikiAsset {
 
 export interface WikiFact {
 	label: string;
+	display?: string;
 	value: WikiValue;
 	unit?: string;
 	sources: WikiSource[];
@@ -49,6 +50,17 @@ export interface WikiPage extends WikiTooltip {
 	relations: { id: string; kind: "requires" | "alternative" | "demo-requires" | "unlocked-by" | "related" }[];
 	sources: WikiSource[];
 	guide?: { title: string; paragraphs: string[]; sources: WikiSource[] }[];
+	metalInteractions?: Record<string, string>;
+	hammer?: {
+		flavour: string;
+		playstyle: string;
+		stats: WikiFact[];
+		primaryUpgradeId: string;
+		upgradeIds: string[];
+		amplifyIds: string[];
+		startsAvailable: boolean;
+		achievementIds: string[];
+	};
 	upgrade?: {
 		id: string;
 		points: number;

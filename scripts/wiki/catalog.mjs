@@ -1,6 +1,7 @@
 import path from "node:path";
 import { declarations, functionBody, label, literal, returnValue, sceneNodes, slug, value } from "./godot.mjs";
 import { addPlayerGuides } from "./guides.mjs";
+import { addHammerPages } from "./hammer-pages.mjs";
 
 const ROOT = "/wiki/hammerbound";
 const SECTIONS = [
@@ -125,7 +126,7 @@ export async function generateCatalog({ source, images, revision, crescendo }) {
 			const numbers = functionBody(text, "damage_multiplier").match(/return ([\d.]+) if[\s\S]* else ([\d.]+)/);
 			page.facts.push(fact("Damage multiplier", Number(numbers[2]), file, "damage_multiplier", "×"), fact("Amplified damage multiplier", Number(numbers[1]), file, "damage_multiplier", "×"));
 		} else if (key === "singularity") {
-			page.facts.push(...factsFrom(text, file, [["PURPLE_START", "Purple window starts"], ["OVERCHARGE_AT", "Overcharge starts"], ["PURPLE_START_MAX", "Tightest purple start"], ["OVERCHARGE_AT_MIN", "Tightest purple end"], ["WINDOW_SHRINK_TOPS_AT", "Window stops shrinking at", "hits"], ["SUPER_MULT", "Superhit damage", "×"], ["BASE_FILL_TIME", "Charge time", "s"]]));
+			page.facts.push(...factsFrom(text, file, [["PURPLE_START", "Purple window starts"], ["OVERCHARGE_AT", "Overcharge starts"], ["PURPLE_START_MAX", "Tightest purple start"], ["OVERCHARGE_AT_MIN", "Tightest purple end"], ["WINDOW_SHRINK_TOPS_AT", "Window stops shrinking at", "combo tiers"], ["SUPER_MULT", "Superhit damage", "×"], ["BASE_FILL_TIME", "Charge time", "s"]]));
 			page.tables.push({ title: "Combo ladder", columns: ["Superhits", "Payout multiplier"], rows: value(text, "COMBO_TIERS").map((row) => [row.hits, row.mult]), sources: sourceRefs(file, "COMBO_TIERS") });
 		}
 	}
@@ -268,7 +269,21 @@ export async function generateCatalog({ source, images, revision, crescendo }) {
 	const spawnLevels = value(state, "METAL_SPAWN_LEVELS");
 	const spawnMetals = [...new Set(spawnLevels.flatMap((row) => Object.keys(row)))].sort((left, right) => Number(left) - Number(right));
 	add("swords", "orders", "Sword orders", "", { tables: [{ title: "Metal spawn pools", columns: ["Level", ...spawnMetals.map((metal) => `${label(Object.values(metalNames)[Number(metal)])} weight`)], rows: spawnLevels.map((row, index) => [index, ...spawnMetals.map((metal) => row[metal] ?? 0)]), sources: sourceRefs(stateFile, "METAL_SPAWN_LEVELS") }], sources: sourceRefs(stateFile, "METAL_SPAWN_LEVELS") });
+	const marble = await images.copy("assets/visual/ui/marbles_round_small.png");
+	const marbleFrames = value(await source("mechanics/currency/pebble.tscn"), "hframes");
+	const stamina = await images.copy("assets/visual/ui/stamina_bar.png");
+	const pageIcons = {
+		"currency/marbles": marble ? { ...marble, frame: { x: 0, y: 0, width: marble.width / marbleFrames, height: marble.height } } : null,
+		"currency/voidstars": await images.copy("assets/visual/skill_icons/stars/star_light_pink_small.png"),
+		"streak-and-stamina/streak": await images.copy("assets/visual/skill_icons/normal/small/furnace/flame_small.png"),
+		"streak-and-stamina/stamina": stamina ? { ...stamina, frame: { x: 0, y: 0, width: 107, height: 16 } } : null,
+		"streak-and-stamina/exhaustion": stamina ? { ...stamina, frame: { x: 0, y: 17, width: 107, height: 16 } } : null,
+		"swords/shapes": await images.copy("assets/visual/skill_icons/void/small/hero_blades/sword_shield_basic.png"),
+		"swords/repair": await images.copy("assets/visual/skill_icons/normal/small/hammer/hammer_impact.png"),
+		"swords/orders": upgrades.get("steel_orders").icon,
+	};
 	for (const page of pages) {
+		if (Object.hasOwn(pageIcons, page.id)) page.icon = pageIcons[page.id];
 		for (const entry of page.facts) {
 			if (entry.value === undefined) throw new Error(`Missing wiki fact: ${page.id} → ${entry.label}`);
 		}
@@ -277,5 +292,6 @@ export async function generateCatalog({ source, images, revision, crescendo }) {
 		}
 	}
 	await addPlayerGuides(pages, source);
+	await addHammerPages(pages, source);
 	return { version: 1, sourceRevision: revision, sections, pages };
 }

@@ -1,6 +1,6 @@
 const HAMMERS = {
 	pennyroyal: {
-		summary: "A charge-and-release hammer with a forgiving heat window and a stamina bar.",
+		summary: "Pennyroyal is a charge-and-release hammer with a forgiving heat window. Keep the blade warm, charge a swing and release on the raised bump. Its stamina bar refills between strikes.",
 		paragraphs: ["Aim at the raised bump, hold left click to charge and release to strike. Keep the sword inside Pennyroyal’s good-heat range. Right click works the bellows.", "Small taps cost no stamina and do no repair damage. They can chip Steel armor; charge a swing once the bump is exposed. Pennyroyal’s amplified version widens the good-heat range."],
 	},
 	crescendo: {
@@ -8,19 +8,24 @@ const HAMMERS = {
 		paragraphs: ["Blue notes use left click; red notes use right click. Aim at the raised bump and follow the sheet from left to right. Crescendo uses neither stamina nor heat.", "A wrong button or off-beat click scatters the sequence. Missing the bump can damage the blade; a timing mistake that still hits the bump spares it. Keep alternating targets on Mithril."],
 	},
 	wildfire: {
-		summary: "A heat-driven hammer that deals more damage near meltdown. Use the bellows to cool the blade.",
+		summary: "Wildfire replaces the stamina bar with a heat meter. Hotter strikes deal more damage, but crossing into meltdown ends the run. Use the bellows to cool the blade before the next swing.",
 		paragraphs: ["Wildfire replaces stamina with a heat meter. Strikes add heat, the blade heats up between swings, and the bellows cool it. Heat does not fall on its own.", "The upper safe zone gives the strongest hits. Reaching the meltdown zone melts the equipment and ends the run. Cool before the next strike would push the meter over the edge."],
 	},
 	hex: {
-		summary: "An elemental hammer. Collect matching fire or magic, then hold right click to cast a sword-repairing spell.",
+		metalInteractions: {
+			steel: "Taps chip armor and preserve the element stack. A completed fire or magic spell repairs the whole sword, including its armor.",
+			gold: "Finishing taps can trigger a spring-back. A completed fire or magic spell finishes the sword directly and cancels any spring-back animation.",
+			mithril: "Taps move the linked bumps as usual. A completed fire or magic spell repairs both bumps at once.",
+		},
+		summary: "Hex is an elemental hammer that collects fire or magic from a moving cursor. Tap matching elements, then hold right click to cast a spell that repairs the whole sword. Frost shatters the blade, and collecting too many fire or magic charges ends the run.",
 		paragraphs: ["Tap the bump while the cursor crosses an element. Matching elements build a stack. A different element clears the stack without adding itself; a blank zone leaves it alone. Armor chips preserve the stack.", "Hold right click once enough fire or magic is stored. A completed cast repairs the whole sword, including its armor or linked bumps. Releasing early preserves the charges. Collecting a second frost shatters the sword; overloading fire or magic ends the run."],
 	},
 	"coup-de-grace": {
-		summary: "A glass-cannon hammer with stronger hits. Any failed strike ends the run.",
+		summary: "Coup de Grâce is a glass-cannon hammer with stronger hits. Charge and release as with Pennyroyal, keeping the blade at the right heat. Any failed strike breaks the hammer and ends the run, even with forgiveness upgrades.",
 		paragraphs: ["Charge and release as with Pennyroyal. Aim at the bump and keep the blade at the right heat. Coup de Grâce uses the normal stamina bar.", "Every good strike gets a damage bonus, but a failed strike breaks the hammer and ends the run. Forgiveness upgrades do not prevent this."],
 	},
 	singularity: {
-		summary: "A charge-timing hammer. Release in the purple window to build a separate payout combo.",
+		summary: "Singularity is a charge-timing hammer with its own payout combo. Hold left click and release inside the purple window for a superhit. Each success raises the payout and narrows the window; releasing in red breaks the blade and resets the combo.",
 		paragraphs: ["Hold left click to fill the meter and release inside the purple window. Singularity uses no stamina. Releasing below the window fumbles the swing; overcharging shatters the blade.", "Consecutive purple hits climb the combo ladder. Each tier raises the payout and narrows the purple window; a red release resets the combo. Charge time stays constant."],
 	},
 };
@@ -30,7 +35,7 @@ const METALS = {
 	steel: ["An armored sword metal. Chip away the armor before repairing the bump.", "Every legal armor hit removes a chip regardless of charge. Armor chips do no repair damage. Crescendo still needs the correct beat and mouse button; heat-gated hammers can chip at any heat. Once the armor breaks, repair the exposed bump normally."],
 	gold: ["A springy sword metal. A finished bump can spring back to full height.", "After a finishing hit, the bump may pause and spring back up. Wait for the animation, then repair it again. Each spring-back lowers the chance of another one. Extra clicks during the animation do not skip it."],
 	mithril: ["A sword metal with linked seesaw bumps. Lowering one raises the other.", "Alternate between the raised bumps. Repeatedly hitting the same side raises its partner without finishing the sword. A finishing hit clears both when the partner is low enough. Hex’s repair spells finish the whole sword."],
-	kingsbane: ["A high-value sword metal unlocked by Banesmithing.", "Kingsbane currently uses a stationary bump with the base HP and value listed below. Follow your chosen hammer’s repair rules."],
+	kingsbane: ["A high-value sword metal unlocked by Banesmithing.", "Kingsbane currently uses a stationary bump. Follow your chosen hammer’s repair rules."],
 	nightsilver: ["A sword metal unlocked in the void skill tree.", "Nightsilver currently uses the standard stationary bump. Its higher value rewards each completed repair; the hammer’s heat, rhythm or charge rules still apply."],
 	voidstone: ["A valuable sword metal unlocked deep in the void skill tree.", "Voidstone currently uses the standard stationary bump. Unlocking it adds Voidstone swords to the order pool and changes the forge’s ingot pile."],
 };
@@ -79,6 +84,7 @@ export async function addPlayerGuides(pages, source) {
 		if (page.section === "hammers") {
 			const hammer = HAMMERS[page.slug];
 			page.summary = hammer.summary;
+			if (hammer.metalInteractions) page.metalInteractions = hammer.metalInteractions;
 			guide = hammer.paragraphs;
 			file = "docs/hammers.md";
 		} else if (page.section === "metals") {

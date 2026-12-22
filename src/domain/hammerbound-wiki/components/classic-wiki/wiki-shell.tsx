@@ -4,8 +4,9 @@ import type { WikiContentsEntry, WikiSection } from "../../catalog.types";
 import { getWikiSections, wikiRoot } from "../../lib/catalog";
 import "../../theme.css";
 
-export function WikiShell({ title, section, contents = [], children }: {
+export function WikiShell({ title, heading, section, contents = [], children }: {
 	title: string;
+	heading?: ReactNode;
 	section?: WikiSection;
 	contents?: WikiContentsEntry[];
 	children: ReactNode;
@@ -17,7 +18,7 @@ export function WikiShell({ title, section, contents = [], children }: {
 			{contents.length > 0 && <nav className="classic-sidebar-contents" aria-label="On this page"><h2>On this page</h2>{contents.map((entry) => <a href={`#${entry.id}`} key={entry.id}>{entry.title}</a>)}</nav>}
 		</aside><article className="classic-article">
 			<div className="classic-breadcrumb"><a href={wikiRoot}>Wiki</a>{section && <><span>›</span><a href={section.href}>{section.title}</a></>}</div>
-			<h1>{title}</h1>
+			<h1 aria-label={title}>{heading ?? title}</h1>
 			{children}
 		</article></div><footer className="classic-footer"><a href={wikiRoot}>Wiki home</a><a href="/" aria-label="Tiny Doom home">Studio</a></footer>
 	</main>;

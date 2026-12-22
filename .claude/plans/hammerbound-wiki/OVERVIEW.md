@@ -21,20 +21,24 @@
 
 ## Completed
 
-- Generated catalog contains 150 entries across 10 sections from 151 source files: 6 hammers, 7 metals, 42 normal skills, 39 void skills, 3 sword-system articles, 6 foods, 13 smashables, 3 streak/stamina articles, 2 currency articles and 29 achievements.
+- Generated catalog contains 150 entries across 10 sections from 156 source files: 6 hammers, 7 metals, 42 normal skills, 39 void skills, 3 sword-system articles, 6 foods, 13 smashables, 3 streak/stamina articles, 2 currency articles and 29 achievements.
 - Typed catalog accessors, shared item tooltips, canonical static home/section/item routes and server-rendered search use checked-in JSON. Builds regenerate the search index without the game checkout.
 - Metadata includes titles, descriptions, canonical URLs, OpenGraph cards, VideoGame/Article JSON-LD and `/wiki/hammerbound/sitemap.xml`.
 - Hammer, metal, cooking, smashing, currency and streak articles have player guides. Numeric facts account for inherited cooking defaults and relevant scene overrides.
 - Metal unlocks use current game IDs. Kingsbane, Nightsilver and Voidstone describe their current standard-bump behavior, not stale planned mechanics.
-- Manifest includes 99 source assets and excludes all 9 known AI smashable sheets, including `bee.png`. Lara's piggy bank, rubber duck, watermelon, teapot and vase replacements are included.
-- Parser and catalog seam tests are written and have not run.
+- Manifest includes 102 source assets and excludes all 9 known AI smashable sheets, including `bee.png`. Lara's piggy bank, rubber duck, watermelon, teapot and vase replacements are included.
+- Every hammer has a seven-metal table, a source-derived infobox, linked unlock costs and prerequisites, amplification requirements and related achievements. Pennyroyal is available from the start; its 200-marble node contributes to amplification. Coup de Grâce is a normal-tree unlock in the current source.
+- Inline icons fit a 32px box. Currency, sword-system and stamina links use native game art. Dedicated achievement images are absent.
+- Metal and skill facts have readable units. Related links include their section name, and generation rejects actual self-links.
+- Parser, catalog and sprite-scaling tests are written and have not run.
 
 ## Evidence and handoff
 
-- Requested headless capture returned HTTP 200 for home, Crescendo, Steel, a normal-tree upgrade and search at desktop and mobile sizes.
-- Screenshots and capture script: `/home/lemon/.agents/artifacts/hammerbound-wiki/pr-evidence/`.
-- PR body draft: `/home/lemon/.agents/artifacts/hammerbound-wiki/pr-body.md`.
-- Manager owns the dev runtime on port 3197 and stops it after capture.
+- Requested final headless capture returned HTTP 200 for 15 routes at desktop and mobile sizes: all six hammers, home, four metals, three skill nodes and search. The desktop tooltip and a mobile upgrade-table crop are included.
+- Final screenshots: `/home/lemon/.agents/artifacts/hammerbound-wiki/pr-evidence/ready/`.
+- Capture script: `/home/lemon/.agents/artifacts/hammerbound-wiki/pr-evidence/capture-final.mjs`.
+- PR title and body drafts: `/home/lemon/.agents/artifacts/hammerbound-wiki/pr-title.txt` and `/home/lemon/.agents/artifacts/hammerbound-wiki/pr-body.md`.
+- The requested background dev runtime on port 3197 is stopped.
 
 ## Commands
 
@@ -42,7 +46,7 @@
 bun scripts/wiki/generate.mjs /home/lemon/git/tiny-doom/hammerbound
 bun scripts/wiki/search-index.mjs
 bun run dev --port 3197
-node /home/lemon/.agents/artifacts/hammerbound-wiki/pr-evidence/capture.mjs
+node /home/lemon/.agents/artifacts/hammerbound-wiki/pr-evidence/capture-final.mjs
 ```
 
 ## Source details

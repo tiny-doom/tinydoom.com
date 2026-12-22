@@ -1,6 +1,6 @@
 import generatedCatalog from "../generated/catalog.json";
 import generatedSearchIndex from "../generated/search-index.json";
-import type { WikiCatalog, WikiSearchEntry, WikiValue } from "../catalog.types";
+import type { WikiCatalog, WikiFact, WikiSearchEntry, WikiValue } from "../catalog.types";
 
 export const wikiRoot = "/wiki/hammerbound";
 const catalog: WikiCatalog = {
@@ -47,6 +47,10 @@ export function searchWiki(query: string) {
 	const words = normalized.split(/\s+/);
 	return searchIndex.filter((entry) => words.every((word) => entry.keywords.includes(word)))
 		.sort((left, right) => Number(right.title.toLowerCase() === normalized) - Number(left.title.toLowerCase() === normalized));
+}
+
+export function formatWikiFact(fact: WikiFact) {
+	return fact.display ?? `${formatWikiValue(fact.value)}${fact.unit ? ` ${fact.unit}` : ""}`;
 }
 
 export function formatWikiValue(value: WikiValue): string {

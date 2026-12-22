@@ -1484,6 +1484,51 @@
         "order": 4
       },
       "reason": "Lara's per-file replacement is newer than the AI-art evidence."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/ui/stamina_bar.png",
+      "source": "assets/visual/ui/stamina_bar.png",
+      "width": 214,
+      "height": 102,
+      "sha256": "634b366f26669c3b13cf9b63bddf73b0338f8f8d2211f3675202f62564b0a148",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "ea27ba3519af41c2c56b7009320ab9ac36c44a34",
+        "author": "Lemonsaurus",
+        "message": "🪄 Hex: the magic hammer (replaces Featherfall) + juiced detonation\nSwap Featherfall out of the roster entirely and make Hex (Nightsilver) the\nmagic hammer everywhere — picker, skill tree, unlock + save migration. Add the\nmana-bar / charged-discharge mechanic and a heavily-tuned run-ending explosion.\n\n- Roster: Pennyroyal, Crescendo, Hex, Wildfire, Coup, Singularity (only the\n  last two locked). Featherfall files deleted; old timing minigame removed.\n- Mechanic (hex.gd): LMB taps pump mana (glitter bumps/streak/finish feed it);\n  RMB winds a charged discharge — fast to 85% then a slow crawl to the edge,\n  release deep for exponential payoff, hit 100% or overfill the bar = explode.\n- Detonation: accelerating 6-frame crack sheet + squash/stretch anticipation,\n  head bursts + handle cracks & flies; the mana bar shakes then shatters in\n  sync (frame + fill + ProgressBar) into bar pieces + a glitter cloud.\n- Heat pinned for the minigame hammers (Hex/Crescendo/Singularity) so the bar\n  never frosts and the room never dims.\n- New: magic_bar, magic_burst, bar_pieces, hex_pieces, magic_sparkle, glitter.\n\nSFX slots on hex.tscn left empty for tuning. Gold-metal work left out.",
+        "order": 81
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/stars/star_light_pink_small.png",
+      "source": "assets/visual/skill_icons/stars/star_light_pink_small.png",
+      "width": 11,
+      "height": 9,
+      "sha256": "a1f15c2c3ff299a37b6df42628743dbe7391695dc065cfdd72fb4e637b11e2f3",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "4e3b10679d8f100107bf8af7e92a295a7d6fdfa3",
+        "author": "Lemonsaurus",
+        "message": "Tidy star icon variants into skill_icons/stars",
+        "order": 69
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/hammer/hammer_impact.png",
+      "source": "assets/visual/skill_icons/normal/small/hammer/hammer_impact.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "60ad284daaf96b02a4f612736c4dba6056daf2d8fb4f52c65398c73f41ed9134",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
+        "author": "Lemonsaurus",
+        "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
+        "order": 49
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
     }
   ],
   "excluded": [

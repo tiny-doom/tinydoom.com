@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test";
-import { formatWikiValue, getWikiPage, getWikiPages, getWikiSection, searchWiki } from "./catalog";
+import { formatWikiFact, formatWikiValue, getWikiPage, getWikiPages, getWikiSection, searchWiki } from "./catalog";
 
 describe("Hammerbound wiki catalog", () => {
 	test("resolves canonical pages within their own section", () => {
@@ -15,6 +15,21 @@ describe("Hammerbound wiki catalog", () => {
 		expect(searchWiki("crescendo").map((page) => page.id)).toEqual(expect.arrayContaining(["hammers/crescendo", "skills/crescendo"]));
 		expect(searchWiki("crescendo nonexistentword")).toEqual([]);
 		expect(searchWiki("   ")).toEqual([]);
+	});
+
+	test("connects hammer articles to their distinct skill nodes and amplification purchases", () => {
+		const pennyroyal = getWikiPage("hammers", "pennyroyal");
+		expect(pennyroyal?.hammer?.primaryUpgradeId).toBe("skills/copper-hammer");
+		expect(pennyroyal?.hammer?.amplifyIds).toContain("void-skills/void-wildfire");
+		expect(getWikiPage("hammers", "hex")?.hammer?.upgradeIds).toContain("void-skills/void-hex");
+		expect(getWikiPage("hammers", "singularity")?.hammer?.primaryUpgradeId).toBe("void-skills/singularity");
+	});
+
+	test("formats sourced ranges and percentages for players", () => {
+		const facts = getWikiPage("hammers", "pennyroyal")?.facts ?? [];
+		expect(formatWikiFact(facts.find((fact) => fact.label === "Good heat")!)).toBe("30 to 85 heat");
+		expect(formatWikiFact(facts.find((fact) => fact.label === "Free-tap charge ceiling")!)).toBe("50% of full charge");
+		expect(formatWikiFact({ label: "Price", value: 200, unit: "marbles", sources: [] })).toBe("200 marbles");
 	});
 
 	test("formats generated values without losing false or zero", () => {

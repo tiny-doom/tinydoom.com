@@ -66,6 +66,7 @@
 .classic-article { min-width: 0; background: color-mix(in srgb, var(--paper) 94%, transparent); border: 1px solid var(--line); padding: 20px 28px 25px; }
 .classic-breadcrumb { display: flex; gap: 11px; font-size: 12px; color: var(--muted); margin-bottom: 8px; }
 .classic-article > h1 { font: 36px/1.25 var(--font-heading); border-bottom: 1px solid var(--line); margin: 0 0 20px; padding-bottom: 11px; }
+.classic-home-heading { display: inline-flex; align-items: center; gap: 12px; }
 .classic-lead > p { margin-bottom: 17px; }
 .classic-lead strong { font-weight: 700; }
 .classic-infobox { float: right; width: 311px; margin: 0 0 23px 28px; padding: 0 0 3px; }
@@ -112,7 +113,7 @@
 .classic-nowrap img { display: inline-block; vertical-align: middle; margin-right: 4px; }
 .classic-item-wrap { display: inline-block; position: relative; }
 .classic-item { display: inline-flex; align-items: center; gap: 5px; vertical-align: middle; font-weight: 400; line-height: 1.4; }
-.classic-item > img { display: block; }
+.classic-inline-icon { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; flex: 0 0 32px; }
 .classic-tooltip { display: none; position: absolute; bottom: calc(100% + 8px); left: 50%; transform: translateX(-50%); width: 284px; padding: 3px 3px 8px; z-index: 30; text-align: center; font: 18px/1.4 var(--font-game); filter: drop-shadow(0 7px 5px rgb(25 18 25 / 25%)); }
 .classic-tooltip > strong { display: block; font-size: 24px; font-weight: 400; color: var(--hb-p43); border-bottom: 1px solid var(--hb-p41); padding: 0 0 9px; }
 .classic-tooltip > img { display: block; margin: 9px auto; }
@@ -130,6 +131,13 @@
 .classic-footer { display: flex; gap: 20px; max-width: 1440px; padding: 18px 28px 28px 232px; margin: auto; font-size: 11px; }
 .classic-footer a { color: var(--hb-p28); }
 .classic-directory-items { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; padding: 2px 0 10px; }
+.classic-upgrade-prerequisite { margin: 8px 0 0; }
+@media (max-width: 640px) {
+	.classic-upgrade-table { table-layout: fixed; }
+	.classic-table.classic-upgrade-table th:first-child, .classic-table.classic-upgrade-table th:last-child { width: 28%; }
+	.classic-table.classic-upgrade-table th:nth-child(2) { width: 44%; }
+	.classic-upgrade-table .classic-inline-currency { display: inline; white-space: normal; }
+}
 .classic-catalog-image { display: flex; align-items: center; justify-content: center; padding: 14px 0; }
 .classic-sprite { display: inline-block; overflow: hidden; position: relative; vertical-align: middle; flex-shrink: 0; }
 .classic-sprite > img { position: absolute; }
