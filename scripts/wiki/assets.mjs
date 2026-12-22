@@ -1,6 +1,6 @@
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
-import { copyFile, mkdir, readFile, rm, writeFile } from "node:fs/promises";
+import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { loadImage } from "@napi-rs/canvas";
 
@@ -43,7 +43,7 @@ export function assetPipeline({ game, assets, sources }) {
 		const sha256 = createHash("sha256").update(bytes).digest("hex");
 		const target = path.join(assets, destination);
 		await mkdir(path.dirname(target), { recursive: true });
-		await copyFile(path.join(game, relative), target);
+		await writeFile(target, bytes);
 		sources.set(relative, sha256);
 		const dimensions = relative.endsWith(".png") ? await loadImage(bytes) : null;
 		let provenance = "game-original";

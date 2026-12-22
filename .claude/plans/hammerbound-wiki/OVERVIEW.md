@@ -30,7 +30,9 @@
 - Every hammer has a seven-metal table, a source-derived infobox, linked unlock costs and prerequisites, amplification requirements and related achievements. Pennyroyal is available from the start; its 200-marble node contributes to amplification. Coup de Grâce is a normal-tree unlock in the current source.
 - Inline icons fit a 32px box. Currency, sword-system and stamina links use native game art. Dedicated achievement images are absent.
 - Metal and skill facts have readable units. Related links include their section name, and generation rejects actual self-links.
-- Parser, catalog and sprite-scaling tests are written and have not run.
+- Parser, catalog, sprite-scaling, asset-provenance and search-index tests are written and have not run.
+- Pre-PR source review paged all private and team code-quality memories through `next: null`. Exact search ranking normalizes accents and whitespace. Asset export writes the same bytes checked for provenance. Unused prototype data and nested route/upgrade ternaries are removed.
+- Review record: `/home/lemon/.agents/artifacts/hammerbound-wiki/pre-pr-review.md`. Tests, lint, typecheck, build and further browser checks remain unrun.
 
 ## Evidence and handoff
 

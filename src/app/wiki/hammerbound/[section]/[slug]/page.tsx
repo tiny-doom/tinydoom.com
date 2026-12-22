@@ -17,5 +17,7 @@ export default async function Page({ params }: Props) {
 	const { section, slug } = await params;
 	const page = getWikiPage(section, slug);
 	if (!page) notFound();
-	return page.id === "hammers/crescendo" ? <CrescendoWiki /> : page.section === "hammers" ? <HammerArticle page={page} /> : <CatalogArticle page={page} />;
+	if (page.id === "hammers/crescendo") return <CrescendoWiki />;
+	if (page.section === "hammers") return <HammerArticle page={page} />;
+	return <CatalogArticle page={page} />;
 }

@@ -50,14 +50,8 @@ const style = await source("mechanics/forge/hammers/crescendo/crescendo.gd");
 const sheet = await source("mechanics/forge/hammers/crescendo/crescendo_sheet.gd");
 const upgrades = await source("levels/upgrade_tree.tscn");
 const remembered = await source("mechanics/upgrade_tree/void_tree_nodes.tscn");
-const hammers = await source("docs/hammers.md");
-const metals = await source("docs/metals.md");
 const crescendoNode = node(upgrades, "Crescendo");
 const voidNode = node(remembered, "CrescendodaCapo");
-const hammerDocs = capture(hammers, /### 🎶 Crescendo[^\n]*\n([\s\S]*?)(?=\n###)/);
-const summary = capture(hammerDocs, /^(.+?)\s*\(`/).replaceAll("**", "");
-const comments = style.split("\n").filter((line) => line.startsWith("##")).map((line) => line.replace(/^## ?/, "")).join(" ");
-const sheetComments = sheet.split("\n").slice(0, 18).filter((line) => line.startsWith("##")).map((line) => line.replace(/^## ?/, "")).join(" ");
 
 const paletteBytes = await readFile(path.join(game, "assets/visual/palette.aseprite"));
 sourceFiles.set("assets/visual/palette.aseprite", createHash("sha256").update(paletteBytes).digest("hex"));
@@ -167,12 +161,7 @@ const data = {
 	slug: "crescendo",
 	title: field(crescendoNode, "title"),
 	description: field(crescendoNode, "description"),
-	summary,
-	play: capture(sheetComments, /(Four unplayed notes arrive[\s\S]*?full opacity\.)/),
-	failure: capture(comments, /(A wrong click,[\s\S]*?damages the blade\.)/),
 	sequence: constant(style, "SEQUENCE_LENGTH"),
-	normalDamage: constant(style, "NORMAL_DMG"),
-	signatureDamage: constant(style, "CRESCENDO_DMG"),
 	payoutBonus: constant(style, "CRESCENDO_PAYOUT"),
 	mithrilScale: constant(style, "MITHRIL_DMG_SCALE"),
 	mercyNotes: constant(style, "MERCY_NOTES"),
@@ -184,11 +173,6 @@ const data = {
 	metronomeHits: Number(capture(achievements, /HUMAN_METRONOME:\s*(\d+)/)),
 	amplifiedWindow: Number(capture(style, /hit_window_frames \*= ([\d.]+)/)),
 	prerequisites: capture(crescendoNode, /^prerequisite_nodes = (.+)$/m).match(/NodePath\("\.\.\/([^\"]+)"\)/g).map((part) => capture(part, /\.\.\/([^\"]+)/)),
-	mithril: {
-		title: "Mithril",
-		description: capture(metals, /\*\*Seesaw\*\*, ([^|]+)/).trim().replace(/\.$/, ""),
-		play: capture(metals, /### 🟢 Mithril[^\n]*\n([^\n]+)/).replaceAll("**", ""),
-	},
 	spoiler: { title: field(voidNode, "title"), description: field(voidNode, "description"), cost: Number(capture(voidNode, /^cost = (\d+)/m)) },
 	art,
 	palette,

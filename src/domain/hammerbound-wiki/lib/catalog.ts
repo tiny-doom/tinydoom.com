@@ -41,12 +41,16 @@ export function getWikiPageById(id: string) {
 	return catalog.pages.find((page) => page.id === id);
 }
 
+function normalizeSearch(text: string) {
+	return text.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim().replace(/\s+/g, " ");
+}
+
 export function searchWiki(query: string) {
-	const normalized = query.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
+	const normalized = normalizeSearch(query);
 	if (!normalized) return [];
 	const words = normalized.split(/\s+/);
 	return searchIndex.filter((entry) => words.every((word) => entry.keywords.includes(word)))
-		.sort((left, right) => Number(right.title.toLowerCase() === normalized) - Number(left.title.toLowerCase() === normalized));
+		.sort((left, right) => Number(normalizeSearch(right.title) === normalized) - Number(normalizeSearch(left.title) === normalized));
 }
 
 export function formatWikiFact(fact: WikiFact) {

@@ -2,12 +2,7 @@
   "slug": "crescendo",
   "title": "Crescendo",
   "description": "Every fourth hit sings.",
-  "summary": "A rhythm playstyle. No stamina, no charge, no heat. Both clicks are instant taps",
-  "play": "Four unplayed notes arrive together on the staff, faded, each colored for the click that plays it: BLUE = left click, RED = right click. You play them left to right, one per clean on-beat bump strike with the matching button; each played note fills in to full opacity.",
-  "failure": "A wrong click, a missed beat, or a missed bump scatters the sequence and resets the streak; only the missed bump damages the blade.",
   "sequence": 4,
-  "normalDamage": 1,
-  "signatureDamage": 5,
   "payoutBonus": 1,
   "mithrilScale": 0.6,
   "mercyNotes": 12,
@@ -23,11 +18,6 @@
     "Forgive & Forget II",
     "Shimmering Steel"
   ],
-  "mithril": {
-    "title": "Mithril",
-    "description": "two linked bumps; hitting one raises the other",
-    "play": "Two linked bumps on a balance. Hitting one drives its HP down but raises the other, and a side can't sink more than ~0.42 of its bar below its partner — a visible bump-frame step of separation. Hits into the floor still raise the partner, so mashing one bump spins the seesaw in place: alternating is the only way through. If the partner is low enough, the finishing blow clears both."
-  },
   "spoiler": {
     "title": "Crescendo da Capo",
     "description": "From the top: Crescendo stays in your hands through every prestige.",
@@ -112,8 +102,6 @@
       "mechanics/forge/hammers/crescendo/crescendo_sheet.gd": "83383fee9fcc855eb653d3cd3deea52e2f79f6886a6f73a8bcecc28dea17d905",
       "levels/upgrade_tree.tscn": "d90cbb4d14b48eb295c80c094878e61bb96959b84a88a852310e8d7fed573a8f",
       "mechanics/upgrade_tree/void_tree_nodes.tscn": "561c8030bc3295fb46ca106832a1ccf403469272bd21a42605700404d4aad4e4",
-      "docs/hammers.md": "77c3276afa94625f95c12191088a15766a784a541aebe45e3cc59813cc6abacc",
-      "docs/metals.md": "b538a262a80ea62a1fa56707ca9be914d02325d35e2f7ae712b9196c348d0bf2",
       "assets/visual/palette.aseprite": "7f5625678635936e6c5a0e645f9ea845e67bffbe9991872f0f33f094714ac530",
       "assets/visual/branding/hammerbound_logo.png": "42775d175fed9142c069cc5b3f92a47fcbbb638f187a1ba909e5d44bec28f120",
       "assets/visual/ui/skilltree_tooltip_frame.png": "3c3b7b0b8f26b9add95f37977ac2e6fa730d61b93e10f95d83210c91b94a0b30",

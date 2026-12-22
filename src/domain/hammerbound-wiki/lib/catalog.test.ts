@@ -12,6 +12,7 @@ describe("Hammerbound wiki catalog", () => {
 
 	test("searches all words without case or accent sensitivity", () => {
 		expect(searchWiki("  COUP grâce  ").map((page) => page.id)).toContain("hammers/coup-de-grace");
+		expect(searchWiki("  COUP  de  grace ")[0]?.id).toBe("hammers/coup-de-grace");
 		expect(searchWiki("crescendo").map((page) => page.id)).toEqual(expect.arrayContaining(["hammers/crescendo", "skills/crescendo"]));
 		expect(searchWiki("crescendo nonexistentword")).toEqual([]);
 		expect(searchWiki("   ")).toEqual([]);
@@ -26,9 +27,12 @@ describe("Hammerbound wiki catalog", () => {
 	});
 
 	test("formats sourced ranges and percentages for players", () => {
-		const facts = getWikiPage("hammers", "pennyroyal")?.facts ?? [];
-		expect(formatWikiFact(facts.find((fact) => fact.label === "Good heat")!)).toBe("30 to 85 heat");
-		expect(formatWikiFact(facts.find((fact) => fact.label === "Free-tap charge ceiling")!)).toBe("50% of full charge");
+		const facts = getWikiPage("hammers", "pennyroyal")?.facts;
+		const heat = facts?.find((fact) => fact.label === "Good heat");
+		const tap = facts?.find((fact) => fact.label === "Free-tap charge ceiling");
+		if (!heat || !tap) throw new Error("Missing Pennyroyal heat or tap facts");
+		expect(formatWikiFact(heat)).toBe("30 to 85 heat");
+		expect(formatWikiFact(tap)).toBe("50% of full charge");
 		expect(formatWikiFact({ label: "Price", value: 200, unit: "marbles", sources: [] })).toBe("200 marbles");
 	});
 
