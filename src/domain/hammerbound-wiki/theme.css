@@ -160,22 +160,7 @@
 .classic-gallery strong { font: 15px var(--font-game); }
 .classic-gallery small { color: var(--muted); font-size: 12px; }
 .classic-home-section { display: flex; align-items: center; gap: 8px; }
-.classic-sidebar-toggle { position: absolute; opacity: 0; pointer-events: none; }
-.classic-sidebar-wrap { position: relative; align-self: stretch; }
-.classic-sidebar-handle { position: absolute; top: 14px; right: -19px; z-index: 5; display: flex; align-items: center; justify-content: center; width: 18px; height: 44px; font: 18px/1 var(--font-game); color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-left: 0; cursor: pointer; user-select: none; box-shadow: 2px 2px 0 rgb(25 18 25 / 30%); }
-.classic-sidebar-handle:hover { background: var(--table-head); }
-.classic-handle-show { display: none; }
-.classic-sidebar-toggle:focus-visible + .classic-layout .classic-sidebar-handle { outline: 2px solid var(--hb-p20); outline-offset: 2px; }
-.classic-sidebar-toggle:checked + .classic-layout { grid-template-columns: 0 minmax(0, 1fr); }
-.classic-sidebar-toggle:checked + .classic-layout .classic-sidebar { display: none; }
-.classic-sidebar-toggle:checked + .classic-layout .classic-sidebar-handle { right: -21px; border-left: 1px solid var(--line); }
-.classic-sidebar-toggle:checked + .classic-layout .classic-handle-show { display: inline; }
-.classic-sidebar-toggle:checked + .classic-layout .classic-handle-hide { display: none; }
-.wiki-wide .classic-article { background: transparent; border-color: transparent; color: var(--hb-p21); }
-.wiki-wide .classic-article > h1 { border-color: color-mix(in srgb, var(--hb-p21) 25%, transparent); }
-.wiki-wide .classic-article > p, .wiki-wide .classic-breadcrumb { color: var(--hb-p34); }
-.wiki-wide .classic-breadcrumb a { color: var(--hb-p28); }
-.classic-tree { position: relative; margin: 8px -28px 0; overflow-x: clip; overflow-y: visible; cursor: grab; touch-action: none; user-select: none; }
+.classic-tree { position: relative; height: 460px; margin: 16px 0 8px; overflow: hidden; border: 1px solid var(--line); cursor: grab; touch-action: none; user-select: none; }
 .classic-tree:active { cursor: grabbing; }
 .classic-tree-world { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
 .classic-tree-world canvas { display: block; image-rendering: pixelated; }
@@ -183,13 +168,14 @@
 .classic-tree-node img { position: absolute; max-width: none; image-rendering: pixelated; pointer-events: none; }
 .classic-tree-node::after { content: ""; position: absolute; left: -16px; top: -16px; width: 32px; height: 32px; }
 .classic-tree-node:hover img, .classic-tree-node:focus-visible img { filter: brightness(1.18); }
-.classic-tree-node.dimmed img { filter: grayscale(1) brightness(0.8); }
 .classic-tree-tip { position: absolute; transform: translate(-50%, -100%); width: 196px; padding: 0; z-index: 3; text-align: center; font: 14px/1.2 var(--font-game); pointer-events: none; filter: drop-shadow(0 4px 3px rgb(25 18 25 / 25%)); }
 .classic-tree-tip > * { display: block; margin: 0 -8px; }
 .classic-tree-tip > strong { margin-top: -9px; font-size: 16px; font-weight: 400; color: var(--hb-p43); border-bottom: 1px solid var(--hb-p41); padding: 0 0 3px; }
 .classic-tree-tip > span:last-child { margin-bottom: -9px; }
 .classic-tree-cost { display: flex !important; justify-content: center; align-items: center; gap: 4px; padding: 3px 0; color: var(--hb-p39); }
 .classic-tree-cost i { display: inline-block; image-rendering: pixelated; }
+.classic-tree-status { color: var(--hb-p44); }
+.classic-hatnote { margin: -12px 0 16px 1.6em; font-size: 12.5px; font-style: italic; color: var(--muted); }
 .classic-search-results { margin: 24px 0; padding: 0; list-style: none; }
 .classic-search-results li { display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 12px; align-items: start; margin-bottom: 22px; }
 .classic-search-art { display: flex; align-items: center; justify-content: center; height: 56px; }
@@ -204,7 +190,6 @@
 @media (max-width: 1000px) {
 	.classic-header { padding: 14px 20px 12px; }
 	.hammerbound-wiki { --sidebar: 188px; }
-	.classic-tree { margin: 8px -20px; }
 	.classic-layout { gap: 20px; padding: 0 20px; }
 	.classic-article { padding: 20px; }
 	.classic-infobox { width: 284px; margin-left: 20px; }
@@ -217,9 +202,7 @@
 	.classic-header { padding: 8px 12px; }
 	.classic-studio img:first-child { width: 40px; height: 44px; }
 	.classic-studio img:last-child { width: 26px; height: 16px; }
-	.classic-tree { margin: 8px -17px 0; }
-	.classic-sidebar-handle { display: none; }
-	.classic-sidebar-toggle:checked + .classic-layout .classic-sidebar { display: block; }
+	.classic-tree { height: 360px; }
 	.classic-layout { display: block; padding: 0 10px; }
 	.classic-sidebar { border-bottom: 0; }
 	.classic-search { margin: 8px; height: 36px; }

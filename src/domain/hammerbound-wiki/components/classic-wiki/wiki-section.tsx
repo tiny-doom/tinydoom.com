@@ -20,11 +20,11 @@ export function WikiSection({ section }: { section: Section }) {
 	const nodes = tree && Object.fromEntries(tree.nodes.map((entry): [string, SkillTreeNode] => {
 		const page = getWikiPageById(entry.id);
 		if (!page?.upgrade) throw new Error(`Skill tree node without an upgrade page: ${entry.id}`);
-		return [entry.id, { id: page.id, href: page.href, title: page.title, summary: firstSentence(page.summary), cost: `${formatWikiValue(page.upgrade.cost)} ${page.upgrade.currency}`, points: page.upgrade.points, dimmed: page.status !== "available" }];
+		return [entry.id, { id: page.id, href: page.href, title: page.title, summary: firstSentence(page.summary), cost: `${formatWikiValue(page.upgrade.cost)} ${page.upgrade.currency}`, points: page.upgrade.points, status: { available: "", planned: "Planned", "coming-soon": "Coming soon" }[page.status] }];
 	}));
 	const currency = getWikiPage("currency", section.id === "void-skills" ? "voidstars" : "marbles")?.icon;
 	const currencyIcon = currency && { src: currency.src, frame: currency.frame ?? { x: 0, y: 0, width: currency.width ?? 0, height: currency.height ?? 0 } };
-	return <WikiShell title={section.title} section={section} wide={Boolean(tree)}>
+	return <WikiShell title={section.title} section={section} hatnote={section.hatnote}>
 		<WikiStructuredData title={section.title} description={section.intro} href={section.href} />
 		<p>{section.intro}</p>
 		{tree && nodes && currencyIcon ? <SkillTreeExplorer tree={tree} nodes={nodes} currencyIcon={currencyIcon} /> : <CatalogTable pages={getWikiPages(section.id)} />}

@@ -42,8 +42,9 @@ export function CrescendoWiki() {
 	const normalUpgrade = getWikiPage("skills", "crescendo");
 	const voidUpgrade = getWikiPage("void-skills", "void-crescendo");
 	const metronome = getWikiPage("achievements", "human-metronome");
-	if (!normalUpgrade || !voidUpgrade || !metronome) throw new Error("Crescendo upgrade or achievement pages are missing from the wiki catalog");
-	return <WikiShell title={data.title} section={getWikiSection("hammers")} contents={contents.map(([id, title]) => ({ id, title }))}>
+	const hammer = getWikiPage("hammers", "crescendo");
+	if (!normalUpgrade || !voidUpgrade || !metronome || !hammer) throw new Error("Crescendo hammer, upgrade or achievement pages are missing from the wiki catalog");
+	return <WikiShell title={data.title} section={getWikiSection("hammers")} contents={contents.map(([id, title]) => ({ id, title }))} hatnote={hammer.hatnote}>
 			<WikiStructuredData title={data.title} description={data.description} href={`${root}/hammers/crescendo`} article />
 			<div className="classic-intro"><Infobox /><div className="classic-lead"><p><strong>Crescendo</strong> is a rhythm <a href={`${root}/hammers`}>hammer</a>. Instead of winding up swings or watching the heat, you click along to a {data.sequence}-note tune with the left and right mouse buttons. The last note lands the big hit.</p><p>Unlock it in the <a href={`${root}/skills/crescendo`}>normal skill tree</a> for <CurrencyAmount amount={data.unlockCost} currency="marbles" />.</p></div><nav className="classic-toc" aria-label="Contents"><strong>Contents</strong><ol>{contents.map(([anchor, title]) => <li key={anchor}><a href={`#${anchor}`}>{title}</a></li>)}</ol></nav></div>
 

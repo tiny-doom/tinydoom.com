@@ -49,10 +49,6 @@ export function getWikiChildSections(id: string) {
 	return catalog.sections.filter((section) => section.parent === id);
 }
 
-export function getWikiSkillTreeSky() {
-	return catalog.skillTreeSky;
-}
-
 export function getWikiTree(id: string) {
 	return Object.hasOwn(catalog.trees, id) ? catalog.trees[id] : undefined;
 }

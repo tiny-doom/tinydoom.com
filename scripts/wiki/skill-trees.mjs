@@ -1,5 +1,4 @@
 import path from "node:path";
-import { createCanvas } from "@napi-rs/canvas";
 import { sceneNodes, slug, value } from "./godot.mjs";
 
 const ICONS = "assets/visual/skill_icons";
@@ -7,8 +6,8 @@ const LAYOUT = "ui/upgrade_tree/layout.tscn";
 const NORMAL = "levels/upgrade_tree.tscn";
 const VOID = "mechanics/upgrade_tree/void_tree_nodes.tscn";
 const CHAIN = "mechanics/upgrade_tree/skill_chain.gd";
-const PADDING = 4;
-const SKY_SCALE = 2;
+const PADDING = 28;
+const VOID_SKY = "#191219";
 
 function vector(text) {
 	return text ? text.slice(text.indexOf("(") + 1, -1).split(",").map(Number) : [0, 0];
@@ -18,6 +17,10 @@ function node(scene, name) {
 	const entry = sceneNodes(scene).find((candidate) => candidate.name === name);
 	if (!entry) throw new Error(`Scene node not found: ${name}`);
 	return entry;
+}
+
+function hex(channels) {
+	return `#${channels.slice(0, 3).map((channel) => Math.round(channel * 255).toString(16).padStart(2, "0")).join("")}`;
 }
 
 function offsets(scene, seed) {
@@ -47,29 +50,22 @@ function chainLinks(from, to, spacing, sagRatio, maxSag) {
 	});
 }
 
-async function voidSky(layout, normal, images, source) {
-	const sheet = await images.copy("assets/visual/skill_tree/sparkles_dark_bg.png");
+async function shinies(layout, normal, source) {
 	const starScript = await source("mechanics/upgrade_tree/void_star.gd");
-	const colors = starScript.match(/enum StarColor \{([^}]+)\}/)[1].split(",").map((entry) => entry.trim());
+	if (starScript.match(/enum StarColor \{([^}]+)\}/)[1].split(",").length < 6) throw new Error("void_star.gd StarColor enum changed");
 	const overrides = new Map(sceneNodes(normal).filter((entry) => entry.parent === "Background/SkyParallax/Shinies").map((entry) => [entry.name, entry.properties]));
 	const stars = sceneNodes(layout).filter((entry) => entry.parent === "Background/SkyParallax/Shinies").map((entry) => ({ ...entry.properties, ...overrides.get(entry.name) }));
-	const xs = stars.map((star) => star.position[0]);
-	const ys = stars.map((star) => star.position[1]);
-	const left = Math.min(...xs) - 24;
-	const top = Math.min(...ys) - 24;
-	const canvas = createCanvas((Math.max(...xs) + 24 - left) * SKY_SCALE, (Math.max(...ys) + 24 - top) * SKY_SCALE);
-	const context = canvas.getContext("2d");
-	context.imageSmoothingEnabled = false;
-	const image = await images.load(sheet);
-	for (const star of stars) {
-		const color = Number(star.star_color ?? 0);
-		const small = Number(star.variant ?? 2) === 1;
-		const [sx, sy, size] = small ? [3 * color, 6, 3] : [6 * color, 0, 6];
-		context.globalAlpha = star.modulate?.[3] ?? 1;
-		context.drawImage(image, sx, sy, size, size, Math.round(star.position[0] - left - size / 2) * SKY_SCALE, Math.round(star.position[1] - top - size / 2) * SKY_SCALE, size * SKY_SCALE, size * SKY_SCALE);
-	}
-	if (colors.length < 6) throw new Error("void_star.gd StarColor enum changed");
-	return canvas;
+	const left = Math.min(...stars.map((star) => star.position[0])) - 24;
+	const top = Math.min(...stars.map((star) => star.position[1])) - 24;
+	return {
+		width: Math.max(...stars.map((star) => star.position[0])) + 24 - left,
+		height: Math.max(...stars.map((star) => star.position[1])) + 24 - top,
+		stars: stars.map((star) => {
+			const color = Number(star.star_color ?? 0);
+			const [sx, sy, size] = Number(star.variant ?? 2) === 1 ? [3 * color, 6, 3] : [6 * color, 0, 6];
+			return [star.position[0] - left, star.position[1] - top, sx, sy, size, Math.round((star.modulate?.[3] ?? 1) * 100) / 100];
+		}),
+	};
 }
 
 export async function buildSkillTrees({ source, images, pages }) {
@@ -88,6 +84,7 @@ export async function buildSkillTrees({ source, images, pages }) {
 	const voidOrigin = node(normal, "VoidTree").properties.position;
 	const slabNode = node(layout, "BgNormal");
 	const slabTexture = layout.match(new RegExp(`\\[ext_resource type="Texture2D"[^\\n]*path="res://([^"]+)"[^\\n]*id="${slabNode.properties.texture.match(/"([^"]+)"/)[1]}"`))[1];
+	const sky = hex(value(layout.slice(layout.indexOf('[sub_resource type="Gradient" id="Gradient_dv3an"]')), "colors"));
 	const chain = await images.copy("assets/visual/skill_tree/chain.png");
 	const spacing = value(chainScript, "link_spacing");
 	const sagRatio = value(chainScript, "sag_ratio");
@@ -99,8 +96,8 @@ export async function buildSkillTrees({ source, images, pages }) {
 		const file = `mechanics/upgrade_tree/upgrade_node_${size}.tscn`;
 		defaults[`res://${file}`] = { icon_size: size, ...node(await source(file), "UpgradeNode").properties };
 	}
-	const skyColor = value(layout.slice(layout.indexOf('[sub_resource type="Gradient" id="Gradient_dv3an"]')), "colors").slice(0, 3).map((channel) => Math.round(channel * 255).toString(16).padStart(2, "0")).join("");
-	const sky = { color: `#${skyColor}`, ...(await images.composite("skill-tree-sky.png", await voidSky(layout, normal, images, source), [await images.copy("assets/visual/skill_tree/sparkles_dark_bg.png")])) };
+	const starSheet = await images.copy("assets/visual/skill_tree/sparkles_dark_bg.png");
+	const pattern = await shinies(layout, normal, source);
 	const trees = {};
 	for (const [section, file, seed] of [["skills", NORMAL, { "": [0, 0], UpgradeNodes: origin }], ["void-skills", VOID, { __root__: [origin[0] + voidOrigin[0], origin[1] + voidOrigin[1]], "": [origin[0] + voidOrigin[0], origin[1] + voidOrigin[1]] }]]) {
 		const scene = await source(file);
@@ -141,10 +138,26 @@ export async function buildSkillTrees({ source, images, pages }) {
 		const ys = [...nodes.flatMap((entry) => [entry.position[1] - 32, entry.position[1] + 32]), ...(slabRect ? [slabRect[1], slabRect[1] + slabRect[3]] : [])];
 		const left = Math.floor(Math.min(...xs)) - PADDING;
 		const top = Math.floor(Math.min(...ys)) - PADDING;
+		const scatter = (rect) => {
+			const items = [];
+			for (let tileX = left; tileX < Math.max(...xs) + PADDING; tileX += pattern.width) {
+				for (let tileY = top; tileY < Math.max(...ys) + PADDING; tileY += pattern.height) {
+					for (const [x, y, ...sprite] of pattern.stars) {
+						const worldX = tileX + x;
+						const worldY = tileY + y;
+						if (worldX > rect[0] - 4 && worldX < rect[0] + rect[2] + 4 && worldY > rect[1] - 4 && worldY < rect[1] + rect[3] + 4) continue;
+						items.push([Math.round(worldX - left), Math.round(worldY - top), ...sprite]);
+					}
+				}
+			}
+			return items;
+		};
 		const shift = ([x, y]) => [Math.round((x - left) * 10) / 10, Math.round((y - top) * 10) / 10];
 		trees[section] = {
 			width: Math.ceil(Math.max(...xs)) + PADDING - left,
 			height: Math.ceil(Math.max(...ys)) + PADDING - top,
+			sky: section === "skills" ? sky : VOID_SKY,
+			stars: section === "skills" ? { src: starSheet.src, items: scatter(slabRect) } : null,
 			slab: slab && { src: slab.src, x: slabRect[0] - left, y: slabRect[1] - top, width: slab.width, height: slab.height },
 			chain: { src: chain.src, ring, bar },
 			nodes: nodes.map((entry) => ({ ...entry, position: shift(entry.position) })),
@@ -152,5 +165,5 @@ export async function buildSkillTrees({ source, images, pages }) {
 			sources: [LAYOUT, NORMAL, VOID, CHAIN].map((entry) => ({ file: path.posix.normalize(entry) })),
 		};
 	}
-	return { sky: { src: sky.src, color: sky.color, width: sky.width, height: sky.height }, trees };
+	return trees;
 }

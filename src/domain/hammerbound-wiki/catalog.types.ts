@@ -33,6 +33,12 @@ export interface WikiTable {
 	sources: WikiSource[];
 }
 
+export interface WikiHatnote {
+	title: string;
+	kind: string;
+	others: { title: string; href: string; kind: string }[];
+}
+
 export interface WikiTooltip {
 	title: string;
 	href: string;
@@ -52,6 +58,7 @@ export interface WikiPage extends WikiTooltip {
 	guide?: { title: string; paragraphs: string[]; sources: WikiSource[] }[];
 	metalInteractions?: Record<string, string>;
 	tile?: WikiAsset;
+	hatnote?: WikiHatnote;
 	gallery?: { title: string; items: { title: string; caption: string; icon: WikiAsset }[] };
 	hammer?: {
 		flavour: string;
@@ -83,11 +90,14 @@ export interface WikiSection {
 	icon: WikiAsset | null;
 	parent?: string;
 	tables: WikiTable[];
+	hatnote?: WikiHatnote;
 }
 
 export interface WikiTree {
 	width: number;
 	height: number;
+	sky: string;
+	stars: { src: string; items: number[][] } | null;
 	slab: { src: string; x: number; y: number; width: number; height: number } | null;
 	chain: { src: string; ring: number[]; bar: number[] };
 	nodes: { id: string; position: number[]; size: string; layers: { src: string; width: number; height: number }[] }[];
@@ -98,7 +108,6 @@ export interface WikiTree {
 export interface WikiCatalog {
 	version: number;
 	sourceRevision: string;
-	skillTreeSky: { src: string; color: string; width: number; height: number };
 	trees: Record<string, WikiTree>;
 	homeIcon: WikiAsset | null;
 	sections: WikiSection[];

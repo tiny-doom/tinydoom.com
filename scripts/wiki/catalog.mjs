@@ -10,8 +10,8 @@ const SKILL_ICONS = "assets/visual/skill_icons";
 const SECTIONS = [
 	["hammers", "Hammers", `${SKILL_ICONS}/normal/small/hammer/hammer_steel.png`, "Every hammer plays differently. You start with Pennyroyal and unlock the rest in the skill trees."],
 	["metals", "Sword metals", `${SKILL_ICONS}/normal/small/ingots/ingots_gold.png`, "Every sword is made of a metal. Fix it by hammering its bump flat; hitting anywhere else damages the blade. Pricier metals pay more, and most have a trick of their own."],
-	["skills", "Normal skill tree", `${SKILL_ICONS}/normal/small/earnings/coin_gold.png`, "Spend marbles here between runs to unlock hammers, metals, cooksmithing and more. Drag or scroll to look around, and click a skill to read about it."],
-	["void-skills", "Void skill tree", `${SKILL_ICONS}/void/small/epilogue/spiral.png`, "Spend Voidstars from prestige here. These upgrades stay with you for good. Drag or scroll to look around, and click a skill to read about it."],
+	["skills", "Normal skill tree", `${SKILL_ICONS}/normal/small/earnings/coin_gold.png`, "Spend marbles here between runs to unlock hammers, metals, cooksmithing and more. Drag to look around, and click a skill to read about it."],
+	["void-skills", "Void skill tree", `${SKILL_ICONS}/void/small/epilogue/spiral.png`, "Spend Voidstars from prestige here. These upgrades stay with you for good. Drag to look around, and click a skill to read about it."],
 	["cooksmithing", "Cooksmithing", `${SKILL_ICONS}/normal/small/cooksmithing/chef_hat.png`, "Sometimes a customer wants food instead of a sword, and sometimes something lands on your anvil just to be smashed. Every dish is its own little game."],
 	["smashing", "Blacksmashing", `${SKILL_ICONS}/normal/small/blacksmashing/broken_glass.png`, "Smash things on the anvil for extra marbles.", "cooksmithing"],
 	["streak-and-stamina", "Streak & stamina", `${SKILL_ICONS}/normal/small/furnace/flame_small.png`, "Your streak raises your pay. Stamina limits how often you can swing."],
@@ -71,6 +71,18 @@ function marbleAmount(amount) {
 
 function enumNames(text, name) {
 	return text.match(new RegExp(`enum ${name} \\{([^}]+)\\}`))[1].split(",").map((entry) => entry.trim()).filter(Boolean);
+}
+
+function addHatnotes(pages, sections) {
+	const kinds = { hammers: "hammer", metals: "sword metal", skills: "skill", "void-skills": "void skill", cooksmithing: "dish", smashing: "smashable", "streak-and-stamina": "mechanic", currency: "currency", achievements: "achievement" };
+	const name = (title) => title.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z\d]+/g, " ").trim();
+	const entries = [...pages.map((page) => ({ target: page, title: page.title, href: page.href, kind: kinds[page.section] })), ...sections.map((section) => ({ target: section, title: section.title, href: section.href, kind: "section" }))];
+	const groups = Map.groupBy(entries, (entry) => name(entry.title));
+	for (const group of groups.values()) {
+		if (group.length < 2) continue;
+		if (new Set(group.map((entry) => entry.kind)).size < group.length) throw new Error(`Wiki pages share a name and a kind: ${group.map((entry) => entry.href).join(", ")}`);
+		for (const entry of group) entry.target.hatnote = { title: entry.title, kind: entry.kind, others: group.filter((other) => other !== entry).map(({ title, href, kind }) => ({ title, href, kind })) };
+	}
 }
 
 export async function generateCatalog({ source, images, revision, crescendo }) {
@@ -414,6 +426,7 @@ export async function generateCatalog({ source, images, revision, crescendo }) {
 	await addPlayerGuides(pages, source);
 	await addHammerPages(pages, source);
 	addPlayerFacts(pages);
-	const { sky: skillTreeSky, trees } = await buildSkillTrees({ source, images, pages });
-	return { version: 1, sourceRevision: revision, skillTreeSky, trees, homeIcon: await images.copy("assets/visual/branding/hammerbound_icon/32.png"), sections, pages };
+	addHatnotes(pages, sections);
+	const trees = await buildSkillTrees({ source, images, pages });
+	return { version: 1, sourceRevision: revision, trees, homeIcon: await images.copy("assets/visual/branding/hammerbound_icon/32.png"), sections, pages };
 }

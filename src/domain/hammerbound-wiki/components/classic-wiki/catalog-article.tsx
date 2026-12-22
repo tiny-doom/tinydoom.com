@@ -28,7 +28,7 @@ export function CatalogArticle({ page }: { page: WikiPage }) {
 		...page.tables.map((table, index) => ({ id: `table-${index + 1}`, title: table.title })),
 		...(page.upgrade?.amplifiedDescription ? [{ id: "amplified", title: "Amplified" }] : []),
 	];
-	return <WikiShell title={page.title} section={section} contents={contents}>
+	return <WikiShell title={page.title} section={section} contents={contents} hatnote={page.hatnote}>
 		<WikiStructuredData title={page.title} description={wikiPageDescription(page)} href={page.href} article />
 		<div className="classic-intro">
 			<aside className="classic-infobox game-card" aria-label={`${page.title} information`}><h2>{page.title}</h2>{page.icon && <div className="classic-catalog-image"><FittedSprite asset={page.tile ?? page.icon} box={112} maxScale={4} /></div>}<h3>Information</h3><dl><div><dt>Category</dt><dd><a href={section?.href}>{section?.title}</a></dd></div>{page.status !== "available" && <div><dt>Status</dt><dd>{page.status === "planned" ? "Planned" : "Coming soon"}</dd></div>}{page.upgrade && <div><dt>Cost</dt><dd><CurrencyAmount amount={page.upgrade.cost} currency={page.upgrade.currency} /></dd></div>}{page.upgrade && page.upgrade.points > 1 && <div><dt>Levels</dt><dd>{page.upgrade.points}</dd></div>}{page.facts.map((fact) => <div key={fact.label}><dt>{fact.label}</dt><dd><WikiFactValue fact={fact} /></dd></div>)}</dl></aside>
