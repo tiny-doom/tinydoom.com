@@ -7900,7 +7900,7 @@
       "slug": "pennyroyal",
       "href": "/wiki/hammerbound/hammers/pennyroyal",
       "title": "Pennyroyal",
-      "summary": "Your trusty companion.",
+      "summary": "A charge-and-release hammer with a forgiving heat window and a stamina bar.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/hammer_copper.png",
@@ -8011,6 +8011,20 @@
           "file": "docs/hammers.md",
           "symbol": "Pennyroyal"
         }
+      ],
+      "guide": [
+        {
+          "title": "Playing Pennyroyal",
+          "paragraphs": [
+            "Aim at the raised bump, hold left click to charge and release to strike. Keep the sword inside Pennyroyal’s good-heat range. Right click works the bellows.",
+            "Small taps cost no stamina and do no repair damage. They can chip Steel armor; charge a swing once the bump is exposed. Pennyroyal’s amplified version widens the good-heat range."
+          ],
+          "sources": [
+            {
+              "file": "docs/hammers.md"
+            }
+          ]
+        }
       ]
     },
     {
@@ -8019,7 +8033,7 @@
       "slug": "crescendo",
       "href": "/wiki/hammerbound/hammers/crescendo",
       "title": "Crescendo",
-      "summary": "Every fourth hit sings.",
+      "summary": "A rhythm hammer. Match the note’s mouse button and play on the beat to finish each sequence.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/hammer_steel.png",
@@ -8159,6 +8173,20 @@
           "file": "docs/hammers.md",
           "symbol": "Crescendo"
         }
+      ],
+      "guide": [
+        {
+          "title": "Playing Crescendo",
+          "paragraphs": [
+            "Blue notes use left click; red notes use right click. Aim at the raised bump and follow the sheet from left to right. Crescendo uses neither stamina nor heat.",
+            "A wrong button or off-beat click scatters the sequence. Missing the bump can damage the blade; a timing mistake that still hits the bump spares it. Keep alternating targets on Mithril."
+          ],
+          "sources": [
+            {
+              "file": "docs/hammers.md"
+            }
+          ]
+        }
       ]
     },
     {
@@ -8167,7 +8195,7 @@
       "slug": "wildfire",
       "href": "/wiki/hammerbound/hammers/wildfire",
       "title": "Wildfire",
-      "summary": "Keep it hot, but don't melt it!",
+      "summary": "A heat-driven hammer that deals more damage near meltdown. Use the bellows to cool the blade.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/hammer_mithril.png",
@@ -8315,6 +8343,20 @@
           "file": "docs/hammers.md",
           "symbol": "Wildfire"
         }
+      ],
+      "guide": [
+        {
+          "title": "Playing Wildfire",
+          "paragraphs": [
+            "Wildfire replaces stamina with a heat meter. Strikes add heat, the blade heats up between swings, and the bellows cool it. Heat does not fall on its own.",
+            "The upper safe zone gives the strongest hits. Reaching the meltdown zone melts the equipment and ends the run. Cool before the next strike would push the meter over the edge."
+          ],
+          "sources": [
+            {
+              "file": "docs/hammers.md"
+            }
+          ]
+        }
       ]
     },
     {
@@ -8323,7 +8365,7 @@
       "slug": "hex",
       "href": "/wiki/hammerbound/hammers/hex",
       "title": "Hex",
-      "summary": "Build magic, then spend it in one big blow.",
+      "summary": "An elemental hammer. Collect matching fire or magic, then hold right click to cast a sword-repairing spell.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/hammer_nightsilver.png",
@@ -8450,6 +8492,20 @@
           "file": "docs/hammers.md",
           "symbol": "Hex"
         }
+      ],
+      "guide": [
+        {
+          "title": "Playing Hex",
+          "paragraphs": [
+            "Tap the bump while the cursor crosses an element. Matching elements build a stack. A different element clears the stack without adding itself; a blank zone leaves it alone. Armor chips preserve the stack.",
+            "Hold right click once enough fire or magic is stored. A completed cast repairs the whole sword, including its armor or linked bumps. Releasing early preserves the charges. Collecting a second frost shatters the sword; overloading fire or magic ends the run."
+          ],
+          "sources": [
+            {
+              "file": "docs/hammers.md"
+            }
+          ]
+        }
       ]
     },
     {
@@ -8458,7 +8514,7 @@
       "slug": "coup-de-grace",
       "href": "/wiki/hammerbound/hammers/coup-de-grace",
       "title": "Coup de Grâce",
-      "summary": "Unlocks the glass-cannon hammer.",
+      "summary": "A glass-cannon hammer with stronger hits. Any failed strike ends the run.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/hammer_kingsbane.png",
@@ -8534,6 +8590,20 @@
           "file": "docs/hammers.md",
           "symbol": "Coup de Grâce"
         }
+      ],
+      "guide": [
+        {
+          "title": "Playing Coup de Grâce",
+          "paragraphs": [
+            "Charge and release as with Pennyroyal. Aim at the bump and keep the blade at the right heat. Coup de Grâce uses the normal stamina bar.",
+            "Every good strike gets a damage bonus, but a failed strike breaks the hammer and ends the run. Forgiveness upgrades do not prevent this."
+          ],
+          "sources": [
+            {
+              "file": "docs/hammers.md"
+            }
+          ]
+        }
       ]
     },
     {
@@ -8542,7 +8612,7 @@
       "slug": "singularity",
       "href": "/wiki/hammerbound/hammers/singularity",
       "title": "Singularity",
-      "summary": "Unlocks the Singularity hammer: charge meter, 2× to 100× combo ladder.",
+      "summary": "A charge-timing hammer. Release in the purple window to build a separate payout combo.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/hammer_void.png",
@@ -8733,6 +8803,20 @@
           "file": "docs/hammers.md",
           "symbol": "Singularity"
         }
+      ],
+      "guide": [
+        {
+          "title": "Playing Singularity",
+          "paragraphs": [
+            "Hold left click to fill the meter and release inside the purple window. Singularity uses no stamina. Releasing below the window fumbles the swing; overcharging shatters the blade.",
+            "Consecutive purple hits climb the combo ladder. Each tier raises the payout and narrows the purple window; a red release resets the combo. Charge time stays constant."
+          ],
+          "sources": [
+            {
+              "file": "docs/hammers.md"
+            }
+          ]
+        }
       ]
     },
     {
@@ -8741,7 +8825,7 @@
       "slug": "copper",
       "href": "/wiki/hammerbound/metals/copper",
       "title": "Copper",
-      "summary": "Vanilla, no twist, the reference.",
+      "summary": "The starting sword metal. Repair its single stationary bump.",
       "status": "available",
       "icon": null,
       "facts": [
@@ -8777,6 +8861,19 @@
           "file": "docs/metals.md",
           "symbol": "Copper"
         }
+      ],
+      "guide": [
+        {
+          "title": "Mechanics",
+          "paragraphs": [
+            "Copper has no extra bump mechanic. Aim at the raised section and follow the rules of your chosen hammer."
+          ],
+          "sources": [
+            {
+              "file": "docs/metals.md"
+            }
+          ]
+        }
       ]
     },
     {
@@ -8785,7 +8882,7 @@
       "slug": "steel",
       "href": "/wiki/hammerbound/metals/steel",
       "title": "Steel",
-      "summary": "Armored, armor takes setup hits to crack before the real bump is exposed.",
+      "summary": "An armored sword metal. Chip away the armor before repairing the bump.",
       "status": "available",
       "icon": null,
       "facts": [
@@ -8831,6 +8928,19 @@
           "file": "docs/metals.md",
           "symbol": "Steel"
         }
+      ],
+      "guide": [
+        {
+          "title": "Mechanics",
+          "paragraphs": [
+            "Every legal armor hit removes a chip regardless of charge. Armor chips do no repair damage. Crescendo still needs the correct beat and mouse button; heat-gated hammers can chip at any heat. Once the armor breaks, repair the exposed bump normally."
+          ],
+          "sources": [
+            {
+              "file": "docs/metals.md"
+            }
+          ]
+        }
       ]
     },
     {
@@ -8839,7 +8949,7 @@
       "slug": "gold",
       "href": "/wiki/hammerbound/metals/gold",
       "title": "Gold",
-      "summary": "Spring-back",
+      "summary": "A springy sword metal. A finished bump can spring back to full height.",
       "status": "available",
       "icon": null,
       "facts": [
@@ -8899,6 +9009,19 @@
           "file": "docs/metals.md",
           "symbol": "Gold"
         }
+      ],
+      "guide": [
+        {
+          "title": "Mechanics",
+          "paragraphs": [
+            "After a finishing hit, the bump may pause and spring back up. Wait for the animation, then repair it again. Each spring-back lowers the chance of another one. Extra clicks during the animation do not skip it."
+          ],
+          "sources": [
+            {
+              "file": "docs/metals.md"
+            }
+          ]
+        }
       ]
     },
     {
@@ -8907,7 +9030,7 @@
       "slug": "mithril",
       "href": "/wiki/hammerbound/metals/mithril",
       "title": "Mithril",
-      "summary": "Seesaw, two linked bumps; hitting one raises the other.",
+      "summary": "A sword metal with linked seesaw bumps. Lowering one raises the other.",
       "status": "available",
       "icon": null,
       "facts": [
@@ -8963,6 +9086,19 @@
           "file": "docs/metals.md",
           "symbol": "Mithril"
         }
+      ],
+      "guide": [
+        {
+          "title": "Mechanics",
+          "paragraphs": [
+            "Alternate between the raised bumps. Repeatedly hitting the same side raises its partner without finishing the sword. A finishing hit clears both when the partner is low enough. Hex’s repair spells finish the whole sword."
+          ],
+          "sources": [
+            {
+              "file": "docs/metals.md"
+            }
+          ]
+        }
       ]
     },
     {
@@ -8971,7 +9107,7 @@
       "slug": "kingsbane",
       "href": "/wiki/hammerbound/metals/kingsbane",
       "title": "Kingsbane",
-      "summary": "Kingsbane",
+      "summary": "A planned void-tier sword metal.",
       "status": "planned",
       "icon": null,
       "facts": [
@@ -9007,6 +9143,19 @@
           "file": "docs/metals.md",
           "symbol": "Kingsbane"
         }
+      ],
+      "guide": [
+        {
+          "title": "Mechanics",
+          "paragraphs": [
+            "Kingsbane’s distinct bump mechanic has not been finalized. Its base HP and value are listed below."
+          ],
+          "sources": [
+            {
+              "file": "docs/metals.md"
+            }
+          ]
+        }
       ]
     },
     {
@@ -9015,7 +9164,7 @@
       "slug": "nightsilver",
       "href": "/wiki/hammerbound/metals/nightsilver",
       "title": "Nightsilver",
-      "summary": "Nightsilver",
+      "summary": "A planned void-tier sword metal with a moving bump.",
       "status": "planned",
       "icon": null,
       "facts": [
@@ -9051,6 +9200,19 @@
           "file": "docs/metals.md",
           "symbol": "Nightsilver"
         }
+      ],
+      "guide": [
+        {
+          "title": "Mechanics",
+          "paragraphs": [
+            "The planned bump ducks into the blade and reappears at another position with its remaining HP. This mechanic is not yet available."
+          ],
+          "sources": [
+            {
+              "file": "docs/metals.md"
+            }
+          ]
+        }
       ]
     },
     {
@@ -9059,7 +9221,7 @@
       "slug": "voidstone",
       "href": "/wiki/hammerbound/metals/voidstone",
       "title": "Voidstone",
-      "summary": "Voidstone",
+      "summary": "A planned void-tier sword metal with a sequence of bumps.",
       "status": "planned",
       "icon": null,
       "facts": [
@@ -9095,6 +9257,19 @@
           "file": "docs/metals.md",
           "symbol": "Voidstone"
         }
+      ],
+      "guide": [
+        {
+          "title": "Mechanics",
+          "paragraphs": [
+            "The planned bumps appear one at a time in different positions. Each finished bump reveals the next until the sword is repaired. This mechanic is not yet available."
+          ],
+          "sources": [
+            {
+              "file": "docs/metals.md"
+            }
+          ]
+        }
       ]
     },
     {
@@ -9103,7 +9278,7 @@
       "slug": "shapes",
       "href": "/wiki/hammerbound/swords/shapes",
       "title": "Sword shapes",
-      "summary": "",
+      "summary": "Sword shapes change the blade’s outline. The sword metal and your hammer determine its repair rules.",
       "status": "available",
       "icon": null,
       "facts": [
@@ -9158,6 +9333,19 @@
           "file": "mechanics/forge/sword/sword.gd",
           "symbol": "Shape"
         }
+      ],
+      "guide": [
+        {
+          "title": "Mechanics",
+          "paragraphs": [
+            "The available shapes are listed below. Aim at the raised bump rather than the flat blade, hilt or point."
+          ],
+          "sources": [
+            {
+              "file": "mechanics/forge/sword/sword.gd"
+            }
+          ]
+        }
       ]
     },
     {
@@ -9166,7 +9354,7 @@
       "slug": "repair",
       "href": "/wiki/hammerbound/swords/repair",
       "title": "Sword repair",
-      "summary": "",
+      "summary": "Flatten the sword’s raised bump without breaking the blade.",
       "status": "available",
       "icon": null,
       "facts": [
@@ -9216,6 +9404,19 @@
         {
           "file": "mechanics/forge/sword/sword.gd"
         }
+      ],
+      "guide": [
+        {
+          "title": "Mechanics",
+          "paragraphs": [
+            "Aim at the bump and follow your hammer’s timing, heat or charge rules. Hitting another part of the sword causes structural damage. Forgiveness upgrades can absorb mistakes, except when a hammer explicitly ignores them."
+          ],
+          "sources": [
+            {
+              "file": "mechanics/forge/sword/sword.gd"
+            }
+          ]
+        }
       ]
     },
     {
@@ -9224,7 +9425,7 @@
       "slug": "steak",
       "href": "/wiki/hammerbound/cooking/steak",
       "title": "Steak",
-      "summary": "FLIP · HOLD TO SERVE",
+      "summary": "Cook both sides evenly, toss the steak to flip it and hold right click to serve.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/game/forge/food/steak.png",
@@ -9239,7 +9440,13 @@
           "message": "feat(cooking): serve steak orders from a pan you toss and catch\nRefs #14",
           "order": 39
         },
-        "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+        "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 71,
+          "height": 24
+        }
       },
       "facts": [
         {
@@ -9333,15 +9540,25 @@
               "symbol": "perfect_gap"
             }
           ]
+        },
+        {
+          "label": "Seconds To Done",
+          "value": 3,
+          "sources": [
+            {
+              "file": "mechanics/forge/cooking/food_order.gd",
+              "symbol": "seconds_to_done"
+            }
+          ]
         }
       ],
       "tables": [
         {
           "title": "Doneness",
           "columns": [
-            "At",
-            "Names",
-            "Pay"
+            "Doneness",
+            "Verdicts",
+            "Payout multiplier"
           ],
           "rows": [
             [
@@ -9386,6 +9603,7 @@
               1
             ],
             [
+              1.35,
               [
                 "LUMP OF COAL",
                 "CHARCOAL",
@@ -9419,6 +9637,22 @@
         },
         {
           "file": "mechanics/forge/cooking/food_order.gd"
+        },
+        {
+          "file": "docs/cooking.md"
+        }
+      ],
+      "guide": [
+        {
+          "title": "Playing Steak",
+          "paragraphs": [
+            "Hold left click to lift the pan, then release to toss. Move the pan under the falling steak to catch it. Holding too long slides the steak off the pan. Serve while it lies flat; the payout depends on doneness and how evenly the sides are cooked."
+          ],
+          "sources": [
+            {
+              "file": "docs/cooking.md"
+            }
+          ]
         }
       ]
     },
@@ -9428,7 +9662,7 @@
       "slug": "pancake",
       "href": "/wiki/hammerbound/cooking/pancake",
       "title": "Pancake",
-      "summary": "FLIP · HOLD TO SERVE",
+      "summary": "Flip and catch the pancake, watching its raised edge for the cooking window.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/game/forge/food/pancake.png",
@@ -9443,7 +9677,13 @@
           "message": "feat(cooking): add banana, egg, pancake and waffle orders\nRefs #14",
           "order": 32
         },
-        "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+        "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
+        "frame": {
+          "x": 0,
+          "y": 32,
+          "width": 44,
+          "height": 16
+        }
       },
       "facts": [
         {
@@ -9497,15 +9737,65 @@
               "symbol": "seconds_to_done"
             }
           ]
+        },
+        {
+          "label": "Charge Time",
+          "value": 1,
+          "sources": [
+            {
+              "file": "mechanics/forge/cooking/steak.gd",
+              "symbol": "charge_time"
+            }
+          ]
+        },
+        {
+          "label": "Flip Charge",
+          "value": 0.6,
+          "sources": [
+            {
+              "file": "mechanics/forge/cooking/steak.gd",
+              "symbol": "flip_charge"
+            }
+          ]
+        },
+        {
+          "label": "Serve Hold",
+          "value": 0.5,
+          "sources": [
+            {
+              "file": "mechanics/forge/cooking/steak.gd",
+              "symbol": "serve_hold"
+            }
+          ]
+        },
+        {
+          "label": "Even Tolerance",
+          "value": 0.5,
+          "sources": [
+            {
+              "file": "mechanics/forge/cooking/steak.gd",
+              "symbol": "even_tolerance"
+            }
+          ]
+        },
+        {
+          "label": "Perfect Gap",
+          "value": 0.12,
+          "sources": [
+            {
+              "file": "mechanics/forge/cooking/steak.gd",
+              "symbol": "perfect_gap"
+            }
+          ]
         }
       ],
       "tables": [
         {
           "title": "Doneness",
           "columns": [
-            "At",
-            "Names",
-            "Pay"
+            "Doneness",
+            "Verdicts",
+            "Payout multiplier"
           ],
           "rows": [
             [
@@ -9549,6 +9839,7 @@
               1
             ],
             [
+              1.35,
               [
                 "CHARCOAL",
                 "FRISBEE",
@@ -9581,6 +9872,22 @@
         },
         {
           "file": "mechanics/forge/cooking/food_order.gd"
+        },
+        {
+          "file": "docs/cooking.md"
+        }
+      ],
+      "guide": [
+        {
+          "title": "Playing Pancake",
+          "paragraphs": [
+            "The controls match Steak. Hold and release left click to toss, catch it with the pan, and hold right click to serve while it lies flat. The edge lifts when the side on the pan is ready. Both sides affect the verdict."
+          ],
+          "sources": [
+            {
+              "file": "docs/cooking.md"
+            }
+          ]
         }
       ]
     },
@@ -9590,7 +9897,7 @@
       "slug": "banana",
       "href": "/wiki/hammerbound/cooking/banana",
       "title": "Banana",
-      "summary": "TAP, don't smash",
+      "summary": "Straighten the banana with light taps. Charged swings squash it.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/game/forge/food/banana.png",
@@ -9605,7 +9912,13 @@
           "message": "feat(cooking): add banana, egg, pancake and waffle orders\nRefs #14",
           "order": 32
         },
-        "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+        "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 73,
+          "height": 32
+        }
       },
       "facts": [
         {
@@ -9697,6 +10010,22 @@
         },
         {
           "file": "mechanics/forge/cooking/food_order.gd"
+        },
+        {
+          "file": "docs/cooking.md"
+        }
+      ],
+      "guide": [
+        {
+          "title": "Playing Banana",
+          "paragraphs": [
+            "Aim at the banana and tap. Each hit straightens it and knocks it along the anvil, usually away from the hammer. Follow it without pushing it off an edge. A fully straightened banana is always perfect."
+          ],
+          "sources": [
+            {
+              "file": "docs/cooking.md"
+            }
+          ]
         }
       ]
     },
@@ -9706,7 +10035,7 @@
       "slug": "wine",
       "href": "/wiki/hammerbound/cooking/wine",
       "title": "Wine",
-      "summary": "POUR to the line",
+      "summary": "Fill the goblet to its marked line in a single pour.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/game/forge/food/goblet.png",
@@ -9721,7 +10050,13 @@
           "message": "chore(cooking): redraw the wine goblet and jug placeholders as drawn neon art\nRefs #14",
           "order": 12
         },
-        "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+        "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 40,
+          "height": 52
+        }
       },
       "facts": [
         {
@@ -9813,6 +10148,22 @@
         },
         {
           "file": "mechanics/forge/cooking/food_order.gd"
+        },
+        {
+          "file": "docs/cooking.md"
+        }
+      ],
+      "guide": [
+        {
+          "title": "Playing Wine",
+          "paragraphs": [
+            "Hold left click to pour and release to stop. Aim the jug’s stream into the goblet. The order is judged after the liquid settles, so the moving surface can look higher than the final fill. Overflow spoils the order."
+          ],
+          "sources": [
+            {
+              "file": "docs/cooking.md"
+            }
+          ]
         }
       ]
     },
@@ -9822,9 +10173,29 @@
       "slug": "popcorn",
       "href": "/wiki/hammerbound/cooking/popcorn",
       "title": "Popcorn",
-      "summary": "Catch them with the mouse",
+      "summary": "Move the crucible under the falling popcorn to catch it.",
       "status": "available",
-      "icon": null,
+      "icon": {
+        "src": "/wiki/hammerbound/assets/game/forge/food/popcorn.png",
+        "source": "assets/visual/forge/food/popcorn.png",
+        "width": 48,
+        "height": 12,
+        "sha256": "3fa8174728746cb253936c2a2a7ac17aeab9ed527f2adad16048e727370dc0be",
+        "provenance": "game-original",
+        "commit": {
+          "revision": "27a79176ef6d8db0fbebaa7804d2f857489030cb",
+          "author": "Lemonsaurus",
+          "message": "chore(cooking): redraw the popcorn kernel placeholders as drawn neon art\nRefs #14",
+          "order": 13
+        },
+        "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 12,
+          "height": 12
+        }
+      },
       "facts": [
         {
           "label": "Tool",
@@ -9918,6 +10289,22 @@
         },
         {
           "file": "mechanics/forge/cooking/food_order.gd"
+        },
+        {
+          "file": "docs/cooking.md"
+        }
+      ],
+      "guide": [
+        {
+          "title": "Playing Popcorn",
+          "paragraphs": [
+            "Kernels pop faster as the order continues. Follow each falling kernel with the crucible. The order ends after the final kernel lands; the share caught determines the payout. Catching none spoils it."
+          ],
+          "sources": [
+            {
+              "file": "docs/cooking.md"
+            }
+          ]
         }
       ]
     },
@@ -9927,7 +10314,7 @@
       "slug": "roast",
       "href": "/wiki/hammerbound/cooking/roast",
       "title": "Roast",
-      "summary": "Shake the mouse back and forth",
+      "summary": "Shake the salt box to season the roast before time runs out.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/game/forge/food/roast.png",
@@ -9942,7 +10329,13 @@
           "message": "chore(cooking): redraw the roast placeholder as a tied joint with a bone\nRefs #14",
           "order": 15
         },
-        "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+        "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 56,
+          "height": 26
+        }
       },
       "facts": [
         {
@@ -10034,6 +10427,22 @@
         },
         {
           "file": "mechanics/forge/cooking/food_order.gd"
+        },
+        {
+          "file": "docs/cooking.md"
+        }
+      ],
+      "guide": [
+        {
+          "title": "Playing Roast",
+          "paragraphs": [
+            "Reverse the hand’s direction quickly to shake out a pinch. Enough pinches before the deadline gives a perfect order. If time expires, the payout depends on how much seasoning landed; none spoils the order."
+          ],
+          "sources": [
+            {
+              "file": "docs/cooking.md"
+            }
+          ]
         }
       ]
     },
@@ -10043,7 +10452,7 @@
       "slug": "piggy-bank",
       "href": "/wiki/hammerbound/smashing/piggy-bank",
       "title": "Piggy Bank",
-      "summary": "",
+      "summary": "A loot-filled piggy bank that bursts into marbles when broken.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/game/smashables/piggy_bank.png",
@@ -10058,7 +10467,13 @@
           "message": "fix(smashables): use Lara's revised piggy bank, cracked when it flinches\nRefs #156",
           "order": 1
         },
-        "reason": "Lara's per-file replacement is newer than the AI-art evidence."
+        "reason": "Lara's per-file replacement is newer than the AI-art evidence.",
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 48,
+          "height": 48
+        }
       },
       "facts": [
         {
@@ -10135,6 +10550,23 @@
         {
           "file": "mechanics/forge/smashables/smashable.gd",
           "symbol": "OBJECTS"
+        },
+        {
+          "file": "docs/blacksmashing.md"
+        }
+      ],
+      "guide": [
+        {
+          "title": "Mechanics",
+          "paragraphs": [
+            "Aim at the object and strike. Every hit knocks it along the anvil; pump the bellows from the side to push it back toward the middle. An object that falls off the edge is lost. Its weight changes how far hits and gusts move it.",
+            "The payout scales with the value of your best unlocked sword metal, the object’s payout scale and your upgrades. Loot-filled objects also release a visible shower of marbles."
+          ],
+          "sources": [
+            {
+              "file": "docs/blacksmashing.md"
+            }
+          ]
         }
       ]
     },
@@ -10144,7 +10576,7 @@
       "slug": "hourglass",
       "href": "/wiki/hammerbound/smashing/hourglass",
       "title": "Hourglass",
-      "summary": "",
+      "summary": "An hourglass that spills sand as you smash it.",
       "status": "available",
       "icon": null,
       "facts": [
@@ -10222,6 +10654,23 @@
         {
           "file": "mechanics/forge/smashables/smashable.gd",
           "symbol": "OBJECTS"
+        },
+        {
+          "file": "docs/blacksmashing.md"
+        }
+      ],
+      "guide": [
+        {
+          "title": "Mechanics",
+          "paragraphs": [
+            "Aim at the object and strike. Every hit knocks it along the anvil; pump the bellows from the side to push it back toward the middle. An object that falls off the edge is lost. Its weight changes how far hits and gusts move it.",
+            "The payout scales with the value of your best unlocked sword metal, the object’s payout scale and your upgrades. Loot-filled objects also release a visible shower of marbles."
+          ],
+          "sources": [
+            {
+              "file": "docs/blacksmashing.md"
+            }
+          ]
         }
       ]
     },
@@ -10231,7 +10680,7 @@
       "slug": "vase",
       "href": "/wiki/hammerbound/smashing/vase",
       "title": "Vase",
-      "summary": "",
+      "summary": "A breakable vase. Keep it on the anvil while chipping away its HP.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/game/smashables/vase.png",
@@ -10246,7 +10695,13 @@
           "message": "feat(smashables): add Lara's vase art\nRefs #156",
           "order": 7
         },
-        "reason": "Lara's per-file replacement is newer than the AI-art evidence."
+        "reason": "Lara's per-file replacement is newer than the AI-art evidence.",
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 48,
+          "height": 48
+        }
       },
       "facts": [
         {
@@ -10323,6 +10778,23 @@
         {
           "file": "mechanics/forge/smashables/smashable.gd",
           "symbol": "OBJECTS"
+        },
+        {
+          "file": "docs/blacksmashing.md"
+        }
+      ],
+      "guide": [
+        {
+          "title": "Mechanics",
+          "paragraphs": [
+            "Aim at the object and strike. Every hit knocks it along the anvil; pump the bellows from the side to push it back toward the middle. An object that falls off the edge is lost. Its weight changes how far hits and gusts move it.",
+            "The payout scales with the value of your best unlocked sword metal, the object’s payout scale and your upgrades. Loot-filled objects also release a visible shower of marbles."
+          ],
+          "sources": [
+            {
+              "file": "docs/blacksmashing.md"
+            }
+          ]
         }
       ]
     },
@@ -10332,7 +10804,7 @@
       "slug": "snow-globe",
       "href": "/wiki/hammerbound/smashing/snow-globe",
       "title": "Snow Globe",
-      "summary": "",
+      "summary": "A snow globe that spills white particles when struck and smashed.",
       "status": "available",
       "icon": null,
       "facts": [
@@ -10410,6 +10882,23 @@
         {
           "file": "mechanics/forge/smashables/smashable.gd",
           "symbol": "OBJECTS"
+        },
+        {
+          "file": "docs/blacksmashing.md"
+        }
+      ],
+      "guide": [
+        {
+          "title": "Mechanics",
+          "paragraphs": [
+            "Aim at the object and strike. Every hit knocks it along the anvil; pump the bellows from the side to push it back toward the middle. An object that falls off the edge is lost. Its weight changes how far hits and gusts move it.",
+            "The payout scales with the value of your best unlocked sword metal, the object’s payout scale and your upgrades. Loot-filled objects also release a visible shower of marbles."
+          ],
+          "sources": [
+            {
+              "file": "docs/blacksmashing.md"
+            }
+          ]
         }
       ]
     },
@@ -10419,7 +10908,7 @@
       "slug": "teapot",
       "href": "/wiki/hammerbound/smashing/teapot",
       "title": "Teapot",
-      "summary": "",
+      "summary": "A teapot that spills tea-colored particles when hit.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/game/smashables/teapot.png",
@@ -10434,7 +10923,13 @@
           "message": "feat(smashables): add Lara's teapot art\nRefs #156",
           "order": 6
         },
-        "reason": "Lara's per-file replacement is newer than the AI-art evidence."
+        "reason": "Lara's per-file replacement is newer than the AI-art evidence.",
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 48,
+          "height": 48
+        }
       },
       "facts": [
         {
@@ -10511,6 +11006,23 @@
         {
           "file": "mechanics/forge/smashables/smashable.gd",
           "symbol": "OBJECTS"
+        },
+        {
+          "file": "docs/blacksmashing.md"
+        }
+      ],
+      "guide": [
+        {
+          "title": "Mechanics",
+          "paragraphs": [
+            "Aim at the object and strike. Every hit knocks it along the anvil; pump the bellows from the side to push it back toward the middle. An object that falls off the edge is lost. Its weight changes how far hits and gusts move it.",
+            "The payout scales with the value of your best unlocked sword metal, the object’s payout scale and your upgrades. Loot-filled objects also release a visible shower of marbles."
+          ],
+          "sources": [
+            {
+              "file": "docs/blacksmashing.md"
+            }
+          ]
         }
       ]
     },
@@ -10520,7 +11032,7 @@
       "slug": "watermelon",
       "href": "/wiki/hammerbound/smashing/watermelon",
       "title": "Watermelon",
-      "summary": "",
+      "summary": "A heavy watermelon that stays flattened on the anvil after the final hit.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/game/smashables/watermelon.png",
@@ -10535,7 +11047,13 @@
           "message": "feat(smashables): add Lara's watermelon art\nRefs #156",
           "order": 5
         },
-        "reason": "Lara's per-file replacement is newer than the AI-art evidence."
+        "reason": "Lara's per-file replacement is newer than the AI-art evidence.",
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 48,
+          "height": 48
+        }
       },
       "facts": [
         {
@@ -10612,6 +11130,23 @@
         {
           "file": "mechanics/forge/smashables/smashable.gd",
           "symbol": "OBJECTS"
+        },
+        {
+          "file": "docs/blacksmashing.md"
+        }
+      ],
+      "guide": [
+        {
+          "title": "Mechanics",
+          "paragraphs": [
+            "Aim at the object and strike. Every hit knocks it along the anvil; pump the bellows from the side to push it back toward the middle. An object that falls off the edge is lost. Its weight changes how far hits and gusts move it.",
+            "The payout scales with the value of your best unlocked sword metal, the object’s payout scale and your upgrades. Loot-filled objects also release a visible shower of marbles."
+          ],
+          "sources": [
+            {
+              "file": "docs/blacksmashing.md"
+            }
+          ]
         }
       ]
     },
@@ -10621,7 +11156,7 @@
       "slug": "rubber-duck",
       "href": "/wiki/hammerbound/smashing/rubber-duck",
       "title": "Rubber Duck",
-      "summary": "",
+      "summary": "A rubber duck that needs a fixed number of hits, regardless of hammer damage.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/game/smashables/rubber_duck.png",
@@ -10636,7 +11171,13 @@
           "message": "feat(smashables): add Lara's rubber duck art\nRefs #156",
           "order": 4
         },
-        "reason": "Lara's per-file replacement is newer than the AI-art evidence."
+        "reason": "Lara's per-file replacement is newer than the AI-art evidence.",
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 48,
+          "height": 48
+        }
       },
       "facts": [
         {
@@ -10713,6 +11254,23 @@
         {
           "file": "mechanics/forge/smashables/smashable.gd",
           "symbol": "OBJECTS"
+        },
+        {
+          "file": "docs/blacksmashing.md"
+        }
+      ],
+      "guide": [
+        {
+          "title": "Mechanics",
+          "paragraphs": [
+            "Aim at the object and strike. Every hit knocks it along the anvil; pump the bellows from the side to push it back toward the middle. An object that falls off the edge is lost. Its weight changes how far hits and gusts move it.",
+            "The payout scales with the value of your best unlocked sword metal, the object’s payout scale and your upgrades. Loot-filled objects also release a visible shower of marbles."
+          ],
+          "sources": [
+            {
+              "file": "docs/blacksmashing.md"
+            }
+          ]
         }
       ]
     },
@@ -10722,7 +11280,7 @@
       "slug": "jewelry-box",
       "href": "/wiki/hammerbound/smashing/jewelry-box",
       "title": "Jewelry Box",
-      "summary": "",
+      "summary": "A loot-filled jewelry box that bursts into marbles when broken.",
       "status": "available",
       "icon": null,
       "facts": [
@@ -10800,6 +11358,23 @@
         {
           "file": "mechanics/forge/smashables/smashable.gd",
           "symbol": "OBJECTS"
+        },
+        {
+          "file": "docs/blacksmashing.md"
+        }
+      ],
+      "guide": [
+        {
+          "title": "Mechanics",
+          "paragraphs": [
+            "Aim at the object and strike. Every hit knocks it along the anvil; pump the bellows from the side to push it back toward the middle. An object that falls off the edge is lost. Its weight changes how far hits and gusts move it.",
+            "The payout scales with the value of your best unlocked sword metal, the object’s payout scale and your upgrades. Loot-filled objects also release a visible shower of marbles."
+          ],
+          "sources": [
+            {
+              "file": "docs/blacksmashing.md"
+            }
+          ]
         }
       ]
     },
@@ -10809,7 +11384,7 @@
       "slug": "lute",
       "href": "/wiki/hammerbound/smashing/lute",
       "title": "Lute",
-      "summary": "",
+      "summary": "A light smashable that releases musical notes when struck.",
       "status": "available",
       "icon": null,
       "facts": [
@@ -10887,6 +11462,23 @@
         {
           "file": "mechanics/forge/smashables/smashable.gd",
           "symbol": "OBJECTS"
+        },
+        {
+          "file": "docs/blacksmashing.md"
+        }
+      ],
+      "guide": [
+        {
+          "title": "Mechanics",
+          "paragraphs": [
+            "Aim at the object and strike. Every hit knocks it along the anvil; pump the bellows from the side to push it back toward the middle. An object that falls off the edge is lost. Its weight changes how far hits and gusts move it.",
+            "The payout scales with the value of your best unlocked sword metal, the object’s payout scale and your upgrades. Loot-filled objects also release a visible shower of marbles."
+          ],
+          "sources": [
+            {
+              "file": "docs/blacksmashing.md"
+            }
+          ]
         }
       ]
     },
@@ -10896,7 +11488,7 @@
       "slug": "beehive",
       "href": "/wiki/hammerbound/smashing/beehive",
       "title": "Beehive",
-      "summary": "",
+      "summary": "A beehive that releases a swarm of bees when broken.",
       "status": "available",
       "icon": null,
       "facts": [
@@ -10974,6 +11566,23 @@
         {
           "file": "mechanics/forge/smashables/smashable.gd",
           "symbol": "OBJECTS"
+        },
+        {
+          "file": "docs/blacksmashing.md"
+        }
+      ],
+      "guide": [
+        {
+          "title": "Mechanics",
+          "paragraphs": [
+            "Aim at the object and strike. Every hit knocks it along the anvil; pump the bellows from the side to push it back toward the middle. An object that falls off the edge is lost. Its weight changes how far hits and gusts move it.",
+            "The payout scales with the value of your best unlocked sword metal, the object’s payout scale and your upgrades. Loot-filled objects also release a visible shower of marbles."
+          ],
+          "sources": [
+            {
+              "file": "docs/blacksmashing.md"
+            }
+          ]
         }
       ]
     },
@@ -10983,7 +11592,7 @@
       "slug": "marble-bust",
       "href": "/wiki/hammerbound/smashing/marble-bust",
       "title": "Marble Bust",
-      "summary": "",
+      "summary": "A heavy stone bust with a large HP pool.",
       "status": "available",
       "icon": null,
       "facts": [
@@ -11061,6 +11670,23 @@
         {
           "file": "mechanics/forge/smashables/smashable.gd",
           "symbol": "OBJECTS"
+        },
+        {
+          "file": "docs/blacksmashing.md"
+        }
+      ],
+      "guide": [
+        {
+          "title": "Mechanics",
+          "paragraphs": [
+            "Aim at the object and strike. Every hit knocks it along the anvil; pump the bellows from the side to push it back toward the middle. An object that falls off the edge is lost. Its weight changes how far hits and gusts move it.",
+            "The payout scales with the value of your best unlocked sword metal, the object’s payout scale and your upgrades. Loot-filled objects also release a visible shower of marbles."
+          ],
+          "sources": [
+            {
+              "file": "docs/blacksmashing.md"
+            }
+          ]
         }
       ]
     },
@@ -11070,7 +11696,7 @@
       "slug": "church-bell",
       "href": "/wiki/hammerbound/smashing/church-bell",
       "title": "Church Bell",
-      "summary": "",
+      "summary": "A heavy bell that rings when struck.",
       "status": "available",
       "icon": null,
       "facts": [
@@ -11148,6 +11774,23 @@
         {
           "file": "mechanics/forge/smashables/smashable.gd",
           "symbol": "OBJECTS"
+        },
+        {
+          "file": "docs/blacksmashing.md"
+        }
+      ],
+      "guide": [
+        {
+          "title": "Mechanics",
+          "paragraphs": [
+            "Aim at the object and strike. Every hit knocks it along the anvil; pump the bellows from the side to push it back toward the middle. An object that falls off the edge is lost. Its weight changes how far hits and gusts move it.",
+            "The payout scales with the value of your best unlocked sword metal, the object’s payout scale and your upgrades. Loot-filled objects also release a visible shower of marbles."
+          ],
+          "sources": [
+            {
+              "file": "docs/blacksmashing.md"
+            }
+          ]
         }
       ]
     },
@@ -11157,7 +11800,7 @@
       "slug": "safe",
       "href": "/wiki/hammerbound/smashing/safe",
       "title": "Safe",
-      "summary": "",
+      "summary": "A tough, loot-filled safe with a high payout scale.",
       "status": "available",
       "icon": null,
       "facts": [
@@ -11235,6 +11878,23 @@
         {
           "file": "mechanics/forge/smashables/smashable.gd",
           "symbol": "OBJECTS"
+        },
+        {
+          "file": "docs/blacksmashing.md"
+        }
+      ],
+      "guide": [
+        {
+          "title": "Mechanics",
+          "paragraphs": [
+            "Aim at the object and strike. Every hit knocks it along the anvil; pump the bellows from the side to push it back toward the middle. An object that falls off the edge is lost. Its weight changes how far hits and gusts move it.",
+            "The payout scales with the value of your best unlocked sword metal, the object’s payout scale and your upgrades. Loot-filled objects also release a visible shower of marbles."
+          ],
+          "sources": [
+            {
+              "file": "docs/blacksmashing.md"
+            }
+          ]
         }
       ]
     },
@@ -11244,7 +11904,7 @@
       "slug": "streak",
       "href": "/wiki/hammerbound/streak-and-stamina/streak",
       "title": "Streak",
-      "summary": "",
+      "summary": "Successful play builds a streak that increases your earnings. Bad hits reset it.",
       "status": "available",
       "icon": null,
       "facts": [
@@ -11328,6 +11988,22 @@
       "sources": [
         {
           "file": "mechanics/forge/streak_manager.gd"
+        },
+        {
+          "file": "docs/streak-and-stamina.md"
+        }
+      ],
+      "guide": [
+        {
+          "title": "Mechanics",
+          "paragraphs": [
+            "The current streak tier changes the payout multiplier. Hot Streak improves progress toward the next tier, while other upgrades raise the ceiling. Singularity uses its own combo ladder instead of the shared streak payout."
+          ],
+          "sources": [
+            {
+              "file": "docs/streak-and-stamina.md"
+            }
+          ]
         }
       ]
     },
@@ -11337,7 +12013,7 @@
       "slug": "stamina",
       "href": "/wiki/hammerbound/streak-and-stamina/stamina",
       "title": "Stamina",
-      "summary": "",
+      "summary": "Charged hammer swings spend stamina. It refills between strikes.",
       "status": "available",
       "icon": null,
       "facts": [
@@ -11387,6 +12063,22 @@
       "sources": [
         {
           "file": "utils/global/game_state_manager.gd"
+        },
+        {
+          "file": "docs/streak-and-stamina.md"
+        }
+      ],
+      "guide": [
+        {
+          "title": "Mechanics",
+          "paragraphs": [
+            "Pennyroyal and Coup de Grâce use the stamina bar. Reaching zero causes exhaustion and resets the streak. Crescendo, Wildfire, Hex and Singularity replace stamina with their own mechanics."
+          ],
+          "sources": [
+            {
+              "file": "docs/streak-and-stamina.md"
+            }
+          ]
         }
       ]
     },
@@ -11396,7 +12088,7 @@
       "slug": "exhaustion",
       "href": "/wiki/hammerbound/streak-and-stamina/exhaustion",
       "title": "Exhaustion",
-      "summary": "",
+      "summary": "Running out of stamina slows the game and resets your streak.",
       "status": "available",
       "icon": null,
       "facts": [
@@ -11439,6 +12131,22 @@
       "sources": [
         {
           "file": "mechanics/forge/streak_manager.gd"
+        },
+        {
+          "file": "docs/streak-and-stamina.md"
+        }
+      ],
+      "guide": [
+        {
+          "title": "Mechanics",
+          "paragraphs": [
+            "Exhaustion lasts until stamina refills or the run ends. Movement, charging and the countdown slow together. The heartbeat and pulsing bar mark the exhausted state."
+          ],
+          "sources": [
+            {
+              "file": "docs/streak-and-stamina.md"
+            }
+          ]
         }
       ]
     },
@@ -11448,7 +12156,7 @@
       "slug": "marbles",
       "href": "/wiki/hammerbound/currency/marbles",
       "title": "Marbles",
-      "summary": "",
+      "summary": "Marbles are the currency earned at the forge and spent in the normal skill tree.",
       "status": "available",
       "icon": null,
       "facts": [
@@ -11641,6 +12349,22 @@
       "sources": [
         {
           "file": "mechanics/currency/marbles_container.gd"
+        },
+        {
+          "file": "docs/currency.md"
+        }
+      ],
+      "guide": [
+        {
+          "title": "Mechanics",
+          "paragraphs": [
+            "Repair swords, finish cooking orders and break smashables to earn marbles. The jar uses different marble shapes for larger denominations; the wallet keeps the full balance even when a marble falls out of view."
+          ],
+          "sources": [
+            {
+              "file": "docs/currency.md"
+            }
+          ]
         }
       ]
     },
@@ -11650,7 +12374,7 @@
       "slug": "voidstars",
       "href": "/wiki/hammerbound/currency/voidstars",
       "title": "Voidstars",
-      "summary": "",
+      "summary": "Prestige awards Voidstars for permanent purchases in the void skill tree.",
       "status": "available",
       "icon": null,
       "facts": [
@@ -11677,6 +12401,22 @@
         {
           "file": "utils/global/game_state_manager.gd",
           "symbol": "prestige_reward"
+        },
+        {
+          "file": "docs/currency.md"
+        }
+      ],
+      "guide": [
+        {
+          "title": "Mechanics",
+          "paragraphs": [
+            "Prestige trades the current climb for Voidstars and resets normal-tree purchases and marbles. Void purchases, achievements and Remembered hammers remain. To calculate the reward, divide climb earnings by the divisor below, take the square root, then round down."
+          ],
+          "sources": [
+            {
+              "file": "docs/currency.md"
+            }
+          ]
         }
       ]
     },
@@ -12962,7 +13702,7 @@
       "slug": "orders",
       "href": "/wiki/hammerbound/swords/orders",
       "title": "Sword orders",
-      "summary": "",
+      "summary": "Sword orders draw their metal from a shared spawn pool that changes with upgrades.",
       "status": "available",
       "icon": null,
       "facts": [],
@@ -13040,6 +13780,22 @@
         {
           "file": "utils/global/game_state_manager.gd",
           "symbol": "METAL_SPAWN_LEVELS"
+        },
+        {
+          "file": "mechanics/forge/sword/sword.gd"
+        }
+      ],
+      "guide": [
+        {
+          "title": "Mechanics",
+          "paragraphs": [
+            "Smithing unlocks and Orders upgrades advance the pool. Later pools favor more valuable metals and eventually stop offering the cheapest ones. The table lists each pool’s relative weights."
+          ],
+          "sources": [
+            {
+              "file": "mechanics/forge/sword/sword.gd"
+            }
+          ]
         }
       ]
     }
@@ -13191,6 +13947,8 @@
     "assets/visual/forge/food/goblet.png": "72c3fae483c723eb22db594ab41d50f7a09d673a89e60fab99b8689a4e1d7c16",
     "mechanics/forge/cooking/popcorn.gd": "41841730df76574b5c4d2950a58263437aa6b30ab34743a81c69a11ee2001ab5",
     "mechanics/forge/cooking/popcorn.tscn": "6ef3960cb13bcf0f6f64f7ad46c62f649ac8667a3531e8257ebc1f7ab6e8960d",
+    "mechanics/forge/cooking/kernel.tscn": "69c789ee1caafcbb38e54bf5431903f57c7a04350a100a5701778bfe5f4eef29",
+    "assets/visual/forge/food/popcorn.png": "3fa8174728746cb253936c2a2a7ac17aeab9ed527f2adad16048e727370dc0be",
     "mechanics/forge/cooking/roast.gd": "e2768bc34be6912fe0f36df49b2f432b4a00b5e530163a6732945222189ad241",
     "mechanics/forge/cooking/roast.tscn": "29b658c23d0b9753813a20e16ae40e45ce2cedcbf22cb68533c441e34453e360",
     "assets/visual/forge/food/roast.png": "10ea593edaf2d59411bfcb803d82713fcce57c49c4d82bdeaaab9d7bb005010a",
@@ -13202,6 +13960,10 @@
     "assets/visual/smashables/rubber_duck.png": "4e501a12bb63fb11ade616935903625c063c07eae9d43a08b0831a0cf42c2aed",
     "mechanics/forge/streak_manager.gd": "f018433aad0ecb521fbebfd3c3365dbd05a97744c37da5a83739d31b64164354",
     "mechanics/currency/marbles_container.gd": "a46532618e3fc2fbda98f221a7460d432aaa6caa82c97fd1147120fad834d613",
-    "tools/steam/achievements.md": "211acb08cae721a44e6bb9a7f6ac6f3b46f29e9871b18ce6de7d5f2e341dc76d"
+    "tools/steam/achievements.md": "211acb08cae721a44e6bb9a7f6ac6f3b46f29e9871b18ce6de7d5f2e341dc76d",
+    "docs/cooking.md": "c5b801414f6e6f682b33ccd971dc4b1190c9851bb63fd13f0b5180e430e9a5f3",
+    "docs/blacksmashing.md": "3ad400077d940f1ea23f03acf6aa22c3814ae345c0b010ed6e2e35e30cadbb06",
+    "docs/streak-and-stamina.md": "bc6d14b268be356190cda5da673ce5c0405cd932c1a0f32b8c840a3e57f6d702",
+    "docs/currency.md": "cb6807b88f7dfef6c621ae447bc3fc2ac72dc4d806a2bfbe30690852aabc6f39"
   }
 }

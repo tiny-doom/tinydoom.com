@@ -13,6 +13,7 @@ export interface WikiAsset {
 	source: string;
 	width: number | null;
 	height: number | null;
+	frame?: { x: number; y: number; width: number; height: number };
 	sha256: string;
 	provenance: "game-original" | "asset-pack" | "lara";
 	commit: { revision: string; author: string; message: string; order: number } | null;
@@ -49,6 +50,7 @@ export interface WikiPage extends WikiTooltip {
 	tables: WikiTable[];
 	relations: { id: string; kind: "requires" | "alternative" | "demo-requires" | "unlocked-by" | "related" }[];
 	sources: WikiSource[];
+	guide?: { title: string; paragraphs: string[]; sources: WikiSource[] }[];
 	upgrade?: {
 		id: string;
 		points: number;

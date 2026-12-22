@@ -1,5 +1,6 @@
 import path from "node:path";
 import { declarations, functionBody, label, literal, returnValue, sceneNodes, slug, value } from "./godot.mjs";
+import { addPlayerGuides } from "./guides.mjs";
 
 const ROOT = "/wiki/hammerbound";
 const SECTIONS = [
@@ -163,9 +164,10 @@ export async function generateCatalog({ source, images, revision, crescendo }) {
 		const scene = await source(sceneFile);
 		const properties = sceneNodes(scene)[0].properties;
 		const own = declarations(text);
-		const effective = { ...foodDefaults, ...own, ...properties };
 		const inheritsSteak = text.includes("extends Steak");
-		const parent = inheritsSteak ? await source("mechanics/forge/cooking/steak.gd") : foodBase;
+		const parentFile = inheritsSteak ? "mechanics/forge/cooking/steak.gd" : foodFile;
+		const parent = inheritsSteak ? await source(parentFile) : foodBase;
+		const effective = { ...foodDefaults, ...declarations(parent), ...own, ...properties };
 		const verb = returnValue(text.includes("func verb(") ? text : parent, "verb");
 		const tool = returnValue(text.includes("func tool(") ? text : foodBase, "tool").split(".").at(-1);
 		const hint = functionBody(text.includes("func hint(") ? text : parent, "hint");
@@ -175,24 +177,37 @@ export async function generateCatalog({ source, images, revision, crescendo }) {
 			relations: [{ id: upgrades.get(value(state, "FOODS").indexOf(food) < value(state, "STARTER_FOODS") ? "goofsmithing" : "flipside").id, kind: "unlocked-by" }],
 			sources: [...sourceRefs(file), ...sourceRefs(sceneFile), ...sourceRefs(foodFile)],
 		});
-		const imagePaths = [...scene.matchAll(/path="res:\/\/(assets\/visual\/forge\/food\/[^"]+\.png)"/g)].map((match) => match[1]);
-		for (const imagePath of imagePaths) {
-			const icon = await images.copy(imagePath);
-			if (icon && !page.icon) page.icon = icon;
+		const imageScene = food === "popcorn" ? await source("mechanics/forge/cooking/kernel.tscn") : scene;
+		for (const texture of imageScene.matchAll(/\[ext_resource type="Texture2D"[^\n]*path="res:\/\/(assets\/visual\/forge\/food\/[^"]+\.png)"[^\n]*id="([^"]+)"/g)) {
+			const icon = await images.copy(texture[1]);
+			if (!icon || page.icon) continue;
+			const sprite = sceneNodes(imageScene).find((entry) => entry.properties.texture === `ExtResource("${texture[2]}")`).properties;
+			const columns = sprite.hframes ?? 1;
+			const rows = sprite.vframes ?? 1;
+			const frame = food === "pancake" ? own.FLAT_FRAME : sprite.frame ?? 0;
+			page.icon = { ...icon, frame: { x: (frame % columns) * icon.width / columns, y: Math.floor(frame / columns) * icon.height / rows, width: icon.width / columns, height: icon.height / rows } };
 		}
 		const stats = { steak: ["charge_time", "flip_charge", "serve_hold", "even_tolerance", "perfect_gap"], pancake: ["seconds_to_done"], banana: ["squish_power", "knock", "away_bias"], wine: ["perfect_band", "short_band", "settle_time"], popcorn: ["kernels", "pop_interval", "mouth_half"], roast: ["pinches_needed", "time_limit", "grains_per_pinch"] }[food];
-		for (const symbol of stats) page.facts.push(fact(label(symbol), effective[symbol], properties[symbol] === undefined ? file : sceneFile, symbol));
+		const statSource = (symbol) => symbol in properties ? sceneFile : symbol in own ? file : symbol in declarations(parent) ? parentFile : foodFile;
+		for (const symbol of stats) page.facts.push(fact(label(symbol), effective[symbol], statSource(symbol), symbol));
+		if (food === "steak" || food === "pancake") {
+			for (const symbol of ["seconds_to_done", "charge_time", "flip_charge", "serve_hold", "even_tolerance", "perfect_gap"]) {
+				if (!stats.includes(symbol)) page.facts.push(fact(label(symbol), effective[symbol], statSource(symbol), symbol));
+			}
+		}
 		if (food === "steak" || food === "pancake") {
 			const levels = value(text, food === "steak" ? "LEVELS" : "PANCAKE_LEVELS");
-			page.tables.push({ title: "Doneness", columns: Object.keys(levels[0]).map(label), rows: levels.map(Object.values), sources: sourceRefs(file, food === "steak" ? "LEVELS" : "PANCAKE_LEVELS") });
+			page.tables.push({ title: "Doneness", columns: ["Doneness", "Verdicts", "Payout multiplier"], rows: levels.map((level) => [level.at ?? effective.burn_doneness, level.names, level.pay]), sources: sourceRefs(file, food === "steak" ? "LEVELS" : "PANCAKE_LEVELS") });
 		}
 	}
 
 	const smashFile = "mechanics/forge/smashables/smashable.gd";
 	const smash = await source(smashFile);
+	await images.copy("assets/visual/smashables/bee.png");
 	for (const object of value(smash, "OBJECTS")) {
+		const icon = await images.copy(object.sheet.slice(6));
 		add("smashing", slug(object.id), label(object.id), "", {
-			icon: await images.copy(object.sheet.slice(6)),
+			icon: icon ? { ...icon, frame: { x: 0, y: 0, width: icon.width / object.frames, height: icon.height } } : null,
 			facts: [fact(object.hits ? "Hits to break" : "HP", object.hits ?? object.hp, smashFile, "OBJECTS"), fact("Weight", object.weight, smashFile, "OBJECTS"), fact("Payout scale", object.value_scale, smashFile, "OBJECTS", "×"), fact("Tier", object.tier, smashFile, "OBJECTS"), fact("Base payout versus best metal", value(smash, "VALUE_VS_BEST_METAL"), smashFile, "VALUE_VS_BEST_METAL", "×"), fact("Contains loot", object.loot ?? false, smashFile, "OBJECTS")],
 			relations: [{ id: upgrades.get(object.tier ? "smash_hit" : "blacksmashing")?.id ?? upgrades.get("goofsmithing")?.id, kind: "unlocked-by" }].filter((relation) => relation.id),
 			sources: sourceRefs(smashFile, "OBJECTS"),
@@ -242,5 +257,6 @@ export async function generateCatalog({ source, images, revision, crescendo }) {
 			if (!pages.some((candidate) => candidate.id === relation.id)) throw new Error(`Unknown wiki relation: ${page.id} → ${relation.id}`);
 		}
 	}
+	await addPlayerGuides(pages, source);
 	return { version: 1, sourceRevision: revision, sections, pages };
 }

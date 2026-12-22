@@ -11,6 +11,7 @@ const relationNames = { requires: "Requires", alternative: "Alternatively requir
 export function CatalogArticle({ page, variant }: { page: WikiPage; variant: WikiVariant }) {
 	const section = getWikiSection(page.section);
 	const contents = [
+		...(page.guide ?? []).map((guide, index) => ({ id: `guide-${index + 1}`, title: guide.title })),
 		...(page.facts.length ? [{ id: "information", title: "Information" }] : []),
 		...page.tables.map((table, index) => ({ id: `table-${index + 1}`, title: table.title })),
 		...(page.relations.length ? [{ id: "unlocks", title: "Unlocks and related pages" }] : []),
@@ -24,6 +25,7 @@ export function CatalogArticle({ page, variant }: { page: WikiPage; variant: Wik
 			<div className="classic-lead">{page.summary && <p>{page.summary}</p>}{page.status !== "available" && <p>{page.title} is {page.status === "planned" ? "planned" : "coming soon"}.</p>}</div>
 			<nav className="classic-toc" aria-label="Contents"><strong>Contents</strong><ol>{contents.map((entry) => <li key={entry.id}><a href={`#${entry.id}`}>{entry.title}</a></li>)}</ol></nav>
 		</div>
+		{page.guide?.map((guide, index) => <section className="classic-section" id={`guide-${index + 1}`} key={guide.title}><h2>{guide.title}</h2>{guide.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</section>)}
 		{page.facts.length > 0 && <section className="classic-section" id="information"><h2>Information</h2><table className="classic-table"><thead><tr><th>Property</th><th>Value</th></tr></thead><tbody>{page.facts.map((fact) => <tr key={fact.label}><td>{fact.label}</td><td>{formatWikiValue(fact.value)}{fact.unit && ` ${fact.unit}`}</td></tr>)}</tbody></table></section>}
 		{page.tables.map((table, index) => <section className="classic-section" id={`table-${index + 1}`} key={table.title}><h2>{table.title}</h2><table className="classic-table"><thead><tr>{table.columns.map((column) => <th key={column}>{column}</th>)}</tr></thead><tbody>{table.rows.map((row, rowIndex) => <tr key={rowIndex}>{row.map((cell, cellIndex) => <td key={cellIndex}>{formatWikiValue(cell)}</td>)}</tr>)}</tbody></table></section>)}
 		{page.relations.length > 0 && <section className="classic-section" id="unlocks"><h2>Unlocks and related pages</h2><table className="classic-table"><thead><tr><th>Relationship</th><th>Page</th></tr></thead><tbody>{page.relations.map((relation) => { const target = getWikiPageById(relation.id); return target && <tr key={`${relation.kind}-${relation.id}`}><td>{relationNames[relation.kind]}</td><td><CatalogItem entry={target} /></td></tr>; })}</tbody></table></section>}

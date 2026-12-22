@@ -131,6 +131,9 @@
 .classic-footer { display: flex; gap: 20px; max-width: 1440px; padding: 18px 28px 28px 232px; margin: auto; font-size: 11px; }
 .classic-directory-items { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; padding: 2px 0 10px; }
 .classic-catalog-image { display: flex; align-items: center; justify-content: center; padding: 14px 0; }
+.classic-sprite { display: inline-block; overflow: hidden; position: relative; vertical-align: middle; flex-shrink: 0; }
+.classic-sprite > img { position: absolute; }
+.classic-tooltip > .classic-sprite { display: block; margin: 9px auto; }
 .classic-status { display: block; color: var(--muted); margin-top: 4px; }
 .classic-catalog-table th:first-child { width: 30%; }
 .classic-search-results { margin: 24px 0; padding: 0; list-style: none; }
