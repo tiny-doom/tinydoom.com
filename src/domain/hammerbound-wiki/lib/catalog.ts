@@ -41,12 +41,8 @@ export function getWikiSections() {
 	return catalog.sections;
 }
 
-export function getWikiTopSections() {
-	return catalog.sections.filter((section) => !section.parent);
-}
-
-export function getWikiChildSections(id: string) {
-	return catalog.sections.filter((section) => section.parent === id);
+export function getWikiNavSections() {
+	return catalog.sections.filter((section) => section.nav);
 }
 
 export function getWikiTree(id: string) {

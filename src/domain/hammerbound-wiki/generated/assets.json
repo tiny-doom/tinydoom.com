@@ -301,36 +301,6 @@
       "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
     },
     {
-      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/earnings/coin_gold.png",
-      "source": "assets/visual/skill_icons/normal/small/earnings/coin_gold.png",
-      "width": 32,
-      "height": 32,
-      "sha256": "80670ddb032ed53da9172ebd4d155b13e7a7c4ac520364a5317aa4f4ea41aebc",
-      "provenance": "asset-pack",
-      "commit": {
-        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
-        "author": "Lemonsaurus",
-        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-        "order": 100
-      },
-      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
-    },
-    {
-      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/epilogue/spiral.png",
-      "source": "assets/visual/skill_icons/void/small/epilogue/spiral.png",
-      "width": 32,
-      "height": 32,
-      "sha256": "b9b65aebe7a2fb5fa778f33af4229764a903843547edfadbd6877d49b39f8ce3",
-      "provenance": "asset-pack",
-      "commit": {
-        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
-        "author": "Lemonsaurus",
-        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-        "order": 100
-      },
-      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
-    },
-    {
       "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/cooksmithing/chef_hat.png",
       "source": "assets/visual/skill_icons/normal/small/cooksmithing/chef_hat.png",
       "width": 32,
@@ -361,11 +331,11 @@
       "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
     },
     {
-      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/furnace/flame_small.png",
-      "source": "assets/visual/skill_icons/normal/small/furnace/flame_small.png",
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/earnings/crown.png",
+      "source": "assets/visual/skill_icons/void/small/earnings/crown.png",
       "width": 32,
       "height": 32,
-      "sha256": "d5b2813533b8311880be07823b11f4956d812ae4abaedb9e291b7d82b0a23896",
+      "sha256": "c70849cace23562d64f9d41fa5ad038636e69f40f108122aec3c474590e21461",
       "provenance": "asset-pack",
       "commit": {
         "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
@@ -376,11 +346,41 @@
       "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
     },
     {
-      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/earnings/crown.png",
-      "source": "assets/visual/skill_icons/void/small/earnings/crown.png",
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/earnings/coin_gold.png",
+      "source": "assets/visual/skill_icons/normal/small/earnings/coin_gold.png",
       "width": 32,
       "height": 32,
-      "sha256": "c70849cace23562d64f9d41fa5ad038636e69f40f108122aec3c474590e21461",
+      "sha256": "80670ddb032ed53da9172ebd4d155b13e7a7c4ac520364a5317aa4f4ea41aebc",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 100
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/epilogue/spiral.png",
+      "source": "assets/visual/skill_icons/void/small/epilogue/spiral.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "b9b65aebe7a2fb5fa778f33af4229764a903843547edfadbd6877d49b39f8ce3",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 100
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/furnace/flame_small.png",
+      "source": "assets/visual/skill_icons/normal/small/furnace/flame_small.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "d5b2813533b8311880be07823b11f4956d812ae4abaedb9e291b7d82b0a23896",
       "provenance": "asset-pack",
       "commit": {
         "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",

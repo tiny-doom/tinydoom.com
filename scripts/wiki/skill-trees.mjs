@@ -7,7 +7,7 @@ const NORMAL = "levels/upgrade_tree.tscn";
 const VOID = "mechanics/upgrade_tree/void_tree_nodes.tscn";
 const CHAIN = "mechanics/upgrade_tree/skill_chain.gd";
 const PADDING = 28;
-const VOID_SKY = "#191219";
+const VOID_DARKEN = 0.82;
 
 function vector(text) {
 	return text ? text.slice(text.indexOf("(") + 1, -1).split(",").map(Number) : [0, 0];
@@ -19,8 +19,8 @@ function node(scene, name) {
 	return entry;
 }
 
-function hex(channels) {
-	return `#${channels.slice(0, 3).map((channel) => Math.round(channel * 255).toString(16).padStart(2, "0")).join("")}`;
+function hex(channels, factor = 1) {
+	return `#${channels.slice(0, 3).map((channel) => Math.round(channel * factor * 255).toString(16).padStart(2, "0")).join("")}`;
 }
 
 function offsets(scene, seed) {
@@ -84,7 +84,7 @@ export async function buildSkillTrees({ source, images, pages }) {
 	const voidOrigin = node(normal, "VoidTree").properties.position;
 	const slabNode = node(layout, "BgNormal");
 	const slabTexture = layout.match(new RegExp(`\\[ext_resource type="Texture2D"[^\\n]*path="res://([^"]+)"[^\\n]*id="${slabNode.properties.texture.match(/"([^"]+)"/)[1]}"`))[1];
-	const sky = hex(value(layout.slice(layout.indexOf('[sub_resource type="Gradient" id="Gradient_dv3an"]')), "colors"));
+	const skyChannels = value(layout.slice(layout.indexOf('[sub_resource type="Gradient" id="Gradient_dv3an"]')), "colors");
 	const chain = await images.copy("assets/visual/skill_tree/chain.png");
 	const spacing = value(chainScript, "link_spacing");
 	const sagRatio = value(chainScript, "sag_ratio");
@@ -145,7 +145,7 @@ export async function buildSkillTrees({ source, images, pages }) {
 					for (const [x, y, ...sprite] of pattern.stars) {
 						const worldX = tileX + x;
 						const worldY = tileY + y;
-						if (worldX > rect[0] - 4 && worldX < rect[0] + rect[2] + 4 && worldY > rect[1] - 4 && worldY < rect[1] + rect[3] + 4) continue;
+						if (rect && worldX > rect[0] - 4 && worldX < rect[0] + rect[2] + 4 && worldY > rect[1] - 4 && worldY < rect[1] + rect[3] + 4) continue;
 						items.push([Math.round(worldX - left), Math.round(worldY - top), ...sprite]);
 					}
 				}
@@ -156,8 +156,8 @@ export async function buildSkillTrees({ source, images, pages }) {
 		trees[section] = {
 			width: Math.ceil(Math.max(...xs)) + PADDING - left,
 			height: Math.ceil(Math.max(...ys)) + PADDING - top,
-			sky: section === "skills" ? sky : VOID_SKY,
-			stars: section === "skills" ? { src: starSheet.src, items: scatter(slabRect) } : null,
+			sky: hex(skyChannels, section === "skills" ? 1 : VOID_DARKEN),
+			stars: { src: starSheet.src, items: scatter(slabRect) },
 			slab: slab && { src: slab.src, x: slabRect[0] - left, y: slabRect[1] - top, width: slab.width, height: slab.height },
 			chain: { src: chain.src, ring, bar },
 			nodes: nodes.map((entry) => ({ ...entry, position: shift(entry.position) })),

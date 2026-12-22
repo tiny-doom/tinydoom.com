@@ -1,5 +1,5 @@
 import type { WikiSection as Section, WikiTable } from "../../catalog.types";
-import { formatWikiValue, getWikiChildSections, getWikiPage, getWikiPageById, getWikiPages, getWikiTree } from "../../lib/catalog";
+import { formatWikiValue, getWikiPage, getWikiPageById, getWikiPages, getWikiTree } from "../../lib/catalog";
 import { CatalogNavigation } from "./catalog-navigation";
 import { CatalogTable } from "./catalog-table";
 import { type SkillTreeNode, SkillTreeExplorer } from "./skill-tree-explorer";
@@ -16,7 +16,6 @@ function SectionTable({ table }: { table: WikiTable }) {
 
 export function WikiSection({ section }: { section: Section }) {
 	const tree = getWikiTree(section.id);
-	const children = getWikiChildSections(section.id);
 	const nodes = tree && Object.fromEntries(tree.nodes.map((entry): [string, SkillTreeNode] => {
 		const page = getWikiPageById(entry.id);
 		if (!page?.upgrade) throw new Error(`Skill tree node without an upgrade page: ${entry.id}`);
@@ -28,7 +27,6 @@ export function WikiSection({ section }: { section: Section }) {
 		<WikiStructuredData title={section.title} description={section.intro} href={section.href} />
 		<p>{section.intro}</p>
 		{tree && nodes && currencyIcon ? <SkillTreeExplorer tree={tree} nodes={nodes} currencyIcon={currencyIcon} /> : <CatalogTable pages={getWikiPages(section.id)} />}
-		{children.map((child) => <section className="classic-section" id={child.id} key={child.id}><h2><a href={child.href}>{child.title}</a></h2><p>{child.intro}</p><CatalogTable pages={getWikiPages(child.id)} /></section>)}
 		{section.tables.map((table) => <SectionTable table={table} key={table.title} />)}
 		<CatalogNavigation />
 	</WikiShell>;

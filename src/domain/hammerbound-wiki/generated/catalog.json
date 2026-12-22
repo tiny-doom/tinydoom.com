@@ -7749,8 +7749,1292 @@
     "void-skills": {
       "width": 1592,
       "height": 289,
-      "sky": "#191219",
-      "stars": null,
+      "sky": "#25143b",
+      "stars": {
+        "src": "/wiki/hammerbound/assets/game/skill_tree/sparkles_dark_bg.png",
+        "items": [
+          [
+            24,
+            102,
+            15,
+            6,
+            3,
+            0.81
+          ],
+          [
+            216,
+            111,
+            9,
+            6,
+            3,
+            0.02
+          ],
+          [
+            246,
+            132,
+            9,
+            6,
+            3,
+            0.71
+          ],
+          [
+            216,
+            153,
+            0,
+            6,
+            3,
+            0.45
+          ],
+          [
+            210,
+            96,
+            9,
+            6,
+            3,
+            0.52
+          ],
+          [
+            198,
+            42,
+            6,
+            6,
+            3,
+            0.33
+          ],
+          [
+            210,
+            123,
+            0,
+            6,
+            3,
+            0.62
+          ],
+          [
+            159,
+            24,
+            0,
+            6,
+            3,
+            0.83
+          ],
+          [
+            162,
+            42,
+            15,
+            6,
+            3,
+            0.38
+          ],
+          [
+            126,
+            117,
+            18,
+            0,
+            6,
+            0.21
+          ],
+          [
+            135,
+            132,
+            12,
+            0,
+            6,
+            0.07
+          ],
+          [
+            276,
+            69,
+            6,
+            6,
+            3,
+            0.63
+          ],
+          [
+            303,
+            108,
+            0,
+            0,
+            6,
+            0.54
+          ],
+          [
+            219,
+            75,
+            30,
+            0,
+            6,
+            0.62
+          ],
+          [
+            180,
+            174,
+            15,
+            6,
+            3,
+            0.57
+          ],
+          [
+            174,
+            183,
+            30,
+            0,
+            6,
+            0.35
+          ],
+          [
+            24,
+            309,
+            15,
+            6,
+            3,
+            0.81
+          ],
+          [
+            216,
+            318,
+            9,
+            6,
+            3,
+            0.02
+          ],
+          [
+            246,
+            339,
+            9,
+            6,
+            3,
+            0.71
+          ],
+          [
+            216,
+            360,
+            0,
+            6,
+            3,
+            0.45
+          ],
+          [
+            210,
+            303,
+            9,
+            6,
+            3,
+            0.52
+          ],
+          [
+            198,
+            249,
+            6,
+            6,
+            3,
+            0.33
+          ],
+          [
+            210,
+            330,
+            0,
+            6,
+            3,
+            0.62
+          ],
+          [
+            159,
+            231,
+            0,
+            6,
+            3,
+            0.83
+          ],
+          [
+            162,
+            249,
+            15,
+            6,
+            3,
+            0.38
+          ],
+          [
+            126,
+            324,
+            18,
+            0,
+            6,
+            0.21
+          ],
+          [
+            135,
+            339,
+            12,
+            0,
+            6,
+            0.07
+          ],
+          [
+            276,
+            276,
+            6,
+            6,
+            3,
+            0.63
+          ],
+          [
+            303,
+            315,
+            0,
+            0,
+            6,
+            0.54
+          ],
+          [
+            219,
+            282,
+            30,
+            0,
+            6,
+            0.62
+          ],
+          [
+            180,
+            381,
+            15,
+            6,
+            3,
+            0.57
+          ],
+          [
+            174,
+            390,
+            30,
+            0,
+            6,
+            0.35
+          ],
+          [
+            351,
+            102,
+            15,
+            6,
+            3,
+            0.81
+          ],
+          [
+            543,
+            111,
+            9,
+            6,
+            3,
+            0.02
+          ],
+          [
+            573,
+            132,
+            9,
+            6,
+            3,
+            0.71
+          ],
+          [
+            543,
+            153,
+            0,
+            6,
+            3,
+            0.45
+          ],
+          [
+            537,
+            96,
+            9,
+            6,
+            3,
+            0.52
+          ],
+          [
+            525,
+            42,
+            6,
+            6,
+            3,
+            0.33
+          ],
+          [
+            537,
+            123,
+            0,
+            6,
+            3,
+            0.62
+          ],
+          [
+            486,
+            24,
+            0,
+            6,
+            3,
+            0.83
+          ],
+          [
+            489,
+            42,
+            15,
+            6,
+            3,
+            0.38
+          ],
+          [
+            453,
+            117,
+            18,
+            0,
+            6,
+            0.21
+          ],
+          [
+            462,
+            132,
+            12,
+            0,
+            6,
+            0.07
+          ],
+          [
+            603,
+            69,
+            6,
+            6,
+            3,
+            0.63
+          ],
+          [
+            630,
+            108,
+            0,
+            0,
+            6,
+            0.54
+          ],
+          [
+            546,
+            75,
+            30,
+            0,
+            6,
+            0.62
+          ],
+          [
+            507,
+            174,
+            15,
+            6,
+            3,
+            0.57
+          ],
+          [
+            501,
+            183,
+            30,
+            0,
+            6,
+            0.35
+          ],
+          [
+            351,
+            309,
+            15,
+            6,
+            3,
+            0.81
+          ],
+          [
+            543,
+            318,
+            9,
+            6,
+            3,
+            0.02
+          ],
+          [
+            573,
+            339,
+            9,
+            6,
+            3,
+            0.71
+          ],
+          [
+            543,
+            360,
+            0,
+            6,
+            3,
+            0.45
+          ],
+          [
+            537,
+            303,
+            9,
+            6,
+            3,
+            0.52
+          ],
+          [
+            525,
+            249,
+            6,
+            6,
+            3,
+            0.33
+          ],
+          [
+            537,
+            330,
+            0,
+            6,
+            3,
+            0.62
+          ],
+          [
+            486,
+            231,
+            0,
+            6,
+            3,
+            0.83
+          ],
+          [
+            489,
+            249,
+            15,
+            6,
+            3,
+            0.38
+          ],
+          [
+            453,
+            324,
+            18,
+            0,
+            6,
+            0.21
+          ],
+          [
+            462,
+            339,
+            12,
+            0,
+            6,
+            0.07
+          ],
+          [
+            603,
+            276,
+            6,
+            6,
+            3,
+            0.63
+          ],
+          [
+            630,
+            315,
+            0,
+            0,
+            6,
+            0.54
+          ],
+          [
+            546,
+            282,
+            30,
+            0,
+            6,
+            0.62
+          ],
+          [
+            507,
+            381,
+            15,
+            6,
+            3,
+            0.57
+          ],
+          [
+            501,
+            390,
+            30,
+            0,
+            6,
+            0.35
+          ],
+          [
+            678,
+            102,
+            15,
+            6,
+            3,
+            0.81
+          ],
+          [
+            870,
+            111,
+            9,
+            6,
+            3,
+            0.02
+          ],
+          [
+            900,
+            132,
+            9,
+            6,
+            3,
+            0.71
+          ],
+          [
+            870,
+            153,
+            0,
+            6,
+            3,
+            0.45
+          ],
+          [
+            864,
+            96,
+            9,
+            6,
+            3,
+            0.52
+          ],
+          [
+            852,
+            42,
+            6,
+            6,
+            3,
+            0.33
+          ],
+          [
+            864,
+            123,
+            0,
+            6,
+            3,
+            0.62
+          ],
+          [
+            813,
+            24,
+            0,
+            6,
+            3,
+            0.83
+          ],
+          [
+            816,
+            42,
+            15,
+            6,
+            3,
+            0.38
+          ],
+          [
+            780,
+            117,
+            18,
+            0,
+            6,
+            0.21
+          ],
+          [
+            789,
+            132,
+            12,
+            0,
+            6,
+            0.07
+          ],
+          [
+            930,
+            69,
+            6,
+            6,
+            3,
+            0.63
+          ],
+          [
+            957,
+            108,
+            0,
+            0,
+            6,
+            0.54
+          ],
+          [
+            873,
+            75,
+            30,
+            0,
+            6,
+            0.62
+          ],
+          [
+            834,
+            174,
+            15,
+            6,
+            3,
+            0.57
+          ],
+          [
+            828,
+            183,
+            30,
+            0,
+            6,
+            0.35
+          ],
+          [
+            678,
+            309,
+            15,
+            6,
+            3,
+            0.81
+          ],
+          [
+            870,
+            318,
+            9,
+            6,
+            3,
+            0.02
+          ],
+          [
+            900,
+            339,
+            9,
+            6,
+            3,
+            0.71
+          ],
+          [
+            870,
+            360,
+            0,
+            6,
+            3,
+            0.45
+          ],
+          [
+            864,
+            303,
+            9,
+            6,
+            3,
+            0.52
+          ],
+          [
+            852,
+            249,
+            6,
+            6,
+            3,
+            0.33
+          ],
+          [
+            864,
+            330,
+            0,
+            6,
+            3,
+            0.62
+          ],
+          [
+            813,
+            231,
+            0,
+            6,
+            3,
+            0.83
+          ],
+          [
+            816,
+            249,
+            15,
+            6,
+            3,
+            0.38
+          ],
+          [
+            780,
+            324,
+            18,
+            0,
+            6,
+            0.21
+          ],
+          [
+            789,
+            339,
+            12,
+            0,
+            6,
+            0.07
+          ],
+          [
+            930,
+            276,
+            6,
+            6,
+            3,
+            0.63
+          ],
+          [
+            957,
+            315,
+            0,
+            0,
+            6,
+            0.54
+          ],
+          [
+            873,
+            282,
+            30,
+            0,
+            6,
+            0.62
+          ],
+          [
+            834,
+            381,
+            15,
+            6,
+            3,
+            0.57
+          ],
+          [
+            828,
+            390,
+            30,
+            0,
+            6,
+            0.35
+          ],
+          [
+            1005,
+            102,
+            15,
+            6,
+            3,
+            0.81
+          ],
+          [
+            1197,
+            111,
+            9,
+            6,
+            3,
+            0.02
+          ],
+          [
+            1227,
+            132,
+            9,
+            6,
+            3,
+            0.71
+          ],
+          [
+            1197,
+            153,
+            0,
+            6,
+            3,
+            0.45
+          ],
+          [
+            1191,
+            96,
+            9,
+            6,
+            3,
+            0.52
+          ],
+          [
+            1179,
+            42,
+            6,
+            6,
+            3,
+            0.33
+          ],
+          [
+            1191,
+            123,
+            0,
+            6,
+            3,
+            0.62
+          ],
+          [
+            1140,
+            24,
+            0,
+            6,
+            3,
+            0.83
+          ],
+          [
+            1143,
+            42,
+            15,
+            6,
+            3,
+            0.38
+          ],
+          [
+            1107,
+            117,
+            18,
+            0,
+            6,
+            0.21
+          ],
+          [
+            1116,
+            132,
+            12,
+            0,
+            6,
+            0.07
+          ],
+          [
+            1257,
+            69,
+            6,
+            6,
+            3,
+            0.63
+          ],
+          [
+            1284,
+            108,
+            0,
+            0,
+            6,
+            0.54
+          ],
+          [
+            1200,
+            75,
+            30,
+            0,
+            6,
+            0.62
+          ],
+          [
+            1161,
+            174,
+            15,
+            6,
+            3,
+            0.57
+          ],
+          [
+            1155,
+            183,
+            30,
+            0,
+            6,
+            0.35
+          ],
+          [
+            1005,
+            309,
+            15,
+            6,
+            3,
+            0.81
+          ],
+          [
+            1197,
+            318,
+            9,
+            6,
+            3,
+            0.02
+          ],
+          [
+            1227,
+            339,
+            9,
+            6,
+            3,
+            0.71
+          ],
+          [
+            1197,
+            360,
+            0,
+            6,
+            3,
+            0.45
+          ],
+          [
+            1191,
+            303,
+            9,
+            6,
+            3,
+            0.52
+          ],
+          [
+            1179,
+            249,
+            6,
+            6,
+            3,
+            0.33
+          ],
+          [
+            1191,
+            330,
+            0,
+            6,
+            3,
+            0.62
+          ],
+          [
+            1140,
+            231,
+            0,
+            6,
+            3,
+            0.83
+          ],
+          [
+            1143,
+            249,
+            15,
+            6,
+            3,
+            0.38
+          ],
+          [
+            1107,
+            324,
+            18,
+            0,
+            6,
+            0.21
+          ],
+          [
+            1116,
+            339,
+            12,
+            0,
+            6,
+            0.07
+          ],
+          [
+            1257,
+            276,
+            6,
+            6,
+            3,
+            0.63
+          ],
+          [
+            1284,
+            315,
+            0,
+            0,
+            6,
+            0.54
+          ],
+          [
+            1200,
+            282,
+            30,
+            0,
+            6,
+            0.62
+          ],
+          [
+            1161,
+            381,
+            15,
+            6,
+            3,
+            0.57
+          ],
+          [
+            1155,
+            390,
+            30,
+            0,
+            6,
+            0.35
+          ],
+          [
+            1332,
+            102,
+            15,
+            6,
+            3,
+            0.81
+          ],
+          [
+            1524,
+            111,
+            9,
+            6,
+            3,
+            0.02
+          ],
+          [
+            1554,
+            132,
+            9,
+            6,
+            3,
+            0.71
+          ],
+          [
+            1524,
+            153,
+            0,
+            6,
+            3,
+            0.45
+          ],
+          [
+            1518,
+            96,
+            9,
+            6,
+            3,
+            0.52
+          ],
+          [
+            1506,
+            42,
+            6,
+            6,
+            3,
+            0.33
+          ],
+          [
+            1518,
+            123,
+            0,
+            6,
+            3,
+            0.62
+          ],
+          [
+            1467,
+            24,
+            0,
+            6,
+            3,
+            0.83
+          ],
+          [
+            1470,
+            42,
+            15,
+            6,
+            3,
+            0.38
+          ],
+          [
+            1434,
+            117,
+            18,
+            0,
+            6,
+            0.21
+          ],
+          [
+            1443,
+            132,
+            12,
+            0,
+            6,
+            0.07
+          ],
+          [
+            1584,
+            69,
+            6,
+            6,
+            3,
+            0.63
+          ],
+          [
+            1611,
+            108,
+            0,
+            0,
+            6,
+            0.54
+          ],
+          [
+            1527,
+            75,
+            30,
+            0,
+            6,
+            0.62
+          ],
+          [
+            1488,
+            174,
+            15,
+            6,
+            3,
+            0.57
+          ],
+          [
+            1482,
+            183,
+            30,
+            0,
+            6,
+            0.35
+          ],
+          [
+            1332,
+            309,
+            15,
+            6,
+            3,
+            0.81
+          ],
+          [
+            1524,
+            318,
+            9,
+            6,
+            3,
+            0.02
+          ],
+          [
+            1554,
+            339,
+            9,
+            6,
+            3,
+            0.71
+          ],
+          [
+            1524,
+            360,
+            0,
+            6,
+            3,
+            0.45
+          ],
+          [
+            1518,
+            303,
+            9,
+            6,
+            3,
+            0.52
+          ],
+          [
+            1506,
+            249,
+            6,
+            6,
+            3,
+            0.33
+          ],
+          [
+            1518,
+            330,
+            0,
+            6,
+            3,
+            0.62
+          ],
+          [
+            1467,
+            231,
+            0,
+            6,
+            3,
+            0.83
+          ],
+          [
+            1470,
+            249,
+            15,
+            6,
+            3,
+            0.38
+          ],
+          [
+            1434,
+            324,
+            18,
+            0,
+            6,
+            0.21
+          ],
+          [
+            1443,
+            339,
+            12,
+            0,
+            6,
+            0.07
+          ],
+          [
+            1584,
+            276,
+            6,
+            6,
+            3,
+            0.63
+          ],
+          [
+            1611,
+            315,
+            0,
+            0,
+            6,
+            0.54
+          ],
+          [
+            1527,
+            282,
+            30,
+            0,
+            6,
+            0.62
+          ],
+          [
+            1488,
+            381,
+            15,
+            6,
+            3,
+            0.57
+          ],
+          [
+            1482,
+            390,
+            30,
+            0,
+            6,
+            0.35
+          ]
+        ]
+      },
       "slab": null,
       "chain": {
         "src": "/wiki/hammerbound/assets/game/skill_tree/chain.png",
@@ -13661,6 +14945,7 @@
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
+      "nav": true,
       "tables": []
     },
     {
@@ -13683,6 +14968,7 @@
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
+      "nav": true,
       "tables": [
         {
           "title": "Which metals get ordered",
@@ -13796,54 +15082,39 @@
       ]
     },
     {
-      "id": "skills",
-      "title": "Normal skill tree",
-      "href": "/wiki/hammerbound/skills",
-      "intro": "Spend marbles here between runs to unlock hammers, metals, cooksmithing and more. Drag to look around, and click a skill to read about it.",
+      "id": "currency",
+      "title": "Currency",
+      "href": "/wiki/hammerbound/currency",
+      "intro": "Marbles buy upgrades in the normal skill tree, Voidstars in the void skill tree.",
       "icon": {
-        "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/earnings/coin_gold.png",
-        "source": "assets/visual/skill_icons/normal/small/earnings/coin_gold.png",
-        "width": 32,
-        "height": 32,
-        "sha256": "80670ddb032ed53da9172ebd4d155b13e7a7c4ac520364a5317aa4f4ea41aebc",
-        "provenance": "asset-pack",
+        "src": "/wiki/hammerbound/assets/game/ui/marbles_big_round.png",
+        "source": "assets/visual/ui/marbles_big_round.png",
+        "width": 100,
+        "height": 10,
+        "sha256": "684cbef03789d6b18708b42b0b9f6dabfad3c0a77d4edcc77819dda4bbcc696b",
+        "provenance": "game-original",
         "commit": {
-          "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+          "revision": "328a4dd72158df35f08dcb1fc17886d6192bf6d6",
           "author": "Lemonsaurus",
-          "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 100
+          "message": "🎨 Add new skill icons, UI elements, and placeholder assets\nNew hammer icons for all metal types, menu UI components\n(scrollbars, sliders, toggles, arrows), and placeholder graphics.",
+          "order": 105
         },
-        "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+        "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
+        "frame": {
+          "x": 0,
+          "y": 0,
+          "width": 10,
+          "height": 10
+        }
       },
-      "tables": []
-    },
-    {
-      "id": "void-skills",
-      "title": "Void skill tree",
-      "href": "/wiki/hammerbound/void-skills",
-      "intro": "Spend Voidstars from prestige here. These upgrades stay with you for good. Drag to look around, and click a skill to read about it.",
-      "icon": {
-        "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/epilogue/spiral.png",
-        "source": "assets/visual/skill_icons/void/small/epilogue/spiral.png",
-        "width": 32,
-        "height": 32,
-        "sha256": "b9b65aebe7a2fb5fa778f33af4229764a903843547edfadbd6877d49b39f8ce3",
-        "provenance": "asset-pack",
-        "commit": {
-          "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
-          "author": "Lemonsaurus",
-          "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 100
-        },
-        "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
-      },
+      "nav": true,
       "tables": []
     },
     {
       "id": "cooksmithing",
       "title": "Cooksmithing",
       "href": "/wiki/hammerbound/cooksmithing",
-      "intro": "Sometimes a customer wants food instead of a sword, and sometimes something lands on your anvil just to be smashed. Every dish is its own little game.",
+      "intro": "Sometimes a customer wants food instead of a sword. Every dish is its own little game.",
       "icon": {
         "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/cooksmithing/chef_hat.png",
         "source": "assets/visual/skill_icons/normal/small/cooksmithing/chef_hat.png",
@@ -13859,6 +15130,7 @@
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
+      "nav": true,
       "tables": [],
       "hatnote": {
         "title": "Cooksmithing",
@@ -13892,7 +15164,7 @@
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
-      "parent": "cooksmithing",
+      "nav": true,
       "tables": [],
       "hatnote": {
         "title": "Blacksmashing",
@@ -13905,56 +15177,6 @@
           }
         ]
       }
-    },
-    {
-      "id": "streak-and-stamina",
-      "title": "Streak & stamina",
-      "href": "/wiki/hammerbound/streak-and-stamina",
-      "intro": "Your streak raises your pay. Stamina limits how often you can swing.",
-      "icon": {
-        "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/furnace/flame_small.png",
-        "source": "assets/visual/skill_icons/normal/small/furnace/flame_small.png",
-        "width": 32,
-        "height": 32,
-        "sha256": "d5b2813533b8311880be07823b11f4956d812ae4abaedb9e291b7d82b0a23896",
-        "provenance": "asset-pack",
-        "commit": {
-          "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
-          "author": "Lemonsaurus",
-          "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 100
-        },
-        "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
-      },
-      "tables": []
-    },
-    {
-      "id": "currency",
-      "title": "Currency",
-      "href": "/wiki/hammerbound/currency",
-      "intro": "Marbles buy upgrades in the normal skill tree, Voidstars in the void skill tree.",
-      "icon": {
-        "src": "/wiki/hammerbound/assets/game/ui/marbles_big_round.png",
-        "source": "assets/visual/ui/marbles_big_round.png",
-        "width": 100,
-        "height": 10,
-        "sha256": "684cbef03789d6b18708b42b0b9f6dabfad3c0a77d4edcc77819dda4bbcc696b",
-        "provenance": "game-original",
-        "commit": {
-          "revision": "328a4dd72158df35f08dcb1fc17886d6192bf6d6",
-          "author": "Lemonsaurus",
-          "message": "🎨 Add new skill icons, UI elements, and placeholder assets\nNew hammer icons for all metal types, menu UI components\n(scrollbars, sliders, toggles, arrows), and placeholder graphics.",
-          "order": 105
-        },
-        "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
-        "frame": {
-          "x": 0,
-          "y": 0,
-          "width": 10,
-          "height": 10
-        }
-      },
-      "tables": []
     },
     {
       "id": "achievements",
@@ -13976,6 +15198,76 @@
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
+      "nav": true,
+      "tables": []
+    },
+    {
+      "id": "skills",
+      "title": "Normal skill tree",
+      "href": "/wiki/hammerbound/skills",
+      "intro": "Spend marbles here between runs to unlock hammers, metals, cooksmithing and more. Drag to look around, and click a skill to read about it.",
+      "icon": {
+        "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/earnings/coin_gold.png",
+        "source": "assets/visual/skill_icons/normal/small/earnings/coin_gold.png",
+        "width": 32,
+        "height": 32,
+        "sha256": "80670ddb032ed53da9172ebd4d155b13e7a7c4ac520364a5317aa4f4ea41aebc",
+        "provenance": "asset-pack",
+        "commit": {
+          "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+          "author": "Lemonsaurus",
+          "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+          "order": 100
+        },
+        "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+      },
+      "nav": true,
+      "tables": []
+    },
+    {
+      "id": "void-skills",
+      "title": "Void skill tree",
+      "href": "/wiki/hammerbound/void-skills",
+      "intro": "Spend Voidstars from prestige here. These upgrades stay with you for good. Drag to look around, and click a skill to read about it.",
+      "icon": {
+        "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/epilogue/spiral.png",
+        "source": "assets/visual/skill_icons/void/small/epilogue/spiral.png",
+        "width": 32,
+        "height": 32,
+        "sha256": "b9b65aebe7a2fb5fa778f33af4229764a903843547edfadbd6877d49b39f8ce3",
+        "provenance": "asset-pack",
+        "commit": {
+          "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+          "author": "Lemonsaurus",
+          "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+          "order": 100
+        },
+        "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+      },
+      "nav": true,
+      "tables": []
+    },
+    {
+      "id": "streak-and-stamina",
+      "title": "Streak & stamina",
+      "href": "/wiki/hammerbound/streak-and-stamina",
+      "intro": "Your streak raises your pay. Stamina limits how often you can swing.",
+      "icon": {
+        "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/furnace/flame_small.png",
+        "source": "assets/visual/skill_icons/normal/small/furnace/flame_small.png",
+        "width": 32,
+        "height": 32,
+        "sha256": "d5b2813533b8311880be07823b11f4956d812ae4abaedb9e291b7d82b0a23896",
+        "provenance": "asset-pack",
+        "commit": {
+          "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+          "author": "Lemonsaurus",
+          "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+          "order": 100
+        },
+        "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+      },
+      "nav": false,
       "tables": []
     }
   ],
@@ -25328,12 +26620,12 @@
     "mechanics/forge/hammers/crescendo/crescendo.tscn": "5ea050dd9ba79ec082e951f336d532dabb6cf521892985dce17c9fe74d8dfa96",
     "utils/global/achievement_manager.gd": "8e94e92668352c45cb402bf0b4224fec354efa322e939c02bd197b231f0a4e27",
     "assets/visual/skill_icons/normal/small/ingots/ingots_gold.png": "44c8edf015579308f8e5e63bcddda16a73a7d7cd8c0faec5eda519d3d87da506",
-    "assets/visual/skill_icons/normal/small/earnings/coin_gold.png": "80670ddb032ed53da9172ebd4d155b13e7a7c4ac520364a5317aa4f4ea41aebc",
-    "assets/visual/skill_icons/void/small/epilogue/spiral.png": "b9b65aebe7a2fb5fa778f33af4229764a903843547edfadbd6877d49b39f8ce3",
     "assets/visual/skill_icons/normal/small/cooksmithing/chef_hat.png": "d6de5cf3e5493ba7f53cfc54df9059d06fe222658184a2dd97fb7e86a872d5d6",
     "assets/visual/skill_icons/normal/small/blacksmashing/broken_glass.png": "4bb6f8626d7a34cc4d52a837194d4d6fb4cf29cdabc1bd7b7b2dd63e3f53df74",
-    "assets/visual/skill_icons/normal/small/furnace/flame_small.png": "d5b2813533b8311880be07823b11f4956d812ae4abaedb9e291b7d82b0a23896",
     "assets/visual/skill_icons/void/small/earnings/crown.png": "c70849cace23562d64f9d41fa5ad038636e69f40f108122aec3c474590e21461",
+    "assets/visual/skill_icons/normal/small/earnings/coin_gold.png": "80670ddb032ed53da9172ebd4d155b13e7a7c4ac520364a5317aa4f4ea41aebc",
+    "assets/visual/skill_icons/void/small/epilogue/spiral.png": "b9b65aebe7a2fb5fa778f33af4229764a903843547edfadbd6877d49b39f8ce3",
+    "assets/visual/skill_icons/normal/small/furnace/flame_small.png": "d5b2813533b8311880be07823b11f4956d812ae4abaedb9e291b7d82b0a23896",
     "mechanics/upgrade_tree/upgrade_node.gd": "584d90cbebc3e632c2cec27c7a418909d4814e2a2d520568084c8b021f2ac695",
     "assets/visual/skill_icons/normal/small/earnings/coin_copper.png": "f1ee44d1128c3dc1e7aa01acf226c5a79d82cafae7ecc7e57d831d34e96b89b0",
     "assets/visual/skill_icons/normal/small/mercy/hand_gripping_hammer.png": "99c0272150804a256c6bec860a54091fb174404f46b00335a2ff5f76d630d5c7",

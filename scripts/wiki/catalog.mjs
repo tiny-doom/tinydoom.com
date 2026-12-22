@@ -10,13 +10,13 @@ const SKILL_ICONS = "assets/visual/skill_icons";
 const SECTIONS = [
 	["hammers", "Hammers", `${SKILL_ICONS}/normal/small/hammer/hammer_steel.png`, "Every hammer plays differently. You start with Pennyroyal and unlock the rest in the skill trees."],
 	["metals", "Sword metals", `${SKILL_ICONS}/normal/small/ingots/ingots_gold.png`, "Every sword is made of a metal. Fix it by hammering its bump flat; hitting anywhere else damages the blade. Pricier metals pay more, and most have a trick of their own."],
+	["currency", "Currency", null, "Marbles buy upgrades in the normal skill tree, Voidstars in the void skill tree."],
+	["cooksmithing", "Cooksmithing", `${SKILL_ICONS}/normal/small/cooksmithing/chef_hat.png`, "Sometimes a customer wants food instead of a sword. Every dish is its own little game."],
+	["smashing", "Blacksmashing", `${SKILL_ICONS}/normal/small/blacksmashing/broken_glass.png`, "Smash things on the anvil for extra marbles."],
+	["achievements", "Achievements", `${SKILL_ICONS}/void/small/earnings/crown.png`, "Every achievement in the game, secret ones included."],
 	["skills", "Normal skill tree", `${SKILL_ICONS}/normal/small/earnings/coin_gold.png`, "Spend marbles here between runs to unlock hammers, metals, cooksmithing and more. Drag to look around, and click a skill to read about it."],
 	["void-skills", "Void skill tree", `${SKILL_ICONS}/void/small/epilogue/spiral.png`, "Spend Voidstars from prestige here. These upgrades stay with you for good. Drag to look around, and click a skill to read about it."],
-	["cooksmithing", "Cooksmithing", `${SKILL_ICONS}/normal/small/cooksmithing/chef_hat.png`, "Sometimes a customer wants food instead of a sword, and sometimes something lands on your anvil just to be smashed. Every dish is its own little game."],
-	["smashing", "Blacksmashing", `${SKILL_ICONS}/normal/small/blacksmashing/broken_glass.png`, "Smash things on the anvil for extra marbles.", "cooksmithing"],
-	["streak-and-stamina", "Streak & stamina", `${SKILL_ICONS}/normal/small/furnace/flame_small.png`, "Your streak raises your pay. Stamina limits how often you can swing."],
-	["currency", "Currency", null, "Marbles buy upgrades in the normal skill tree, Voidstars in the void skill tree."],
-	["achievements", "Achievements", `${SKILL_ICONS}/void/small/earnings/crown.png`, "Every achievement in the game, secret ones included."],
+	["streak-and-stamina", "Streak & stamina", `${SKILL_ICONS}/normal/small/furnace/flame_small.png`, "Your streak raises your pay. Stamina limits how often you can swing.", false],
 ];
 const ELEMENTS = "ui/hex/element_bar.tscn";
 const ACHIEVEMENT_ICONS = {
@@ -88,7 +88,7 @@ function addHatnotes(pages, sections) {
 export async function generateCatalog({ source, images, revision, crescendo }) {
 	const pages = [];
 	const sections = [];
-	for (const [id, title, icon, intro, parent] of SECTIONS) sections.push({ id, title, href: `${ROOT}/${id}`, intro, icon: icon && await images.copy(icon), ...(parent ? { parent } : {}), tables: [] });
+	for (const [id, title, icon, intro, nav = true] of SECTIONS) sections.push({ id, title, href: `${ROOT}/${id}`, intro, icon: icon && await images.copy(icon), nav, tables: [] });
 	const achievementTile = async (icon, key) => {
 		const theme = icon.source.includes("/void/") ? "void" : "normal";
 		const background = await images.copy(`${SKILL_ICONS}/${theme}/large/bgs/${theme === "void" ? "bg_big_dark" : "bg_big_beige"}.png`);

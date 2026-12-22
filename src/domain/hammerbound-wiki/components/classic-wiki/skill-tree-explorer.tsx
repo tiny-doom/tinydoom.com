@@ -55,16 +55,14 @@ export function SkillTreeExplorer({ tree, nodes, currencyIcon }: { tree: WikiTre
 		const context = canvas.current?.getContext("2d");
 		if (!context) return;
 		let cancelled = false;
-		Promise.all([loadImage(tree.chain.src), tree.slab ? loadImage(tree.slab.src) : null, tree.stars ? loadImage(tree.stars.src) : null]).then(([chain, slab, stars]) => {
+		Promise.all([loadImage(tree.chain.src), tree.slab ? loadImage(tree.slab.src) : null, loadImage(tree.stars.src)]).then(([chain, slab, stars]) => {
 			if (cancelled) return;
 			context.imageSmoothingEnabled = false;
-			if (stars && tree.stars) {
-				for (const [x, y, sx, sy, size, alpha] of tree.stars.items) {
-					context.globalAlpha = alpha;
-					context.drawImage(stars, sx, sy, size, size, x - Math.floor(size / 2), y - Math.floor(size / 2), size, size);
-				}
-				context.globalAlpha = 1;
+			for (const [x, y, sx, sy, size, alpha] of tree.stars.items) {
+				context.globalAlpha = alpha;
+				context.drawImage(stars, sx, sy, size, size, x - Math.floor(size / 2), y - Math.floor(size / 2), size, size);
 			}
+			context.globalAlpha = 1;
 			if (slab && tree.slab) context.drawImage(slab, tree.slab.x, tree.slab.y);
 			for (const edge of tree.edges) {
 				context.globalAlpha = edge.alternative ? 0.5 : 1;

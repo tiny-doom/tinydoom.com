@@ -88,7 +88,7 @@ export interface WikiSection {
 	href: string;
 	intro: string;
 	icon: WikiAsset | null;
-	parent?: string;
+	nav: boolean;
 	tables: WikiTable[];
 	hatnote?: WikiHatnote;
 }
@@ -97,7 +97,7 @@ export interface WikiTree {
 	width: number;
 	height: number;
 	sky: string;
-	stars: { src: string; items: number[][] } | null;
+	stars: { src: string; items: number[][] };
 	slab: { src: string; x: number; y: number; width: number; height: number } | null;
 	chain: { src: string; ring: number[]; bar: number[] };
 	nodes: { id: string; position: number[]; size: string; layers: { src: string; width: number; height: number }[] }[];
