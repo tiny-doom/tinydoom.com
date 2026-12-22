@@ -15166,6 +15166,7 @@
       },
       "nav": true,
       "tables": [],
+      "capture": "smash-smashing",
       "hatnote": {
         "title": "Blacksmashing",
         "kind": "section",
@@ -22693,8 +22694,7 @@
       "paragraphs": [
         "Left click swings and right click pumps the bellows, whatever hammer you brought. Every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge.",
         "Keep hitting until it shatters into marbles."
-      ],
-      "capture": "smash-piggy-bank"
+      ]
     },
     {
       "id": "smashing/hourglass",
@@ -22749,8 +22749,7 @@
       "paragraphs": [
         "Left click swings and right click pumps the bellows, whatever hammer you brought. Every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge.",
         "Keep hitting until it shatters into marbles."
-      ],
-      "capture": "smash-hourglass"
+      ]
     },
     {
       "id": "smashing/vase",
@@ -22825,8 +22824,7 @@
       "paragraphs": [
         "Left click swings and right click pumps the bellows, whatever hammer you brought. Every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge.",
         "Keep hitting until it shatters into marbles."
-      ],
-      "capture": "smash-vase"
+      ]
     },
     {
       "id": "smashing/snow-globe",
@@ -22881,8 +22879,7 @@
       "paragraphs": [
         "Left click swings and right click pumps the bellows, whatever hammer you brought. Every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge.",
         "Keep hitting until it shatters into marbles."
-      ],
-      "capture": "smash-snow-globe"
+      ]
     },
     {
       "id": "smashing/teapot",
@@ -22957,8 +22954,7 @@
       "paragraphs": [
         "Left click swings and right click pumps the bellows, whatever hammer you brought. Every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge.",
         "Keep hitting until it shatters into marbles."
-      ],
-      "capture": "smash-teapot"
+      ]
     },
     {
       "id": "smashing/watermelon",
@@ -23033,8 +23029,7 @@
       "paragraphs": [
         "Left click swings and right click pumps the bellows, whatever hammer you brought. Every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge.",
         "Keep hitting until it shatters into marbles."
-      ],
-      "capture": "smash-watermelon"
+      ]
     },
     {
       "id": "smashing/rubber-duck",
@@ -23108,8 +23103,7 @@
       "paragraphs": [
         "Left click swings and right click pumps the bellows, whatever hammer you brought. Every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge.",
         "Keep hitting until it shatters into marbles."
-      ],
-      "capture": "smash-rubber-duck"
+      ]
     },
     {
       "id": "smashing/jewelry-box",
@@ -23175,8 +23169,7 @@
       "paragraphs": [
         "Left click swings and right click pumps the bellows, whatever hammer you brought. Every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge.",
         "Keep hitting until it shatters into marbles."
-      ],
-      "capture": "smash-jewelry-box"
+      ]
     },
     {
       "id": "smashing/lute",
@@ -23231,8 +23224,7 @@
       "paragraphs": [
         "Left click swings and right click pumps the bellows, whatever hammer you brought. Every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge.",
         "Keep hitting until it shatters into marbles."
-      ],
-      "capture": "smash-lute"
+      ]
     },
     {
       "id": "smashing/beehive",
@@ -23287,8 +23279,7 @@
       "paragraphs": [
         "Left click swings and right click pumps the bellows, whatever hammer you brought. Every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge.",
         "Keep hitting until it shatters into marbles."
-      ],
-      "capture": "smash-beehive"
+      ]
     },
     {
       "id": "smashing/marble-bust",
@@ -23343,8 +23334,7 @@
       "paragraphs": [
         "Left click swings and right click pumps the bellows, whatever hammer you brought. Every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge.",
         "Keep hitting until it shatters into marbles."
-      ],
-      "capture": "smash-marble-bust"
+      ]
     },
     {
       "id": "smashing/church-bell",
@@ -23399,8 +23389,7 @@
       "paragraphs": [
         "Left click swings and right click pumps the bellows, whatever hammer you brought. Every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge.",
         "Keep hitting until it shatters into marbles."
-      ],
-      "capture": "smash-church-bell"
+      ]
     },
     {
       "id": "smashing/safe",
@@ -23466,8 +23455,7 @@
       "paragraphs": [
         "Left click swings and right click pumps the bellows, whatever hammer you brought. Every hit knocks it sideways along the anvil, so blow it back toward the middle before it falls off the edge.",
         "Keep hitting until it shatters into marbles."
-      ],
-      "capture": "smash-safe"
+      ]
     },
     {
       "id": "streak-and-stamina/streak",

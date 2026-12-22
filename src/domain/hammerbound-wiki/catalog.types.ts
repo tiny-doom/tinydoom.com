@@ -120,6 +120,7 @@ export interface WikiSection {
 	intro: string;
 	icon: WikiAsset | null;
 	nav: boolean;
+	capture?: string;
 	tables: WikiTable[];
 	hatnote?: WikiHatnote;
 }

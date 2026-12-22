@@ -187,8 +187,8 @@
 .classic-search-results small { display: block; color: var(--muted); margin: 2px 0 5px; }
 .classic-sources code { overflow-wrap: anywhere; }
 .classic-hook { font-size: 16px; line-height: 1.5; font-weight: 700; }
-.classic-capture { margin: 4px 0 18px; }
-.classic-capture-frame { position: relative; display: inline-block; max-width: 100%; border: 1px solid var(--line); background: var(--hb-p10); }
+.classic-capture { display: flow-root; margin: 4px 0 18px; }
+.classic-capture-frame { position: relative; display: flow-root; width: fit-content; max-width: min(100%, 560px); border: 1px solid var(--line); background: var(--hb-p10); }
 .classic-capture-frame > img { display: block; max-width: 100%; height: auto; image-rendering: pixelated; }
 .classic-capture-sprite { padding: 14px 18px; background: var(--table-row); }
 .classic-capture figcaption { margin-top: 6px; font-size: 12px; color: var(--muted); }

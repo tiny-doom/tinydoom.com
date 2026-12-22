@@ -43,7 +43,7 @@ function WikiText({ text }: { text: string }) {
 	});
 }
 
-function CaptureFigure({ id }: { id: string }) {
+export function CaptureFigure({ id }: { id: string }) {
 	const capture = getCapture(id);
 	if (!capture) return null;
 	const media = capture.animation ?? capture.still;

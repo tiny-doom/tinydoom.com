@@ -160,7 +160,7 @@ export async function addPlayerGuides(pages, source) {
 			page.summary = entry.hook;
 			page.paragraphs = entry.paragraphs ?? [];
 			if (entry.visual) page.visual = entry.visual;
-			page.capture = `${{ hammers: "hammer", metals: "metal", cooksmithing: "dish", smashing: "smash" }[page.section]}-${page.slug}`;
+			if (page.section !== "smashing") page.capture = `${{ hammers: "hammer", metals: "metal", cooksmithing: "dish" }[page.section]}-${page.slug}`;
 			if (entry.sections) page.sections = entry.sections;
 			if (!page.sources.some((source) => source.file === files[page.section])) page.sources.push({ file: files[page.section] });
 		} else if (SYSTEMS[page.id]) {

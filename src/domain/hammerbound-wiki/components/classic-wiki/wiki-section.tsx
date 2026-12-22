@@ -2,6 +2,7 @@ import type { WikiSection as Section, WikiTable } from "../../catalog.types";
 import { formatWikiValue, getWikiPage, getWikiPageById, getWikiPages, getWikiTree } from "../../lib/catalog";
 import { CatalogNavigation } from "./catalog-navigation";
 import { CatalogTable } from "./catalog-table";
+import { CaptureFigure } from "./mechanic";
 import { type SkillTreeNode, SkillTreeExplorer } from "./skill-tree-explorer";
 import { WikiShell } from "./wiki-shell";
 import { WikiStructuredData } from "./wiki-structured-data";
@@ -32,6 +33,7 @@ export function WikiSection({ section }: { section: Section }) {
 	return <WikiShell title={section.title} section={section} hatnote={section.hatnote}>
 		<WikiStructuredData title={section.title} description={section.intro} href={section.href} />
 		<p>{section.intro}</p>
+		{section.capture && <CaptureFigure id={section.capture} />}
 		{tree && nodes && currencyIcon ? <SkillTreeExplorer tree={tree} nodes={nodes} currencyIcon={currencyIcon} /> : categories.length > 1 ? categories.map((category) => <section className="classic-section" id={slugify(category)} key={category}><h2>{category}</h2><CatalogTable pages={pages.filter((page) => page.category === category)} /></section>) : <CatalogTable pages={pages} />}
 		{section.tables.map((table) => <SectionTable table={table} key={table.title} />)}
 		<CatalogNavigation />

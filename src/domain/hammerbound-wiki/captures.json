@@ -24,26 +24,6 @@
       }
     ]
   },
-  "metal-gold": {
-    "still": {
-      "src": "/wiki/hammerbound/captures/metal-gold.png",
-      "width": 510,
-      "height": 180
-    },
-    "animation": {
-      "src": "/wiki/hammerbound/captures/metal-gold.webp",
-      "width": 510,
-      "height": 180
-    },
-    "caption": "Gold’s finishing hit holds flat, then its rubber bump springs back up.",
-    "callouts": [
-      {
-        "x": 327,
-        "y": 69,
-        "label": "spring-back bump"
-      }
-    ]
-  },
   "metal-mithril": {
     "still": {
       "src": "/wiki/hammerbound/captures/metal-mithril.png",
@@ -58,13 +38,13 @@
     "caption": "Alternating strikes lower one Mithril bump and raise its partner.",
     "callouts": [
       {
-        "x": 192,
+        "x": 228,
         "y": 159,
         "label": "left bump"
       },
       {
-        "x": 306,
-        "y": 159,
+        "x": 339,
+        "y": 147,
         "label": "linked bump"
       }
     ]
@@ -144,31 +124,6 @@
       }
     ]
   },
-  "hammer-wildfire": {
-    "still": {
-      "src": "/wiki/hammerbound/captures/hammer-wildfire.png",
-      "width": 520,
-      "height": 360
-    },
-    "animation": {
-      "src": "/wiki/hammerbound/captures/hammer-wildfire.webp",
-      "width": 520,
-      "height": 360
-    },
-    "caption": "Hot-zone strikes raise Wildfire’s heat; bellows cool the sword and lower the meter.",
-    "callouts": [
-      {
-        "x": 194,
-        "y": 342,
-        "label": "heat meter"
-      },
-      {
-        "x": 270,
-        "y": 200,
-        "label": "hot sword"
-      }
-    ]
-  },
   "hammer-wildfire-bellows": {
     "still": {
       "src": "/wiki/hammerbound/captures/hammer-wildfire-bellows.png",
@@ -208,7 +163,7 @@
     "caption": "Hex’s cursor sweeps the element bar; matching charges power a held cast.",
     "callouts": [
       {
-        "x": 188,
+        "x": 262,
         "y": 342,
         "label": "element cursor"
       },
@@ -233,7 +188,7 @@
     "caption": "Three fire charges power a held fire cast that repairs the whole sword.",
     "callouts": [
       {
-        "x": 224,
+        "x": 160,
         "y": 196,
         "label": "fire cast"
       },
@@ -258,8 +213,8 @@
     "caption": "Three magic charges discharge lightning and repair the whole sword.",
     "callouts": [
       {
-        "x": 226,
-        "y": 192,
+        "x": 162,
+        "y": 180,
         "label": "lightning cast"
       },
       {
@@ -316,6 +271,376 @@
         "x": 420,
         "y": 28,
         "label": "five fire charges"
+      }
+    ]
+  },
+  "hammer-hex-overload-magic": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/hammer-hex-overload-magic.png",
+      "width": 520,
+      "height": 360
+    },
+    "animation": {
+      "src": "/wiki/hammerbound/captures/hammer-hex-overload-magic.webp",
+      "width": 520,
+      "height": 360
+    },
+    "caption": "A fifth magic charge destroys Hex in a lightning blast and ends the run.",
+    "callouts": [
+      {
+        "x": 172,
+        "y": 180,
+        "label": "hammer fragments"
+      },
+      {
+        "x": 420,
+        "y": 28,
+        "label": "five magic charges"
+      }
+    ]
+  },
+  "hammer-coup-de-grace": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/hammer-coup-de-grace.png",
+      "width": 780,
+      "height": 540
+    },
+    "animation": {
+      "src": "/wiki/hammerbound/captures/hammer-coup-de-grace.webp",
+      "width": 780,
+      "height": 540
+    },
+    "caption": "A charged Coup de Grâce strike repairs a Copper sword in one blow.",
+    "callouts": [
+      {
+        "x": 333,
+        "y": 294,
+        "label": "heavy strike"
+      },
+      {
+        "x": 297,
+        "y": 513,
+        "label": "stamina"
+      }
+    ]
+  },
+  "hammer-coup-de-grace-break": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/hammer-coup-de-grace-break.png",
+      "width": 780,
+      "height": 540
+    },
+    "animation": {
+      "src": "/wiki/hammerbound/captures/hammer-coup-de-grace-break.webp",
+      "width": 780,
+      "height": 540
+    },
+    "caption": "A failed Coup de Grâce strike shatters the hammer and sword and ends the run.",
+    "callouts": [
+      {
+        "x": 507,
+        "y": 273,
+        "label": "hammer fragments"
+      },
+      {
+        "x": 426,
+        "y": 357,
+        "label": "broken sword"
+      }
+    ]
+  },
+  "hammer-wildfire": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/hammer-wildfire.png",
+      "width": 520,
+      "height": 360
+    },
+    "animation": {
+      "src": "/wiki/hammerbound/captures/hammer-wildfire.webp",
+      "width": 520,
+      "height": 360
+    },
+    "caption": "Repeated strikes raise Wildfire’s heat into its high-damage hot zone.",
+    "callouts": [
+      {
+        "x": 194,
+        "y": 342,
+        "label": "heat meter"
+      },
+      {
+        "x": 270,
+        "y": 200,
+        "label": "hot sword"
+      }
+    ]
+  },
+  "hammer-singularity": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/hammer-singularity.png",
+      "width": 520,
+      "height": 360
+    },
+    "animation": {
+      "src": "/wiki/hammerbound/captures/hammer-singularity.webp",
+      "width": 520,
+      "height": 360
+    },
+    "caption": "Hold to fill Singularity’s charge meter and release inside the purple window.",
+    "callouts": [
+      {
+        "x": 200,
+        "y": 342,
+        "label": "purple release window"
+      },
+      {
+        "x": 234,
+        "y": 102,
+        "label": "charged hammer"
+      }
+    ]
+  },
+  "hammer-singularity-superhit": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/hammer-singularity-superhit.png",
+      "width": 520,
+      "height": 360
+    },
+    "animation": {
+      "src": "/wiki/hammerbound/captures/hammer-singularity-superhit.webp",
+      "width": 520,
+      "height": 360
+    },
+    "caption": "A release inside Singularity’s purple window delivers a sword-finishing superhit.",
+    "callouts": [
+      {
+        "x": 222,
+        "y": 196,
+        "label": "superhit"
+      },
+      {
+        "x": 200,
+        "y": 342,
+        "label": "charge meter"
+      }
+    ]
+  },
+  "dish-steak": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/dish-steak.png",
+      "width": 380,
+      "height": 330
+    },
+    "animation": {
+      "src": "/wiki/hammerbound/captures/dish-steak.webp",
+      "width": 380,
+      "height": 330
+    },
+    "caption": "Tilt the pan, toss and flip the steak, then hold secondary to serve.",
+    "callouts": [
+      {
+        "x": 140,
+        "y": 82,
+        "label": "airborne steak"
+      },
+      {
+        "x": 146,
+        "y": 222,
+        "label": "pan"
+      }
+    ]
+  },
+  "dish-pancake": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/dish-pancake.png",
+      "width": 380,
+      "height": 330
+    },
+    "animation": {
+      "src": "/wiki/hammerbound/captures/dish-pancake.webp",
+      "width": 380,
+      "height": 330
+    },
+    "caption": "The pancake turns in the air, lands back in the pan, and is served.",
+    "callouts": [
+      {
+        "x": 140,
+        "y": 102,
+        "label": "flipping pancake"
+      },
+      {
+        "x": 146,
+        "y": 222,
+        "label": "pan"
+      }
+    ]
+  },
+  "dish-banana": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/dish-banana.png",
+      "width": 390,
+      "height": 290
+    },
+    "animation": {
+      "src": "/wiki/hammerbound/captures/dish-banana.webp",
+      "width": 390,
+      "height": 290
+    },
+    "caption": "Gentle taps straighten the banana; the fourth tap completes the order.",
+    "callouts": [
+      {
+        "x": 156,
+        "y": 172,
+        "label": "straightening banana"
+      },
+      {
+        "x": 210,
+        "y": 90,
+        "label": "gentle hammer tap"
+      }
+    ]
+  },
+  "dish-wine": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/dish-wine.png",
+      "width": 350,
+      "height": 310
+    },
+    "animation": {
+      "src": "/wiki/hammerbound/captures/dish-wine.webp",
+      "width": 350,
+      "height": 310
+    },
+    "caption": "Hold to pour wine and release at the goblet’s line for a perfect pour.",
+    "callouts": [
+      {
+        "x": 122,
+        "y": 146,
+        "label": "fill line"
+      },
+      {
+        "x": 192,
+        "y": 54,
+        "label": "pouring jug"
+      }
+    ]
+  },
+  "dish-roast": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/dish-roast.png",
+      "width": 370,
+      "height": 280
+    },
+    "animation": {
+      "src": "/wiki/hammerbound/captures/dish-roast.webp",
+      "width": 370,
+      "height": 280
+    },
+    "caption": "Reverse the salt box’s direction to shake pinches onto the roast.",
+    "callouts": [
+      {
+        "x": 132,
+        "y": 160,
+        "label": "roast"
+      },
+      {
+        "x": 180,
+        "y": 66,
+        "label": "salt box"
+      }
+    ]
+  },
+  "smash-smashing": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/smash-smashing.png",
+      "width": 520,
+      "height": 360
+    },
+    "animation": {
+      "src": "/wiki/hammerbound/captures/smash-smashing.webp",
+      "width": 520,
+      "height": 360
+    },
+    "caption": "Hits knock a piggy bank sideways; bellows blow it back before it bursts into marbles.",
+    "callouts": [
+      {
+        "x": 268,
+        "y": 200,
+        "label": "piggy bank"
+      },
+      {
+        "x": 102,
+        "y": 130,
+        "label": "bellows"
+      }
+    ]
+  },
+  "metal-kingsbane": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/metal-kingsbane.png",
+      "width": 520,
+      "height": 360
+    },
+    "animation": {
+      "src": "/wiki/hammerbound/captures/metal-kingsbane.webp",
+      "width": 520,
+      "height": 360
+    },
+    "caption": "Avoid Kingsbane’s cursed bump and strike the surrounding blade to break and complete the sword.",
+    "callouts": [
+      {
+        "x": 264,
+        "y": 196,
+        "label": "cursed bump"
+      },
+      {
+        "x": 344,
+        "y": 206,
+        "label": "safe blade target"
+      }
+    ]
+  },
+  "metal-kingsbane-shatter": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/metal-kingsbane-shatter.png",
+      "width": 520,
+      "height": 360
+    },
+    "animation": {
+      "src": "/wiki/hammerbound/captures/metal-kingsbane-shatter.webp",
+      "width": 520,
+      "height": 360
+    },
+    "caption": "Touching Kingsbane’s cursed bump shatters the hammer and ends the run.",
+    "callouts": [
+      {
+        "x": 264,
+        "y": 198,
+        "label": "cursed contact"
+      },
+      {
+        "x": 262,
+        "y": 176,
+        "label": "hammer fragments"
+      }
+    ]
+  },
+  "metal-gold": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/metal-gold.png",
+      "width": 510,
+      "height": 180
+    },
+    "animation": {
+      "src": "/wiki/hammerbound/captures/metal-gold.webp",
+      "width": 510,
+      "height": 180
+    },
+    "caption": "Gold’s finishing hit holds flat, then its rubber bump springs back up.",
+    "callouts": [
+      {
+        "x": 327,
+        "y": 69,
+        "label": "spring-back bump"
       }
     ]
   },

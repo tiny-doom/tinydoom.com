@@ -57,7 +57,7 @@ function addHatnotes(pages, sections) {
 export async function generateCatalog({ source, images, revision, crescendo }) {
 	const pages = [];
 	const sections = [];
-	for (const [id, title, icon, intro, nav = true] of SECTIONS) sections.push({ id, title, href: `${ROOT}/${id}`, intro, icon: icon && await images.copy(icon), nav, tables: [] });
+	for (const [id, title, icon, intro, nav = true] of SECTIONS) sections.push({ id, title, href: `${ROOT}/${id}`, intro, icon: icon && await images.copy(icon), nav, tables: [], ...(id === "smashing" ? { capture: "smash-smashing" } : {}) });
 	const sourceRefs = (file, symbol) => [{ file, ...(symbol ? { symbol } : {}) }];
 	const fact = (name, amount, file, symbol, unit) => ({ label: name, value: amount, ...(unit ? { unit } : {}), sources: sourceRefs(file, symbol) });
 	const id = (section, key) => `${section}/${key}`;
