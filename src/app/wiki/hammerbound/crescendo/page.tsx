@@ -1,4 +1,5 @@
-import { CrescendoWiki } from "@/domain/hammerbound-wiki/public";
+import { permanentRedirect } from "next/navigation";
+import { wikiRoot, wikiVariant } from "@/domain/hammerbound-wiki/public";
 
 export default async function Page({
 	searchParams,
@@ -6,5 +7,5 @@ export default async function Page({
 	searchParams: Promise<{ direction?: string }>;
 }) {
 	const { direction } = await searchParams;
-	return <CrescendoWiki variant={direction === "forge-wiki" || direction === "forge" ? "forge-wiki" : "parchment"} />;
+	permanentRedirect(`${wikiRoot}/hammers/crescendo${direction ? `?direction=${wikiVariant(direction)}` : ""}`);
 }

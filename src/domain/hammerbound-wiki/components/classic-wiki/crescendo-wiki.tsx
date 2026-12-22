@@ -1,6 +1,8 @@
 import Image from "next/image";
 import data from "../../generated/crescendo.json";
-import "../../theme.css";
+import { getWikiSection } from "../../lib/catalog";
+import { WikiShell } from "./wiki-shell";
+import { WikiStructuredData } from "./wiki-structured-data";
 
 const root = "/wiki/hammerbound";
 const hammers = [
@@ -51,23 +53,13 @@ function Infobox() {
 	</aside>;
 }
 
-function Sidebar() {
-	return <aside className="classic-sidebar">
-		<nav aria-label="Wiki navigation"><h2>Navigation</h2><a href={root}>Wiki home</a><a href={`${root}/hammers`} className="current">Hammers</a><a href={`${root}/metals`}>Sword metals</a><a href={`${root}/swords`}>Sword system</a><a href={`${root}/skills`}>Normal skill tree</a><a href={`${root}/void-skills`}>Void skill tree</a><h2>At the forge</h2><a href={`${root}/cooking`}>Cooking</a><a href={`${root}/smashing`}>Blacksmashing</a><a href={`${root}/streak-and-stamina`}>Streak & stamina</a><a href={`${root}/currency`}>Currency</a><a href={`${root}/achievements`}>Achievements</a></nav>
-		<nav className="classic-sidebar-contents" aria-label="On this page"><h2>On this page</h2>{contents.map(([anchor, title]) => <a href={`#${anchor}`} key={anchor}>{title}</a>)}</nav>
-	</aside>;
-}
-
 function NavigationBox() {
 	return <nav className="classic-navbox" aria-label="Related wiki pages"><h2>At the forge</h2><div><h3>Hammers</h3><div className="classic-navbox-items">{hammers.map((hammer) => <Item key={hammer.slug} {...hammer} href={`${root}/hammers/${hammer.slug}`} />)}</div></div><div><h3>Sword metals</h3><div className="classic-navbox-items">{metals.map((metal) => <Item key={metal.name} {...metal} href={`${root}/metals/${metal.name.toLowerCase()}`} />)}</div></div><div><h3>More</h3><div className="classic-navbox-more"><a href={`${root}/skills`}>Normal skill tree</a><a href={`${root}/void-skills`}>Void skill tree</a><a href={`${root}/cooking`}>Cooking</a><a href={`${root}/smashing`}>Blacksmashing</a><a href={`${root}/achievements`}>Achievements</a></div></div></nav>;
 }
 
 export function CrescendoWiki({ variant }: { variant: "parchment" | "forge-wiki" }) {
-	return <main className={`hammerbound-wiki wiki-classic classic-${variant}`}>
-		<header className="classic-header"><a href={root} className="classic-logo" aria-label="Hammerbound wiki home"><Image src={data.art.logo} width={155} height={100} alt="Hammerbound" unoptimized /><span>WIKI</span></a><form className="classic-search" action={`${root}/search`} role="search"><label htmlFor="wiki-search" className="sr-only">Search the wiki</label><input id="wiki-search" name="q" placeholder="Search the wiki" /><button type="submit" aria-label="Search">⌕</button></form><a className="classic-header-home" href="/">Tiny Doom ↗</a></header>
-		<div className="classic-layout"><Sidebar /><article className="classic-article">
-			<div className="classic-breadcrumb"><a href={root}>Wiki</a><span>›</span><a href={`${root}/hammers`}>Hammers</a></div>
-			<h1>{data.title}</h1>
+	return <WikiShell title={data.title} section={getWikiSection("hammers")} contents={contents.map(([id, title]) => ({ id, title }))} variant={variant}>
+			<WikiStructuredData title={data.title} description={data.description} href={`${root}/hammers/crescendo`} article />
 			<div className="classic-intro"><Infobox /><div className="classic-lead"><p><strong>Crescendo</strong> is a rhythm <a href={`${root}/hammers`}>hammer</a>. Instead of charging a swing or managing heat, you play a {data.sequence}-note sequence with left and right clicks. The last note is the crescendo.</p><p>Aim at the sword’s bump, match the next note’s colour and click on the beat. Crescendo uses no <a href={`${root}/streak-and-stamina/stamina`}>stamina</a>, and the sword’s temperature does not affect your hits.</p><p>Unlock it in the <a href={`${root}/skills/crescendo`}>normal skill tree</a> for <span className="classic-inline-currency"><Sprite src={data.art.marble} size={24} />{data.unlockCost.toLocaleString("en-US")}</span> marbles.</p></div><nav className="classic-toc" aria-label="Contents"><strong>Contents</strong><ol>{contents.map(([anchor, title]) => <li key={anchor}><a href={`#${anchor}`}>{title}</a></li>)}</ol></nav></div>
 
 			<section className="classic-section" id="playing"><h2>Playing Crescendo</h2><p>The sheet deals faded notes from left to right. Each note tells you which mouse button to press:</p><div className="classic-rhythm-example"><div className="classic-note-staff">{Array.from({ length: data.sequence }, (_, index) => <span className={`classic-note ${index === 2 ? "classic-red-note" : ""}`} key={index}><i /><small>{index === 2 ? "Right" : "Left"}</small></span>)}</div><span className="classic-rhythm-legend"><i className="blue-dot" />Blue: left click <i className="red-dot" />Red: right click</span></div><p>Played notes fill in. Finish the sequence to land a crescendo, then keep going with the next sheet. The colours change each time.</p><ul><li><strong>Wrong click or off-beat hit:</strong> the sheet scatters and the streak resets. If you hit the bump, the blade is spared.</li><li><strong>Miss the bump:</strong> the sequence resets and the blade takes damage.</li><li><strong>Stop playing:</strong> after {data.lapseBeats} unplayed beats, the sequence expires. The next note bounces twice as fast during the last {data.warningBeats} beats as a warning.</li></ul></section>
@@ -81,6 +73,5 @@ export function CrescendoWiki({ variant }: { variant: "parchment" | "forge-wiki"
 			<section className="classic-section" id="achievements"><h2>Achievements</h2><table className="classic-table"><thead><tr><th>Achievement</th><th>Requirement</th></tr></thead><tbody><tr><td><a href={`${root}/achievements/human-metronome`}><strong>Human Metronome</strong></a></td><td>Land {data.metronomeHits} consecutive on-beat Crescendo hits.</td></tr></tbody></table></section>
 			<section className="classic-section classic-sources" id="sources"><h2>Sources</h2><ol><li>Crescendo hammer rules and rhythm sheet.</li><li>Normal skill tree and Crescendo da Capo upgrade data.</li><li>Achievement progress thresholds.</li></ol></section>
 			<NavigationBox /><div className="classic-categories">Categories: <a href={`${root}/hammers`}>Hammers</a><span>·</span><a href={`${root}/skills`}>Normal skill tree</a></div>
-		</article></div><footer className="classic-footer"><a href={root}>Wiki home</a><a href="/">Tiny Doom</a></footer>
-	</main>;
+	</WikiShell>;
 }

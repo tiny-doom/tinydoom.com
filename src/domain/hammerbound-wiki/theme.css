@@ -129,6 +129,15 @@
 .classic-navbox-more { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 17px; padding: 10px 12px; font-size: 12px; }
 .classic-categories { display: flex; align-items: center; gap: 8px; font-size: 12px; border: 1px solid var(--line); background: var(--table-row); padding: 7px 11px; margin-top: 24px; }
 .classic-footer { display: flex; gap: 20px; max-width: 1440px; padding: 18px 28px 28px 232px; margin: auto; font-size: 11px; }
+.classic-directory-items { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; padding: 2px 0 10px; }
+.classic-catalog-image { display: flex; align-items: center; justify-content: center; padding: 14px 0; }
+.classic-status { display: block; color: var(--muted); margin-top: 4px; }
+.classic-catalog-table th:first-child { width: 30%; }
+.classic-search-results { margin: 24px 0; padding: 0; list-style: none; }
+.classic-search-results li { margin-bottom: 22px; }
+.classic-search-results h2 { margin: 0; font: 24px var(--font-heading); }
+.classic-search-results small { display: block; color: var(--muted); margin: 2px 0 5px; }
+.classic-sources code { overflow-wrap: anywhere; }
 
 .classic-forge-wiki { --ink: var(--hb-p21); --paper: color-mix(in srgb, var(--hb-p8) 36%, var(--hb-p10)); --outside: var(--hb-p10); --link: var(--hb-p38); --muted: var(--hb-p15); --line: var(--hb-p12); --table-head: color-mix(in srgb, var(--hb-p12) 42%, var(--paper)); --table-row: color-mix(in srgb, var(--hb-p8) 20%, var(--paper)); }
 .classic-forge-wiki { --bar: var(--hb-p36); --bar-ink: var(--hb-p28); --backdrop-tint: color-mix(in srgb, var(--hb-p10) 20%, transparent); }
