@@ -9,9 +9,6 @@ import { WikiShell } from "./wiki-shell";
 import { WikiStructuredData } from "./wiki-structured-data";
 
 const root = "/wiki/hammerbound";
-const normalUpgrade = getWikiPage("skills", "crescendo");
-const voidUpgrade = getWikiPage("void-skills", "void-crescendo");
-if (!normalUpgrade || !voidUpgrade) throw new Error("Crescendo upgrade pages are missing from the wiki catalog");
 const metalInteractions: Record<string, ReactNode> = {
 	copper: "Play the sequence against its single bump.",
 	steel: "Notes chip armor before repairing the exposed bump. Match the beat and button for every chip.",
@@ -49,6 +46,9 @@ function Infobox() {
 }
 
 export function CrescendoWiki() {
+	const normalUpgrade = getWikiPage("skills", "crescendo");
+	const voidUpgrade = getWikiPage("void-skills", "void-crescendo");
+	if (!normalUpgrade || !voidUpgrade) throw new Error("Crescendo upgrade pages are missing from the wiki catalog");
 	return <WikiShell title={data.title} section={getWikiSection("hammers")} contents={contents.map(([id, title]) => ({ id, title }))}>
 			<WikiStructuredData title={data.title} description={data.description} href={`${root}/hammers/crescendo`} article />
 			<div className="classic-intro"><Infobox /><div className="classic-lead"><p><strong>Crescendo</strong> is a rhythm <a href={`${root}/hammers`}>hammer</a>. Instead of charging a swing or managing heat, you play a {data.sequence}-note sequence with left and right clicks. The last note is the crescendo.</p><p>Aim at the sword’s bump, match the next note’s colour and click on the beat. Crescendo uses no <a href={`${root}/streak-and-stamina/stamina`}>stamina</a>, and the sword’s temperature does not affect your hits.</p><p>Unlock it in the <a href={`${root}/skills/crescendo`}>normal skill tree</a> for <span className="classic-inline-currency"><Sprite src={data.art.marble} size={24} />{data.unlockCost.toLocaleString("en-US")}</span> marbles.</p></div><nav className="classic-toc" aria-label="Contents"><strong>Contents</strong><ol>{contents.map(([anchor, title]) => <li key={anchor}><a href={`#${anchor}`}>{title}</a></li>)}</ol></nav></div>
