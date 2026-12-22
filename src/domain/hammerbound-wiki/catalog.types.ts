@@ -98,6 +98,7 @@ export interface WikiTree {
 export interface WikiCatalog {
 	version: number;
 	sourceRevision: string;
+	skillTreeSky: { src: string; color: string; width: number; height: number };
 	trees: Record<string, WikiTree>;
 	homeIcon: WikiAsset | null;
 	sections: WikiSection[];

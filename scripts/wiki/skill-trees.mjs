@@ -1,4 +1,5 @@
 import path from "node:path";
+import { createCanvas } from "@napi-rs/canvas";
 import { sceneNodes, slug, value } from "./godot.mjs";
 
 const ICONS = "assets/visual/skill_icons";
@@ -6,7 +7,8 @@ const LAYOUT = "ui/upgrade_tree/layout.tscn";
 const NORMAL = "levels/upgrade_tree.tscn";
 const VOID = "mechanics/upgrade_tree/void_tree_nodes.tscn";
 const CHAIN = "mechanics/upgrade_tree/skill_chain.gd";
-const PADDING = 28;
+const PADDING = 4;
+const SKY_SCALE = 2;
 
 function vector(text) {
 	return text ? text.slice(text.indexOf("(") + 1, -1).split(",").map(Number) : [0, 0];
@@ -45,6 +47,31 @@ function chainLinks(from, to, spacing, sagRatio, maxSag) {
 	});
 }
 
+async function voidSky(layout, normal, images, source) {
+	const sheet = await images.copy("assets/visual/skill_tree/sparkles_dark_bg.png");
+	const starScript = await source("mechanics/upgrade_tree/void_star.gd");
+	const colors = starScript.match(/enum StarColor \{([^}]+)\}/)[1].split(",").map((entry) => entry.trim());
+	const overrides = new Map(sceneNodes(normal).filter((entry) => entry.parent === "Background/SkyParallax/Shinies").map((entry) => [entry.name, entry.properties]));
+	const stars = sceneNodes(layout).filter((entry) => entry.parent === "Background/SkyParallax/Shinies").map((entry) => ({ ...entry.properties, ...overrides.get(entry.name) }));
+	const xs = stars.map((star) => star.position[0]);
+	const ys = stars.map((star) => star.position[1]);
+	const left = Math.min(...xs) - 24;
+	const top = Math.min(...ys) - 24;
+	const canvas = createCanvas((Math.max(...xs) + 24 - left) * SKY_SCALE, (Math.max(...ys) + 24 - top) * SKY_SCALE);
+	const context = canvas.getContext("2d");
+	context.imageSmoothingEnabled = false;
+	const image = await images.load(sheet);
+	for (const star of stars) {
+		const color = Number(star.star_color ?? 0);
+		const small = Number(star.variant ?? 2) === 1;
+		const [sx, sy, size] = small ? [3 * color, 6, 3] : [6 * color, 0, 6];
+		context.globalAlpha = star.modulate?.[3] ?? 1;
+		context.drawImage(image, sx, sy, size, size, Math.round(star.position[0] - left - size / 2) * SKY_SCALE, Math.round(star.position[1] - top - size / 2) * SKY_SCALE, size * SKY_SCALE, size * SKY_SCALE);
+	}
+	if (colors.length < 6) throw new Error("void_star.gd StarColor enum changed");
+	return canvas;
+}
+
 export async function buildSkillTrees({ source, images, pages }) {
 	const optional = async (relative) => {
 		try {
@@ -72,6 +99,8 @@ export async function buildSkillTrees({ source, images, pages }) {
 		const file = `mechanics/upgrade_tree/upgrade_node_${size}.tscn`;
 		defaults[`res://${file}`] = { icon_size: size, ...node(await source(file), "UpgradeNode").properties };
 	}
+	const skyColor = value(layout.slice(layout.indexOf('[sub_resource type="Gradient" id="Gradient_dv3an"]')), "colors").slice(0, 3).map((channel) => Math.round(channel * 255).toString(16).padStart(2, "0")).join("");
+	const sky = { color: `#${skyColor}`, ...(await images.composite("skill-tree-sky.png", await voidSky(layout, normal, images, source), [await images.copy("assets/visual/skill_tree/sparkles_dark_bg.png")])) };
 	const trees = {};
 	for (const [section, file, seed] of [["skills", NORMAL, { "": [0, 0], UpgradeNodes: origin }], ["void-skills", VOID, { __root__: [origin[0] + voidOrigin[0], origin[1] + voidOrigin[1]], "": [origin[0] + voidOrigin[0], origin[1] + voidOrigin[1]] }]]) {
 		const scene = await source(file);
@@ -123,5 +152,5 @@ export async function buildSkillTrees({ source, images, pages }) {
 			sources: [LAYOUT, NORMAL, VOID, CHAIN].map((entry) => ({ file: path.posix.normalize(entry) })),
 		};
 	}
-	return trees;
+	return { sky: { src: sky.src, color: sky.color, width: sky.width, height: sky.height }, trees };
 }

@@ -2131,6 +2131,21 @@
       "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
     },
     {
+      "src": "/wiki/hammerbound/assets/game/skill_tree/sparkles_dark_bg.png",
+      "source": "assets/visual/skill_tree/sparkles_dark_bg.png",
+      "width": 48,
+      "height": 13,
+      "sha256": "2401c1b55014dfe7dea9406f6288442c374c70fbbe64bcad7d79ba634b0b8ac8",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "f0715b0388889d2de693598137e694df1d7a4907",
+        "author": "Lemonsaurus",
+        "message": "✨ Add animated void-star scene for the skill-tree sky\nA decorative star that reads one of six colours x three sizes from the sparkle\nsheet. Everything is slow and subtle: rotation eases between tiny random tilts,\nglow alpha and overall opacity wander randomly (stars fade in and out like a real\nsky), and TWINKLE occasionally dips through the transition frame to swap size. An\nanimation_intensity slider scales every effect's reach and frequency at once.\nColour + variant dropdowns and per-effect checkboxes; previewable in-editor.",
+        "order": 92
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
       "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/bgs/bg_brown.png",
       "source": "assets/visual/skill_icons/normal/small/bgs/bg_brown.png",
       "width": 32,

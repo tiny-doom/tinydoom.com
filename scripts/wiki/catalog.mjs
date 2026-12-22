@@ -10,8 +10,8 @@ const SKILL_ICONS = "assets/visual/skill_icons";
 const SECTIONS = [
 	["hammers", "Hammers", `${SKILL_ICONS}/normal/small/hammer/hammer_steel.png`, "Every hammer plays differently. You start with Pennyroyal and unlock the rest in the skill trees."],
 	["metals", "Sword metals", `${SKILL_ICONS}/normal/small/ingots/ingots_gold.png`, "Every sword is made of a metal. Fix it by hammering its bump flat; hitting anywhere else damages the blade. Pricier metals pay more, and most have a trick of their own."],
-	["skills", "Normal skill tree", `${SKILL_ICONS}/normal/small/earnings/coin_gold.png`, "Spend marbles here between runs to unlock hammers, metals, cooksmithing and more. Drag to look around, scroll to zoom, and click a skill to read about it."],
-	["void-skills", "Void skill tree", `${SKILL_ICONS}/void/small/epilogue/spiral.png`, "Spend Voidstars from prestige here. These upgrades stay with you for good. Drag to look around, scroll to zoom, and click a skill to read about it."],
+	["skills", "Normal skill tree", `${SKILL_ICONS}/normal/small/earnings/coin_gold.png`, "Spend marbles here between runs to unlock hammers, metals, cooksmithing and more. Drag or scroll to look around, and click a skill to read about it."],
+	["void-skills", "Void skill tree", `${SKILL_ICONS}/void/small/epilogue/spiral.png`, "Spend Voidstars from prestige here. These upgrades stay with you for good. Drag or scroll to look around, and click a skill to read about it."],
 	["cooksmithing", "Cooksmithing", `${SKILL_ICONS}/normal/small/cooksmithing/chef_hat.png`, "Sometimes a customer wants food instead of a sword, and sometimes something lands on your anvil just to be smashed. Every dish is its own little game."],
 	["smashing", "Blacksmashing", `${SKILL_ICONS}/normal/small/blacksmashing/broken_glass.png`, "Smash things on the anvil for extra marbles.", "cooksmithing"],
 	["streak-and-stamina", "Streak & stamina", `${SKILL_ICONS}/normal/small/furnace/flame_small.png`, "Your streak raises your pay. Stamina limits how often you can swing."],
@@ -414,6 +414,6 @@ export async function generateCatalog({ source, images, revision, crescendo }) {
 	await addPlayerGuides(pages, source);
 	await addHammerPages(pages, source);
 	addPlayerFacts(pages);
-	const trees = await buildSkillTrees({ source, images, pages });
-	return { version: 1, sourceRevision: revision, trees, homeIcon: await images.copy("assets/visual/branding/hammerbound_icon/32.png"), sections, pages };
+	const { sky: skillTreeSky, trees } = await buildSkillTrees({ source, images, pages });
+	return { version: 1, sourceRevision: revision, skillTreeSky, trees, homeIcon: await images.copy("assets/visual/branding/hammerbound_icon/32.png"), sections, pages };
 }
