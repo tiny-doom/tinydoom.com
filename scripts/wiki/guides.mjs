@@ -36,8 +36,8 @@ const METALS = {
 	gold: ["Gold is springy. Just when you think you're done, the bump can pop back up.", "After the finishing hit, the bump may pause and spring back. Wait for it, then fix it again. Every time it springs back, it gets less likely to happen again. Clicking during the bounce won't skip it."],
 	mithril: ["Mithril has two bumps on a seesaw. Push one down and the other goes up.", "Switch between the two bumps. Hitting the same one over and over only raises the other. Once the other bump is low enough, a finishing hit clears both. A Hex spell fixes both at once."],
 	kingsbane: ["Kingsbane is a pricey metal you unlock with Banesmithing.", "It has one bump that stays put. Hit it the way your hammer likes."],
-	nightsilver: ["Nightsilver is a metal from the void skill tree.", "It has one bump that stays put. It's worth more than most metals, so every fix pays well."],
-	voidstone: ["Voidstone is one of the most valuable metals, found deep in the void skill tree.", "It has one bump that stays put. Unlocking it adds Voidstone swords to your orders and changes the pile of ingots in the forge."],
+	nightsilver: ["Nightsilver is a metal from the void skill tree, second only to Voidstone in value.", "It has one bump that stays put, and every fix pays well."],
+	voidstone: ["Voidstone is the most valuable metal, found deep in the void skill tree.", "It has one bump that stays put. Unlocking it adds Voidstone swords to your orders and changes the pile of ingots in the forge."],
 };
 
 const FOOD = {
@@ -73,7 +73,7 @@ const SMASHABLES = {
 	safe: "A tough safe full of loot that pays very well.",
 };
 
-const SMASHING = ["Hit the object to smash it. Every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. If it falls off the edge, it's gone. Heavier things move less.", "The better your best sword metal, the more smashing pays. Some objects are full of loot and burst into a shower of marbles."];
+const SMASHING = ["Hit the object to smash it. Every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. If it falls off the edge, it's gone. Heavier things move less.", "The better your best metal, the more smashing pays. Some objects are full of loot and burst into a shower of marbles."];
 
 function percent(amount) {
 	return `${Number((amount * 100).toFixed(2))}%`;

@@ -707,57 +707,57 @@
     "id": "metals/copper",
     "title": "Copper",
     "summary": "Copper is the first metal you work with. It has one bump that stays put.",
-    "section": "Sword metals",
+    "section": "Metals",
     "href": "/wiki/hammerbound/metals/copper",
-    "keywords": "copper copper sword metals copper is the first metal you work with. it has one bump that stays put. toughness 30 worth 35 how it works nothing tricky here. hit the bump the way your hammer likes. "
+    "keywords": "copper copper metals copper is the first metal you work with. it has one bump that stays put. toughness 30 worth 35 how it works nothing tricky here. hit the bump the way your hammer likes. "
   },
   {
     "id": "metals/steel",
     "title": "Steel",
     "summary": "Steel has armor. Knock the armor off first, then fix the bump underneath.",
-    "section": "Sword metals",
+    "section": "Metals",
     "href": "/wiki/hammerbound/metals/steel",
-    "keywords": "steel steel sword metals steel has armor. knock the armor off first, then fix the bump underneath. toughness 50 worth 120 armor 5 how it works every hit on the armor knocks off one piece, however hard you swing, and works at any heat. armor hits don't fix the sword. with crescendo you still need the right beat and button. once the armor is gone, fix the bump as usual. "
+    "keywords": "steel steel metals steel has armor. knock the armor off first, then fix the bump underneath. toughness 50 worth 120 armor 5 how it works every hit on the armor knocks off one piece, however hard you swing, and works at any heat. armor hits don't fix the sword. with crescendo you still need the right beat and button. once the armor is gone, fix the bump as usual. "
   },
   {
     "id": "metals/gold",
     "title": "Gold",
     "summary": "Gold is springy. Just when you think you're done, the bump can pop back up.",
-    "section": "Sword metals",
+    "section": "Metals",
     "href": "/wiki/hammerbound/metals/gold",
-    "keywords": "gold gold sword metals gold is springy. just when you think you're done, the bump can pop back up. toughness 80 worth 500 springs back [0.4,0.1] how it works after the finishing hit, the bump may pause and spring back. wait for it, then fix it again. every time it springs back, it gets less likely to happen again. clicking during the bounce won't skip it. "
+    "keywords": "gold gold metals gold is springy. just when you think you're done, the bump can pop back up. toughness 80 worth 500 springs back [0.4,0.1] how it works after the finishing hit, the bump may pause and spring back. wait for it, then fix it again. every time it springs back, it gets less likely to happen again. clicking during the bounce won't skip it. "
   },
   {
     "id": "metals/mithril",
     "title": "Mithril",
     "summary": "Mithril has two bumps on a seesaw. Push one down and the other goes up.",
-    "section": "Sword metals",
+    "section": "Metals",
     "href": "/wiki/hammerbound/metals/mithril",
-    "keywords": "mithril mithril sword metals mithril has two bumps on a seesaw. push one down and the other goes up. toughness 100 worth 1500 how it works switch between the two bumps. hitting the same one over and over only raises the other. once the other bump is low enough, a finishing hit clears both. a hex spell fixes both at once. "
+    "keywords": "mithril mithril metals mithril has two bumps on a seesaw. push one down and the other goes up. toughness 100 worth 1500 how it works switch between the two bumps. hitting the same one over and over only raises the other. once the other bump is low enough, a finishing hit clears both. a hex spell fixes both at once. "
   },
   {
     "id": "metals/kingsbane",
     "title": "Kingsbane",
     "summary": "Kingsbane is a pricey metal you unlock with Banesmithing.",
-    "section": "Sword metals",
+    "section": "Metals",
     "href": "/wiki/hammerbound/metals/kingsbane",
-    "keywords": "kingsbane kingsbane sword metals kingsbane is a pricey metal you unlock with banesmithing. toughness 100 worth 3000 how it works it has one bump that stays put. hit it the way your hammer likes. "
+    "keywords": "kingsbane kingsbane metals kingsbane is a pricey metal you unlock with banesmithing. toughness 100 worth 3000 how it works it has one bump that stays put. hit it the way your hammer likes. "
   },
   {
     "id": "metals/nightsilver",
     "title": "Nightsilver",
-    "summary": "Nightsilver is a metal from the void skill tree.",
-    "section": "Sword metals",
+    "summary": "Nightsilver is a metal from the void skill tree, second only to Voidstone in value.",
+    "section": "Metals",
     "href": "/wiki/hammerbound/metals/nightsilver",
-    "keywords": "nightsilver nightsilver sword metals nightsilver is a metal from the void skill tree. toughness 90 worth 6000 how it works it has one bump that stays put. it's worth more than most metals, so every fix pays well. "
+    "keywords": "nightsilver nightsilver metals nightsilver is a metal from the void skill tree, second only to voidstone in value. toughness 90 worth 6000 how it works it has one bump that stays put, and every fix pays well. "
   },
   {
     "id": "metals/voidstone",
     "title": "Voidstone",
-    "summary": "Voidstone is one of the most valuable metals, found deep in the void skill tree.",
-    "section": "Sword metals",
+    "summary": "Voidstone is the most valuable metal, found deep in the void skill tree.",
+    "section": "Metals",
     "href": "/wiki/hammerbound/metals/voidstone",
-    "keywords": "voidstone voidstone sword metals voidstone is one of the most valuable metals, found deep in the void skill tree. toughness 120 worth 12000 how it works it has one bump that stays put. unlocking it adds voidstone swords to your orders and changes the pile of ingots in the forge. "
+    "keywords": "voidstone voidstone metals voidstone is the most valuable metal, found deep in the void skill tree. toughness 120 worth 12000 how it works it has one bump that stays put. unlocking it adds voidstone swords to your orders and changes the pile of ingots in the forge. "
   },
   {
     "id": "cooksmithing/steak",
@@ -813,7 +813,7 @@
     "summary": "A piggy bank full of loot that bursts into marbles when it breaks.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/piggy-bank",
-    "keywords": "piggy bank piggy bank blacksmashing a piggy bank full of loot that bursts into marbles when it breaks. toughness 60 pays 1 loot inside true how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best sword metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
+    "keywords": "piggy bank piggy bank blacksmashing a piggy bank full of loot that bursts into marbles when it breaks. toughness 60 pays 1 loot inside true how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
   },
   {
     "id": "smashing/hourglass",
@@ -821,7 +821,7 @@
     "summary": "An hourglass that spills sand as you smash it.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/hourglass",
-    "keywords": "hourglass hourglass blacksmashing an hourglass that spills sand as you smash it. toughness 40 pays 0.7 how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best sword metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
+    "keywords": "hourglass hourglass blacksmashing an hourglass that spills sand as you smash it. toughness 40 pays 0.7 how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
   },
   {
     "id": "smashing/vase",
@@ -829,7 +829,7 @@
     "summary": "A breakable vase. Keep it on the anvil while you smash it.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/vase",
-    "keywords": "vase vase blacksmashing a breakable vase. keep it on the anvil while you smash it. toughness 50 pays 0.8 how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best sword metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
+    "keywords": "vase vase blacksmashing a breakable vase. keep it on the anvil while you smash it. toughness 50 pays 0.8 how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
   },
   {
     "id": "smashing/snow-globe",
@@ -837,7 +837,7 @@
     "summary": "A snow globe that spills snow when you hit it.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/snow-globe",
-    "keywords": "snow globe snow globe blacksmashing a snow globe that spills snow when you hit it. toughness 50 pays 0.9 how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best sword metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
+    "keywords": "snow globe snow globe blacksmashing a snow globe that spills snow when you hit it. toughness 50 pays 0.9 how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
   },
   {
     "id": "smashing/teapot",
@@ -845,7 +845,7 @@
     "summary": "A teapot that splashes tea when you hit it.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/teapot",
-    "keywords": "teapot teapot blacksmashing a teapot that splashes tea when you hit it. toughness 55 pays 0.9 how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best sword metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
+    "keywords": "teapot teapot blacksmashing a teapot that splashes tea when you hit it. toughness 55 pays 0.9 how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
   },
   {
     "id": "smashing/watermelon",
@@ -853,7 +853,7 @@
     "summary": "A heavy watermelon that stays squashed on the anvil after the last hit.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/watermelon",
-    "keywords": "watermelon watermelon blacksmashing a heavy watermelon that stays squashed on the anvil after the last hit. toughness 45 pays 0.5 how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best sword metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
+    "keywords": "watermelon watermelon blacksmashing a heavy watermelon that stays squashed on the anvil after the last hit. toughness 45 pays 0.5 how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
   },
   {
     "id": "smashing/rubber-duck",
@@ -861,7 +861,7 @@
     "summary": "A rubber duck that always takes the same number of hits, however hard you swing.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/rubber-duck",
-    "keywords": "rubber duck rubber duck blacksmashing a rubber duck that always takes the same number of hits, however hard you swing. hits to break 4 pays 0.6 how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best sword metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
+    "keywords": "rubber duck rubber duck blacksmashing a rubber duck that always takes the same number of hits, however hard you swing. hits to break 4 pays 0.6 how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
   },
   {
     "id": "smashing/jewelry-box",
@@ -869,7 +869,7 @@
     "summary": "A jewelry box full of loot that bursts into marbles when it breaks.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/jewelry-box",
-    "keywords": "jewelry box jewelry box blacksmashing a jewelry box full of loot that bursts into marbles when it breaks. toughness 90 pays 2 loot inside true how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best sword metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
+    "keywords": "jewelry box jewelry box blacksmashing a jewelry box full of loot that bursts into marbles when it breaks. toughness 90 pays 2 loot inside true how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
   },
   {
     "id": "smashing/lute",
@@ -877,7 +877,7 @@
     "summary": "A light lute that plays musical notes when you hit it.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/lute",
-    "keywords": "lute lute blacksmashing a light lute that plays musical notes when you hit it. toughness 70 pays 1.5 how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best sword metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
+    "keywords": "lute lute blacksmashing a light lute that plays musical notes when you hit it. toughness 70 pays 1.5 how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
   },
   {
     "id": "smashing/beehive",
@@ -885,7 +885,7 @@
     "summary": "A beehive that lets loose a swarm of bees when it breaks.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/beehive",
-    "keywords": "beehive beehive blacksmashing a beehive that lets loose a swarm of bees when it breaks. toughness 80 pays 1.5 how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best sword metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
+    "keywords": "beehive beehive blacksmashing a beehive that lets loose a swarm of bees when it breaks. toughness 80 pays 1.5 how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
   },
   {
     "id": "smashing/marble-bust",
@@ -893,7 +893,7 @@
     "summary": "A heavy stone bust that takes a lot of hits.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/marble-bust",
-    "keywords": "marble bust marble bust blacksmashing a heavy stone bust that takes a lot of hits. toughness 150 pays 2.5 how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best sword metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
+    "keywords": "marble bust marble bust blacksmashing a heavy stone bust that takes a lot of hits. toughness 150 pays 2.5 how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
   },
   {
     "id": "smashing/church-bell",
@@ -901,7 +901,7 @@
     "summary": "A heavy bell that rings when you hit it.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/church-bell",
-    "keywords": "church bell church bell blacksmashing a heavy bell that rings when you hit it. toughness 220 pays 3.5 how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best sword metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
+    "keywords": "church bell church bell blacksmashing a heavy bell that rings when you hit it. toughness 220 pays 3.5 how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
   },
   {
     "id": "smashing/safe",
@@ -909,7 +909,7 @@
     "summary": "A tough safe full of loot that pays very well.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/safe",
-    "keywords": "safe safe blacksmashing a tough safe full of loot that pays very well. toughness 200 pays 5 loot inside true how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best sword metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
+    "keywords": "safe safe blacksmashing a tough safe full of loot that pays very well. toughness 200 pays 5 loot inside true how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
   },
   {
     "id": "streak-and-stamina/streak",

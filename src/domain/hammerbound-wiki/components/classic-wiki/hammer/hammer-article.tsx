@@ -19,7 +19,7 @@ export function HammerArticle({ page }: { page: WikiPage }) {
 	const contents = [
 		{ id: "playing", title: `Playing ${page.title}` },
 		...page.tables.map((table, index) => ({ id: `table-${index + 1}`, title: table.title })),
-		{ id: "metals", title: "Sword metals" },
+		...(page.metalInteractions ? [{ id: "metals", title: "Metals" }] : []),
 		{ id: "upgrades", title: "Unlocking and upgrades" },
 		...(achievements.length ? [{ id: "achievements", title: "Achievements" }] : []),
 	];

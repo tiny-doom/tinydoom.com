@@ -7,5 +7,7 @@ interface HammerMetalsProps {
 }
 
 export function HammerMetals({ interactions = {} }: HammerMetalsProps) {
-	return <section className="classic-section" id="metals"><h2>Sword metals</h2><p>Every metal has its own trick. Here’s how each one plays with this hammer.</p><table className="classic-table classic-metal-table"><thead><tr><th>Metal</th><th>With this hammer</th></tr></thead><tbody>{getWikiPages("metals").map((metal) => <tr key={metal.id}><td><CatalogItem entry={metal} /></td><td>{interactions[metal.slug] ?? metal.summary}</td></tr>)}</tbody></table></section>;
+	const metals = getWikiPages("metals").filter((metal) => interactions[metal.slug]);
+	if (!metals.length) return null;
+	return <section className="classic-section" id="metals"><h2>Metals</h2><p>This hammer treats a few metals differently.</p><table className="classic-table classic-metal-table"><thead><tr><th>Metal</th><th>With this hammer</th></tr></thead><tbody>{metals.map((metal) => <tr key={metal.id}><td><CatalogItem entry={metal} /></td><td>{interactions[metal.slug]}</td></tr>)}</tbody></table></section>;
 }

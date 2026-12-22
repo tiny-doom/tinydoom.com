@@ -316,17 +316,17 @@
       "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
     },
     {
-      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/blacksmashing/broken_glass.png",
-      "source": "assets/visual/skill_icons/normal/small/blacksmashing/broken_glass.png",
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/hammer/hammer_impact.png",
+      "source": "assets/visual/skill_icons/normal/small/hammer/hammer_impact.png",
       "width": 32,
       "height": 32,
-      "sha256": "4bb6f8626d7a34cc4d52a837194d4d6fb4cf29cdabc1bd7b7b2dd63e3f53df74",
+      "sha256": "60ad284daaf96b02a4f612736c4dba6056daf2d8fb4f52c65398c73f41ed9134",
       "provenance": "asset-pack",
       "commit": {
-        "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
+        "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
         "author": "Lemonsaurus",
-        "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
-        "order": 11
+        "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
+        "order": 49
       },
       "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
     },
@@ -522,6 +522,21 @@
         "author": "Lemonsaurus",
         "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
         "order": 49
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/blacksmashing/broken_glass.png",
+      "source": "assets/visual/skill_icons/normal/small/blacksmashing/broken_glass.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "4bb6f8626d7a34cc4d52a837194d4d6fb4cf29cdabc1bd7b7b2dd63e3f53df74",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
+        "author": "Lemonsaurus",
+        "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
+        "order": 11
       },
       "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
     },
@@ -1932,21 +1947,6 @@
         "author": "Lemonsaurus",
         "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
         "order": 100
-      },
-      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
-    },
-    {
-      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/hammer/hammer_impact.png",
-      "source": "assets/visual/skill_icons/normal/small/hammer/hammer_impact.png",
-      "width": 32,
-      "height": 32,
-      "sha256": "60ad284daaf96b02a4f612736c4dba6056daf2d8fb4f52c65398c73f41ed9134",
-      "provenance": "asset-pack",
-      "commit": {
-        "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
-        "author": "Lemonsaurus",
-        "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
-        "order": 49
       },
       "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
     },

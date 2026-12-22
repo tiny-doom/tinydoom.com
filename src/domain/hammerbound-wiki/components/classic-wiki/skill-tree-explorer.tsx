@@ -65,7 +65,6 @@ export function SkillTreeExplorer({ tree, nodes, currencyIcon }: { tree: WikiTre
 			context.globalAlpha = 1;
 			if (slab && tree.slab) context.drawImage(slab, tree.slab.x, tree.slab.y);
 			for (const edge of tree.edges) {
-				context.globalAlpha = edge.alternative ? 0.5 : 1;
 				for (const [x, y, rotation, kind] of edge.links) {
 					const [sx, sy, width, height] = kind === 0 ? tree.chain.ring : tree.chain.bar;
 					context.save();
@@ -104,21 +103,24 @@ export function SkillTreeExplorer({ tree, nodes, currencyIcon }: { tree: WikiTre
 
 	const tip = hovered && view ? tree.nodes.find((entry) => entry.id === hovered) : null;
 	const tipNode = tip ? nodes[tip.id] : null;
+	const tipBelow = Boolean(tip && view && view.y + (tip.position[1] - 34) * view.scale < 130);
 	return <div className="classic-tree" style={{ background: tree.sky }} ref={stage} onPointerDown={onPointerDown} onPointerMove={onPointerMove} onPointerUp={onPointerUp} onPointerCancel={onPointerUp}>
 		<div className="classic-tree-world" style={{ width: tree.width, height: tree.height, transform: view ? `translate(${view.x}px, ${view.y}px) scale(${view.scale})` : undefined, visibility: view ? "visible" : "hidden" }}>
 			<canvas ref={canvas} width={tree.width} height={tree.height} />
 			{tree.nodes.map((entry) => {
 				const page = nodes[entry.id];
-				return <a key={entry.id} href={page.href} className="classic-tree-node" style={{ left: entry.position[0], top: entry.position[1] }} aria-label={page.title} draggable={false}
+				const width = Math.max(...entry.layers.map((layer) => layer.width));
+				const height = Math.max(...entry.layers.map((layer) => layer.height));
+				return <a key={entry.id} href={page.href} className="classic-tree-node" style={{ left: entry.position[0] - width / 2, top: entry.position[1] - height / 2, width, height }} aria-label={page.title} draggable={false}
 					onClick={(event) => { if (drag.current?.moved) event.preventDefault(); }}
 					onPointerEnter={(event) => { if (event.pointerType === "mouse" && !drag.current?.moved) setHovered(entry.id); }}
 					onPointerLeave={() => setHovered((current) => current === entry.id ? null : current)}
 					onFocus={() => setHovered(entry.id)} onBlur={() => setHovered(null)}>
-					{entry.layers.map((layer) => <img key={layer.src} src={layer.src} width={layer.width} height={layer.height} alt="" draggable={false} style={{ left: -layer.width / 2, top: -layer.height / 2 }} />)}
+					{entry.layers.map((layer) => <img key={layer.src} src={layer.src} width={layer.width} height={layer.height} alt="" draggable={false} style={{ left: (width - layer.width) / 2, top: (height - layer.height) / 2 }} />)}
 				</a>;
 			})}
 		</div>
-		{tip && tipNode && view && <div className="classic-tree-tip game-card" role="tooltip" style={{ left: view.x + tip.position[0] * view.scale, top: view.y + (tip.position[1] - (tip.size === "large" ? 34 : 26)) * view.scale }}>
+		{tip && tipNode && view && <div className={`classic-tree-tip game-card${tipBelow ? " below" : ""}`} role="tooltip" style={{ left: view.x + tip.position[0] * view.scale, top: view.y + (tip.position[1] + (tipBelow ? 1 : -1) * (tip.size === "large" ? 34 : 26)) * view.scale }}>
 			<strong>{tipNode.title}</strong>
 			<span className="classic-tree-cost"><i style={{ width: currencyIcon.frame.width, height: currencyIcon.frame.height, backgroundImage: `url(${currencyIcon.src})`, backgroundPosition: `${-currencyIcon.frame.x}px ${-currencyIcon.frame.y}px` }} />{tipNode.cost}{tipNode.points > 1 && ` · ${tipNode.points} levels`}</span>
 			{tipNode.status && <span className="classic-tree-status">{tipNode.status}</span>}{tipNode.summary && <span>{tipNode.summary}</span>}

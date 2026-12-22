@@ -11,12 +11,10 @@ import { WikiStructuredData } from "./wiki-structured-data";
 
 const root = "/wiki/hammerbound";
 const metalInteractions: Record<string, ReactNode> = {
-	copper: "Play the tune on its one bump.",
 	steel: "Notes knock off the armor before they fix the bump. Every hit still needs the right beat and button.",
-	gold: "The bump can spring back. If it does, play the next tune.",
 	mithril: <>Switch between the two bumps. Notes fix a bit less here, but the {data.mercyNotes}th clean note on one sword finishes both bumps. A mistake resets that count.</>,
 };
-const contents = [["playing", "Playing Crescendo"], ["metals", "Sword metals"], ["upgrades", "Unlocking and upgrades"], ["achievements", "Achievements"]];
+const contents = [["playing", "Playing Crescendo"], ["metals", "Metals"], ["upgrades", "Unlocking and upgrades"], ["achievements", "Achievements"]];
 
 function Infobox() {
 	return <aside className="classic-infobox game-card" aria-label="Crescendo information">

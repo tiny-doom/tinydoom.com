@@ -103,6 +103,10 @@
 .classic-note { display: flex; align-items: center; flex-direction: column; gap: 7px; width: 45px; position: relative; }
 .classic-note i { width: 16px; height: 24px; display: block; background: var(--hb-p20); mask: url("/wiki/hammerbound/assets/note.png") center / 16px 24px no-repeat; image-rendering: pixelated; }
 .classic-red-note i { background: var(--hb-p44); }
+.classic-note:nth-child(1) i { transform: translateY(9px); }
+.classic-note:nth-child(2) i { transform: translateY(-9px); }
+.classic-note:nth-child(3) i { transform: translateY(0); }
+.classic-note:nth-child(4) i { transform: translateY(-18px); }
 .classic-note small { font-size: 11px; color: var(--muted); }
 .classic-rhythm-legend { display: flex; justify-content: center; align-items: center; gap: 7px; font-size: 11px; color: var(--muted); }
 .blue-dot, .red-dot { width: 6px; height: 6px; background: var(--hb-p20); display: inline-block; }
@@ -121,7 +125,7 @@
 .classic-inline-icon { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; flex: 0 0 32px; }
 .classic-tooltip { display: none; position: absolute; bottom: calc(100% + 4px); left: 50%; transform: translateX(-50%); width: 196px; padding: 0; z-index: 30; text-align: center; font: 14px/1.2 var(--font-game); filter: drop-shadow(0 4px 3px rgb(25 18 25 / 25%)); }
 .classic-tooltip > * { margin: 0 -8px; }
-.classic-tooltip > strong { display: block; margin-top: -9px; font-size: 16px; font-weight: 400; color: var(--hb-p43); border-bottom: 1px solid var(--hb-p41); padding: 0 0 3px; }
+.classic-tooltip > strong { display: block; margin-top: -9px; font-size: 16px; line-height: 1.15; font-weight: 400; color: var(--hb-p43); border-bottom: 1px solid var(--hb-p41); padding: 0 0 6px; }
 .classic-tooltip > span:last-child { display: block; margin-bottom: -9px; }
 .classic-tooltip::after { content: ""; position: absolute; top: 100%; left: 0; right: 0; height: 20px; }
 .classic-sources ol { padding-left: 22px; font-size: 12px; color: var(--muted); list-style: decimal; }
@@ -164,15 +168,15 @@
 .classic-tree:active { cursor: grabbing; }
 .classic-tree-world { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
 .classic-tree-world canvas { display: block; image-rendering: pixelated; }
-.classic-tree-node { position: absolute; width: 0; height: 0; }
+.classic-tree-node { position: absolute; }
 .classic-tree-node img { position: absolute; max-width: none; image-rendering: pixelated; pointer-events: none; }
-.classic-tree-node::after { content: ""; position: absolute; left: -16px; top: -16px; width: 32px; height: 32px; }
 .classic-tree-node:hover img, .classic-tree-node:focus-visible img { filter: brightness(1.18); }
 .classic-tree-tip { position: absolute; transform: translate(-50%, -100%); width: 196px; padding: 0; z-index: 3; text-align: center; font: 14px/1.2 var(--font-game); pointer-events: none; filter: drop-shadow(0 4px 3px rgb(25 18 25 / 25%)); }
+.classic-tree-tip.below { transform: translate(-50%, 0); }
 .classic-tree-tip > * { display: block; margin: 0 -8px; }
-.classic-tree-tip > strong { margin-top: -9px; font-size: 16px; font-weight: 400; color: var(--hb-p43); border-bottom: 1px solid var(--hb-p41); padding: 0 0 3px; }
+.classic-tree-tip > strong { margin-top: -9px; font-size: 16px; line-height: 1.15; font-weight: 400; color: var(--hb-p43); border-bottom: 1px solid var(--hb-p41); padding: 0 0 6px; }
 .classic-tree-tip > span:last-child { margin-bottom: -9px; }
-.classic-tree-cost { display: flex !important; justify-content: center; align-items: center; gap: 4px; padding: 3px 0; color: var(--hb-p39); }
+.classic-tree-cost { display: flex !important; justify-content: center; align-items: center; gap: 4px; padding: 5px 0 3px; color: var(--hb-p39); }
 .classic-tree-cost i { display: inline-block; image-rendering: pixelated; }
 .classic-tree-status { color: var(--hb-p44); }
 .classic-hatnote { margin: -12px 0 16px 1.6em; font-size: 12.5px; font-style: italic; color: var(--muted); }

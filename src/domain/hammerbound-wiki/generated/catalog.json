@@ -7749,7 +7749,7 @@
     "void-skills": {
       "width": 1592,
       "height": 289,
-      "sky": "#25143b",
+      "sky": "#140b20",
       "stars": {
         "src": "/wiki/hammerbound/assets/game/skill_tree/sparkles_dark_bg.png",
         "items": [
@@ -9516,7 +9516,7 @@
               "height": 48
             },
             {
-              "src": "/wiki/hammerbound/assets/game/skill_icons/void/large/darkness_grows/tinydoom_logo.png",
+              "src": "/wiki/hammerbound/assets/outlined/tinydoom_logo.png",
               "width": 48,
               "height": 48
             },
@@ -14950,7 +14950,7 @@
     },
     {
       "id": "metals",
-      "title": "Sword metals",
+      "title": "Metals",
       "href": "/wiki/hammerbound/metals",
       "intro": "Every sword is made of a metal. Fix it by hammering its bump flat; hitting anywhere else damages the blade. Pricier metals pay more, and most have a trick of their own.",
       "icon": {
@@ -15150,17 +15150,17 @@
       "href": "/wiki/hammerbound/smashing",
       "intro": "Smash things on the anvil for extra marbles.",
       "icon": {
-        "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/blacksmashing/broken_glass.png",
-        "source": "assets/visual/skill_icons/normal/small/blacksmashing/broken_glass.png",
+        "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/hammer/hammer_impact.png",
+        "source": "assets/visual/skill_icons/normal/small/hammer/hammer_impact.png",
         "width": 32,
         "height": 32,
-        "sha256": "4bb6f8626d7a34cc4d52a837194d4d6fb4cf29cdabc1bd7b7b2dd63e3f53df74",
+        "sha256": "60ad284daaf96b02a4f612736c4dba6056daf2d8fb4f52c65398c73f41ed9134",
         "provenance": "asset-pack",
         "commit": {
-          "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
+          "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
           "author": "Lemonsaurus",
-          "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
-          "order": 11
+          "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
+          "order": 49
         },
         "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
       },
@@ -18730,19 +18730,14 @@
       "summary": "Glows eerie purple; buying it rolls the credits. Unlocks when the boss is beaten.",
       "status": "planned",
       "icon": {
-        "src": "/wiki/hammerbound/assets/game/skill_icons/void/large/darkness_grows/tinydoom_logo.png",
+        "src": "/wiki/hammerbound/assets/outlined/tinydoom_logo.png",
         "source": "assets/visual/skill_icons/void/large/darkness_grows/tinydoom_logo.png",
         "width": 48,
         "height": 48,
-        "sha256": "8284780c89aa2902d1337d5eb53a61b48623920277b5bcb10860bd29bfe86302",
+        "sha256": "b4a66298b81a20daa8a8e999dbde93ea4a28dcdd243c6b16b2be251b571b4307",
         "provenance": "asset-pack",
-        "commit": {
-          "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
-          "author": "Lemonsaurus",
-          "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
-          "order": 100
-        },
-        "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+        "commit": null,
+        "reason": "Composited by the wiki generator from the listed game sprites."
       },
       "facts": [],
       "tables": [],
@@ -18835,7 +18830,7 @@
           {
             "title": "Nightsilver",
             "href": "/wiki/hammerbound/metals/nightsilver",
-            "kind": "sword metal"
+            "kind": "metal"
           }
         ]
       }
@@ -19239,7 +19234,7 @@
           {
             "title": "Voidstone",
             "href": "/wiki/hammerbound/metals/voidstone",
-            "kind": "sword metal"
+            "kind": "metal"
           }
         ]
       }
@@ -21685,7 +21680,7 @@
       "slug": "nightsilver",
       "href": "/wiki/hammerbound/metals/nightsilver",
       "title": "Nightsilver",
-      "summary": "Nightsilver is a metal from the void skill tree.",
+      "summary": "Nightsilver is a metal from the void skill tree, second only to Voidstone in value.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/game/skill_icons/void/large/ingots/ingot_nightsilver.png",
@@ -21838,7 +21833,7 @@
         {
           "title": "How it works",
           "paragraphs": [
-            "It has one bump that stays put. It's worth more than most metals, so every fix pays well."
+            "It has one bump that stays put, and every fix pays well."
           ],
           "sources": [
             {
@@ -21849,7 +21844,7 @@
       ],
       "hatnote": {
         "title": "Nightsilver",
-        "kind": "sword metal",
+        "kind": "metal",
         "others": [
           {
             "title": "Nightsilver",
@@ -21865,7 +21860,7 @@
       "slug": "voidstone",
       "href": "/wiki/hammerbound/metals/voidstone",
       "title": "Voidstone",
-      "summary": "Voidstone is one of the most valuable metals, found deep in the void skill tree.",
+      "summary": "Voidstone is the most valuable metal, found deep in the void skill tree.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/game/skill_icons/void/large/ingots/ingot_void.png",
@@ -22029,7 +22024,7 @@
       ],
       "hatnote": {
         "title": "Voidstone",
-        "kind": "sword metal",
+        "kind": "metal",
         "others": [
           {
             "title": "Voidstone",
@@ -22822,7 +22817,7 @@
           "title": "How it works",
           "paragraphs": [
             "Hit the object to smash it. Every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. If it falls off the edge, it's gone. Heavier things move less.",
-            "The better your best sword metal, the more smashing pays. Some objects are full of loot and burst into a shower of marbles."
+            "The better your best metal, the more smashing pays. Some objects are full of loot and burst into a shower of marbles."
           ],
           "sources": [
             {
@@ -22887,7 +22882,7 @@
           "title": "How it works",
           "paragraphs": [
             "Hit the object to smash it. Every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. If it falls off the edge, it's gone. Heavier things move less.",
-            "The better your best sword metal, the more smashing pays. Some objects are full of loot and burst into a shower of marbles."
+            "The better your best metal, the more smashing pays. Some objects are full of loot and burst into a shower of marbles."
           ],
           "sources": [
             {
@@ -22972,7 +22967,7 @@
           "title": "How it works",
           "paragraphs": [
             "Hit the object to smash it. Every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. If it falls off the edge, it's gone. Heavier things move less.",
-            "The better your best sword metal, the more smashing pays. Some objects are full of loot and burst into a shower of marbles."
+            "The better your best metal, the more smashing pays. Some objects are full of loot and burst into a shower of marbles."
           ],
           "sources": [
             {
@@ -23037,7 +23032,7 @@
           "title": "How it works",
           "paragraphs": [
             "Hit the object to smash it. Every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. If it falls off the edge, it's gone. Heavier things move less.",
-            "The better your best sword metal, the more smashing pays. Some objects are full of loot and burst into a shower of marbles."
+            "The better your best metal, the more smashing pays. Some objects are full of loot and burst into a shower of marbles."
           ],
           "sources": [
             {
@@ -23122,7 +23117,7 @@
           "title": "How it works",
           "paragraphs": [
             "Hit the object to smash it. Every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. If it falls off the edge, it's gone. Heavier things move less.",
-            "The better your best sword metal, the more smashing pays. Some objects are full of loot and burst into a shower of marbles."
+            "The better your best metal, the more smashing pays. Some objects are full of loot and burst into a shower of marbles."
           ],
           "sources": [
             {
@@ -23207,7 +23202,7 @@
           "title": "How it works",
           "paragraphs": [
             "Hit the object to smash it. Every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. If it falls off the edge, it's gone. Heavier things move less.",
-            "The better your best sword metal, the more smashing pays. Some objects are full of loot and burst into a shower of marbles."
+            "The better your best metal, the more smashing pays. Some objects are full of loot and burst into a shower of marbles."
           ],
           "sources": [
             {
@@ -23291,7 +23286,7 @@
           "title": "How it works",
           "paragraphs": [
             "Hit the object to smash it. Every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. If it falls off the edge, it's gone. Heavier things move less.",
-            "The better your best sword metal, the more smashing pays. Some objects are full of loot and burst into a shower of marbles."
+            "The better your best metal, the more smashing pays. Some objects are full of loot and burst into a shower of marbles."
           ],
           "sources": [
             {
@@ -23367,7 +23362,7 @@
           "title": "How it works",
           "paragraphs": [
             "Hit the object to smash it. Every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. If it falls off the edge, it's gone. Heavier things move less.",
-            "The better your best sword metal, the more smashing pays. Some objects are full of loot and burst into a shower of marbles."
+            "The better your best metal, the more smashing pays. Some objects are full of loot and burst into a shower of marbles."
           ],
           "sources": [
             {
@@ -23432,7 +23427,7 @@
           "title": "How it works",
           "paragraphs": [
             "Hit the object to smash it. Every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. If it falls off the edge, it's gone. Heavier things move less.",
-            "The better your best sword metal, the more smashing pays. Some objects are full of loot and burst into a shower of marbles."
+            "The better your best metal, the more smashing pays. Some objects are full of loot and burst into a shower of marbles."
           ],
           "sources": [
             {
@@ -23497,7 +23492,7 @@
           "title": "How it works",
           "paragraphs": [
             "Hit the object to smash it. Every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. If it falls off the edge, it's gone. Heavier things move less.",
-            "The better your best sword metal, the more smashing pays. Some objects are full of loot and burst into a shower of marbles."
+            "The better your best metal, the more smashing pays. Some objects are full of loot and burst into a shower of marbles."
           ],
           "sources": [
             {
@@ -23562,7 +23557,7 @@
           "title": "How it works",
           "paragraphs": [
             "Hit the object to smash it. Every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. If it falls off the edge, it's gone. Heavier things move less.",
-            "The better your best sword metal, the more smashing pays. Some objects are full of loot and burst into a shower of marbles."
+            "The better your best metal, the more smashing pays. Some objects are full of loot and burst into a shower of marbles."
           ],
           "sources": [
             {
@@ -23627,7 +23622,7 @@
           "title": "How it works",
           "paragraphs": [
             "Hit the object to smash it. Every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. If it falls off the edge, it's gone. Heavier things move less.",
-            "The better your best sword metal, the more smashing pays. Some objects are full of loot and burst into a shower of marbles."
+            "The better your best metal, the more smashing pays. Some objects are full of loot and burst into a shower of marbles."
           ],
           "sources": [
             {
@@ -23703,7 +23698,7 @@
           "title": "How it works",
           "paragraphs": [
             "Hit the object to smash it. Every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. If it falls off the edge, it's gone. Heavier things move less.",
-            "The better your best sword metal, the more smashing pays. Some objects are full of loot and burst into a shower of marbles."
+            "The better your best metal, the more smashing pays. Some objects are full of loot and burst into a shower of marbles."
           ],
           "sources": [
             {
@@ -26621,7 +26616,7 @@
     "utils/global/achievement_manager.gd": "8e94e92668352c45cb402bf0b4224fec354efa322e939c02bd197b231f0a4e27",
     "assets/visual/skill_icons/normal/small/ingots/ingots_gold.png": "44c8edf015579308f8e5e63bcddda16a73a7d7cd8c0faec5eda519d3d87da506",
     "assets/visual/skill_icons/normal/small/cooksmithing/chef_hat.png": "d6de5cf3e5493ba7f53cfc54df9059d06fe222658184a2dd97fb7e86a872d5d6",
-    "assets/visual/skill_icons/normal/small/blacksmashing/broken_glass.png": "4bb6f8626d7a34cc4d52a837194d4d6fb4cf29cdabc1bd7b7b2dd63e3f53df74",
+    "assets/visual/skill_icons/normal/small/hammer/hammer_impact.png": "60ad284daaf96b02a4f612736c4dba6056daf2d8fb4f52c65398c73f41ed9134",
     "assets/visual/skill_icons/void/small/earnings/crown.png": "c70849cace23562d64f9d41fa5ad038636e69f40f108122aec3c474590e21461",
     "assets/visual/skill_icons/normal/small/earnings/coin_gold.png": "80670ddb032ed53da9172ebd4d155b13e7a7c4ac520364a5317aa4f4ea41aebc",
     "assets/visual/skill_icons/void/small/epilogue/spiral.png": "b9b65aebe7a2fb5fa778f33af4229764a903843547edfadbd6877d49b39f8ce3",
@@ -26636,6 +26631,7 @@
     "assets/visual/skill_icons/normal/small/bellows/bellows_1.png": "08ca35a8533bae97fadf63457c7a195aaed7d08ef68263f4d24622d2921222c5",
     "assets/visual/skill_icons/normal/small/earnings/speech_bubble.png": "60701a8033ece7fbe162fc3e0f2770022b854c0fd63b951387c28ccdbbd0d56f",
     "assets/visual/skill_icons/normal/large/blacksmashing/bomb.png": "ec43b8cff8b5606fadb3c381078b99e4ff4317560bb54e6dc3e9d18ae1af568c",
+    "assets/visual/skill_icons/normal/small/blacksmashing/broken_glass.png": "4bb6f8626d7a34cc4d52a837194d4d6fb4cf29cdabc1bd7b7b2dd63e3f53df74",
     "assets/visual/skill_icons/normal/small/cooksmithing/spatula.png": "16516d1f8f546bde9731ec04a42e83d4266fed9c5cf0989efc437aaae549560f",
     "assets/visual/skill_icons/normal/small/blacksmashing/fist.png": "bcc23f3bb47a2c483e3aca15f749be175a025dda9fa7ac21b03d5e095cc00553",
     "assets/visual/skill_icons/normal/small/cooksmithing/crossed_utensils.png": "149f01d4664dc71c478072a09d243c5c8d37b5d76b6d7b6b17e086225a428713",
@@ -26781,7 +26777,6 @@
     "assets/visual/skill_icons/normal/small/hammer/hammer_blur.png": "73309bc32c896eaa497f79082899890bc3fe37502eba885f371f71131f216bec",
     "assets/visual/skill_icons/normal/large/bgs/bg_big_beige.png": "71009d7d1b93bd2a53963037eeb4f7c87ba5e1e5e4e9ee9643e7f9f14bd1e6ba",
     "assets/visual/skill_icons/normal/large/frames/frame_big_gold.png": "717f879e6401981c9124a00d49408a7db00fa32c30163d496649b06c727b48f0",
-    "assets/visual/skill_icons/normal/small/hammer/hammer_impact.png": "60ad284daaf96b02a4f612736c4dba6056daf2d8fb4f52c65398c73f41ed9134",
     "assets/visual/skill_icons/void/large/bgs/bg_big_dark.png": "3fc02ba1517a5f4d8cb012c1b17cdf8c54c97ef8f8fb4290df134eecda29d764",
     "assets/visual/skill_icons/void/large/frames/frame_big_purple.png": "b362cdfb64c15c9d38de4bf178f95d896805c998295f827b577a2b8602760745",
     "ui/hex/element_bar.tscn": "c423dd8973fa403659640b3dd51dbe6c86567955e78de33d1a16b8a4870d0d77",

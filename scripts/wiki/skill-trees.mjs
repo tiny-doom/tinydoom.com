@@ -1,4 +1,5 @@
 import path from "node:path";
+import { createCanvas } from "@napi-rs/canvas";
 import { sceneNodes, slug, value } from "./godot.mjs";
 
 const ICONS = "assets/visual/skill_icons";
@@ -7,7 +8,9 @@ const NORMAL = "levels/upgrade_tree.tscn";
 const VOID = "mechanics/upgrade_tree/void_tree_nodes.tscn";
 const CHAIN = "mechanics/upgrade_tree/skill_chain.gd";
 const PADDING = 28;
-const VOID_DARKEN = 0.82;
+const OUTLINED_ICONS = ["assets/visual/skill_icons/void/large/darkness_grows/tinydoom_logo.png"];
+const OUTLINE = [0xeb, 0xf3, 0xf8, 255];
+const VOID_DARKEN = 0.45;
 
 function vector(text) {
 	return text ? text.slice(text.indexOf("(") + 1, -1).split(",").map(Number) : [0, 0];
@@ -68,6 +71,24 @@ async function shinies(layout, normal, source) {
 	};
 }
 
+async function outlined(images, asset) {
+	const image = await images.load(asset);
+	const source = createCanvas(asset.width, asset.height);
+	source.getContext("2d").drawImage(image, 0, 0);
+	const pixels = source.getContext("2d").getImageData(0, 0, asset.width, asset.height);
+	const alpha = (x, y) => x >= 0 && y >= 0 && x < asset.width && y < asset.height ? pixels.data[(y * asset.width + x) * 4 + 3] : 0;
+	const result = source.getContext("2d").createImageData(asset.width, asset.height);
+	for (let y = 0; y < asset.height; y++) {
+		for (let x = 0; x < asset.width; x++) {
+			const index = (y * asset.width + x) * 4;
+			if (alpha(x, y)) result.data.set(pixels.data.subarray(index, index + 4), index);
+			else if ([[1, 0], [-1, 0], [0, 1], [0, -1]].some(([dx, dy]) => alpha(x + dx, y + dy))) result.data.set(OUTLINE, index);
+		}
+	}
+	source.getContext("2d").putImageData(result, 0, 0);
+	return images.composite(`outlined/${path.basename(asset.source)}`, source, [asset]);
+}
+
 export async function buildSkillTrees({ source, images, pages }) {
 	const optional = async (relative) => {
 		try {
@@ -117,10 +138,13 @@ export async function buildSkillTrees({ source, images, pages }) {
 				}
 				return null;
 			};
-			const icon = properties.icon.startsWith("res://") ? await optional(properties.icon.slice(6)) : await optional(`${ICONS}/${theme}/${size}/${properties.icon}`);
+			const original = properties.icon.startsWith("res://") ? await optional(properties.icon.slice(6)) : await optional(`${ICONS}/${theme}/${size}/${properties.icon}`);
+			const icon = original && OUTLINED_ICONS.includes(original.source) ? await outlined(images, original) : original;
 			const layers = [await shared("bgs", properties.background), icon, await shared("frames", properties.frame)].filter(Boolean).map(({ src, width, height }) => ({ src, width, height }));
 			const id = `${section}/${slug(properties.upgrade_id)}`;
-			if (!pages.some((page) => page.id === id)) throw new Error(`Skill tree node has no wiki page: ${id}`);
+			const page = pages.find((candidate) => candidate.id === id);
+			if (!page) throw new Error(`Skill tree node has no wiki page: ${id}`);
+			if (icon !== original && page.icon?.source === original.source) page.icon = icon;
 			nodes.push({ id, position: positions.get(entry.full), size, layers });
 		}
 		const ids = new Set(nodes.map((entry) => entry.id));

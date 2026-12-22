@@ -9,10 +9,10 @@ const ROOT = "/wiki/hammerbound";
 const SKILL_ICONS = "assets/visual/skill_icons";
 const SECTIONS = [
 	["hammers", "Hammers", `${SKILL_ICONS}/normal/small/hammer/hammer_steel.png`, "Every hammer plays differently. You start with Pennyroyal and unlock the rest in the skill trees."],
-	["metals", "Sword metals", `${SKILL_ICONS}/normal/small/ingots/ingots_gold.png`, "Every sword is made of a metal. Fix it by hammering its bump flat; hitting anywhere else damages the blade. Pricier metals pay more, and most have a trick of their own."],
+	["metals", "Metals", `${SKILL_ICONS}/normal/small/ingots/ingots_gold.png`, "Every sword is made of a metal. Fix it by hammering its bump flat; hitting anywhere else damages the blade. Pricier metals pay more, and most have a trick of their own."],
 	["currency", "Currency", null, "Marbles buy upgrades in the normal skill tree, Voidstars in the void skill tree."],
 	["cooksmithing", "Cooksmithing", `${SKILL_ICONS}/normal/small/cooksmithing/chef_hat.png`, "Sometimes a customer wants food instead of a sword. Every dish is its own little game."],
-	["smashing", "Blacksmashing", `${SKILL_ICONS}/normal/small/blacksmashing/broken_glass.png`, "Smash things on the anvil for extra marbles."],
+	["smashing", "Blacksmashing", `${SKILL_ICONS}/normal/small/hammer/hammer_impact.png`, "Smash things on the anvil for extra marbles."],
 	["achievements", "Achievements", `${SKILL_ICONS}/void/small/earnings/crown.png`, "Every achievement in the game, secret ones included."],
 	["skills", "Normal skill tree", `${SKILL_ICONS}/normal/small/earnings/coin_gold.png`, "Spend marbles here between runs to unlock hammers, metals, cooksmithing and more. Drag to look around, and click a skill to read about it."],
 	["void-skills", "Void skill tree", `${SKILL_ICONS}/void/small/epilogue/spiral.png`, "Spend Voidstars from prestige here. These upgrades stay with you for good. Drag to look around, and click a skill to read about it."],
@@ -74,7 +74,7 @@ function enumNames(text, name) {
 }
 
 function addHatnotes(pages, sections) {
-	const kinds = { hammers: "hammer", metals: "sword metal", skills: "skill", "void-skills": "void skill", cooksmithing: "dish", smashing: "smashable", "streak-and-stamina": "mechanic", currency: "currency", achievements: "achievement" };
+	const kinds = { hammers: "hammer", metals: "metal", skills: "skill", "void-skills": "void skill", cooksmithing: "dish", smashing: "smashable", "streak-and-stamina": "mechanic", currency: "currency", achievements: "achievement" };
 	const name = (title) => title.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z\d]+/g, " ").trim();
 	const entries = [...pages.map((page) => ({ target: page, title: page.title, href: page.href, kind: kinds[page.section] })), ...sections.map((section) => ({ target: section, title: section.title, href: section.href, kind: "section" }))];
 	const groups = Map.groupBy(entries, (entry) => name(entry.title));
