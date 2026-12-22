@@ -1,0 +1,410 @@
+@import "../../../public/wiki/hammerbound/assets/palette.css";
+
+@font-face {
+	font-family: "Wiki Pixellari";
+	src: url("/wiki/hammerbound/assets/Pixellari.ttf") format("truetype");
+	font-weight: 400;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: "Wiki Retrobit";
+	src: url("/wiki/hammerbound/assets/Retrobit.ttf") format("truetype");
+	font-weight: 400;
+	font-display: swap;
+}
+
+.hammerbound-wiki {
+	--ink: var(--hb-p10);
+	--paper: var(--hb-p34);
+	--accent: var(--hb-p24);
+	--muted: var(--hb-p39);
+	--line: var(--hb-p41);
+	--frame: url("/wiki/hammerbound/assets/skilltree_tooltip_frame.png");
+	--font-body: "Wiki Pixellari", sans-serif;
+	--font-heading: "Wiki Retrobit", sans-serif;
+	min-height: 100vh;
+	background: var(--paper);
+	color: var(--ink);
+	font-family: var(--font-body);
+	font-size: 18px;
+	line-height: 1.55;
+}
+
+.hammerbound-wiki * { box-sizing: border-box; }
+.hammerbound-wiki img { image-rendering: pixelated; flex-shrink: 0; }
+.hammerbound-wiki a { color: inherit; text-decoration: none; }
+.hammerbound-wiki a:focus-visible, .hammerbound-wiki summary:focus-visible { outline: 3px solid var(--hb-p20); outline-offset: 6px; }
+.hammerbound-wiki h1, .hammerbound-wiki h2, .hammerbound-wiki h3, .hammerbound-wiki p { margin: 0; }
+.hammerbound-wiki h1, .hammerbound-wiki h2, .hammerbound-wiki h3 { font-weight: 400; }
+.hammerbound-wiki h1, .hammerbound-wiki h2 { font-family: var(--font-heading); }
+.hammerbound-wiki section, .hammerbound-wiki details { scroll-margin-top: 28px; }
+.wiki-header { background: var(--hb-p24); color: var(--hb-p28); border-bottom: 4px solid var(--hb-p25); }
+.header-inner { max-width: 1272px; margin: auto; padding: 0 40px; height: 112px; display: flex; align-items: center; justify-content: space-between; }
+.brand { display: block; width: 155px; height: 100px; }
+.header-right { display: flex; align-items: center; gap: 55px; }
+.wiki-wordmark { font-family: var(--font-heading); font-size: 34px; letter-spacing: 5px; }
+.header-right a { font-size: 18px; color: var(--hb-p34); }
+.header-right a span { margin-left: 14px; }
+.wiki-layout { max-width: 1272px; margin: auto; padding: 42px 40px 0; display: grid; grid-template-columns: 176px minmax(0, 1fr); gap: 48px; }
+.wiki-nav { padding-top: 15px; }
+.nav-heading { color: var(--muted); font-size: 13px; letter-spacing: 2px; margin-bottom: 19px; }
+.nav-current { display: flex; gap: 5px; align-items: center; color: var(--accent) !important; margin: 0 -9px 24px; font-family: var(--font-heading); font-size: 16px; }
+.wiki-nav nav { display: grid; border-left: 1px solid var(--line); gap: 6px; }
+.wiki-nav nav a { display: flex; justify-content: space-between; padding: 8px 0 8px 18px; font-size: 16px; }
+.wiki-nav nav a:hover { color: var(--accent); }
+.wiki-nav nav span { color: var(--muted); font-size: 12px; }
+.nav-flourish { display: flex; align-items: center; gap: 9px; color: var(--muted); margin: 30px 0 22px; }
+.nav-flourish span { background: var(--line); height: 1px; flex: 1; }
+.nav-spoilers { font-size: 15px; color: var(--muted) !important; display: flex; justify-content: space-between; }
+.wiki-article { min-width: 0; }
+.breadcrumb { display: flex; gap: 12px; font-size: 14px; color: var(--muted); margin-bottom: 27px; }
+.breadcrumb > span:last-child { color: var(--ink); }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) 282px; gap: 38px; align-items: start; }
+.eyebrow { color: var(--accent); font-size: 13px; letter-spacing: 1.8px; display: flex; align-items: center; gap: 9px; padding-top: 12px; }
+.eyebrow > span { width: 6px; height: 6px; background: currentColor; }
+.hammerbound-wiki h1 { font-size: 58px; line-height: 1.15; letter-spacing: -1.8px; margin: 22px 0 12px; }
+.hero-tagline { font-size: 26px; line-height: 1.3; color: var(--accent); }
+.hero-summary { font-size: 18px; max-width: 410px; margin-top: 22px !important; line-height: 1.65; }
+.hammer-stage { position: relative; height: 212px; margin-top: 8px; display: flex; align-items: center; justify-content: center; }
+.hero-hammer { position: relative; z-index: 1; filter: drop-shadow(0 12px 0 rgb(25 18 25 / 10%)); width: 356px; height: 184px; }
+.hero-staff { position: absolute; inset: 20px -10px auto; opacity: 0.12; }
+.game-card { border: 42px solid transparent; border-image: var(--frame) 21 fill / 42px / 0 stretch; color: var(--hb-p10); font-family: var(--font-body); image-rendering: pixelated; }
+.stat-card { padding: 10px 2px 13px; text-align: center; margin-top: 0; font-size: 16px; }
+.stat-card h2 { font-family: var(--font-heading); color: var(--hb-p43); font-size: 22px; line-height: 1.3; }
+.card-divider { height: 1px; background: var(--hb-p41); margin: 12px 0; }
+.stat-icon { margin: 0 auto 4px; width: 96px; height: 96px; }
+.stat-card > p { font-size: 16px; margin: -1px 0 17px; }
+.stat-card dl { margin: 0; font-size: 15px; }
+.stat-card dl > div { display: flex; justify-content: space-between; padding: 5px 0; }
+.stat-card dt { color: var(--hb-p39); }
+.stat-card dd { margin: 0; }
+.card-cost { display: flex; gap: 8px; align-items: center; font-family: var(--font-heading); font-size: 21px; }
+.cost-unit { font: 14px var(--font-body); margin-left: auto; color: var(--hb-p39); }
+.currency-number { white-space: nowrap; }
+.currency-comma { font-family: Arial, sans-serif; font-size: 0.95em; }
+.article-body { margin-top: 26px; }
+.article-body > section { padding: 35px 0; border-top: 1px solid var(--line); }
+.section-heading { display: flex; align-items: center; gap: 15px; margin-bottom: 25px; }
+.section-index { font-size: 12px; color: var(--muted); }
+.section-heading h2 { font-size: 25px; line-height: 1.3; }
+.section-caption { color: var(--muted); font-size: 13px; margin-left: auto; }
+.play-body { display: grid; grid-template-columns: 1fr; gap: 25px; }
+.music-panel { padding: 28px 28px 20px; background: rgb(255 255 194 / 19%); border: 1px solid var(--line); }
+.rhythm { display: flex; align-items: center; justify-content: space-around; position: relative; height: 105px; }
+.rhythm::before { content: ""; position: absolute; inset: 12px 0 36px; background: repeating-linear-gradient(to bottom, transparent 0 11px, var(--hb-p39) 11px 12px); opacity: 0.5; }
+.rhythm-note { display: flex; flex-direction: column; align-items: center; gap: 11px; position: relative; width: 56px; }
+.rhythm-note:nth-child(2) { padding-bottom: 12px; }
+.rhythm-note:nth-child(3) { padding-bottom: 24px; }
+.rhythm-note:nth-child(4) { padding-bottom: 36px; }
+.note-glyph { display: block; width: 24px; height: 36px; background: var(--hb-p20); mask: url("/wiki/hammerbound/assets/note.png") center / 24px 36px no-repeat; image-rendering: pixelated; }
+.red-note .note-glyph { background: var(--hb-p44); }
+.signature-note::after { content: "✦"; position: absolute; color: var(--hb-p38); top: -24px; right: 0; font-size: 21px; }
+.beat-number { font-size: 12px; color: var(--hb-p39); }
+.click-legend { display: flex; justify-content: center; gap: 40px; color: var(--hb-p39); font-size: 15px; margin-top: 8px; }
+.click-legend > span { display: flex; align-items: center; gap: 8px; }
+.blue-dot, .red-dot { width: 7px; height: 7px; background: var(--hb-p20); display: inline-block; }
+.red-dot { background: var(--hb-p44); }
+.play-copy p { font-size: 18px; }
+.failure-copy { color: var(--muted); margin-top: 15px !important; font-size: 16px !important; }
+.mechanic-stats { display: grid; grid-template-columns: repeat(3, 1fr); margin-bottom: 24px; }
+.mechanic-stats > div { display: grid; gap: 5px; padding: 0 20px; border-left: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+.mechanic-stats > div:first-child { border-left: 0; padding-left: 0; }
+.big-stat { font-family: var(--font-heading); font-size: 35px; line-height: 1.5; color: var(--accent); }
+.big-stat small { font-size: 14px; margin-left: 7px; font-family: var(--font-body); }
+.mechanic-table { margin: 0; }
+.mechanic-table > div { display: flex; justify-content: space-between; padding: 11px 0; border-bottom: 1px dotted var(--line); font-size: 16px; }
+.mechanic-table dd { margin: 0; }
+.mechanic-table dt { color: var(--muted); }
+.metal-callout { display: grid; grid-template-columns: 96px 1fr; gap: 18px; align-items: center; }
+.metal-callout h3 { font-size: 25px; margin-bottom: 5px; }
+.metal-callout p { color: var(--muted); font-size: 17px; }
+.metal-stats { grid-column: 2; display: flex; gap: 40px; padding-top: 8px; }
+.metal-stats > span { font-size: 25px; color: var(--accent); }
+.metal-stats small { display: block; font-size: 13px; color: var(--muted); }
+.item-link-wrap { display: inline-block; position: relative; }
+.item-link { border-bottom: 1px dotted currentColor; color: var(--accent) !important; }
+.hover-card { display: none; position: absolute; bottom: calc(100% + 10px); left: -15px; width: 272px; padding: 5px 2px 10px; text-align: center; z-index: 10; filter: drop-shadow(3px 8px 0 rgb(25 18 25 / 16%)); }
+.hover-card::after { content: ""; position: absolute; height: 20px; top: 100%; left: 0; right: 0; }
+.item-link-wrap:hover .hover-card, .item-link-wrap:focus-within .hover-card { display: block; }
+.tooltip-title { display: block; color: var(--hb-p43); font: 21px var(--font-heading); border-bottom: 1px solid var(--hb-p41); padding-bottom: 10px; }
+.hover-card img { display: block; margin: 8px auto; }
+.tooltip-description { font: 17px/1.4 var(--font-body); display: block; }
+.unlock-content { display: flex; align-items: center; justify-content: space-between; gap: 30px; }
+.unlock-label { font-size: 12px; letter-spacing: 1.5px; color: var(--muted); }
+.unlock-content h3 { font-size: 28px; color: var(--accent); margin: 5px 0 6px; }
+.unlock-content p { font-size: 15px; color: var(--muted); }
+.unlock-price { display: flex; gap: 10px; align-items: center; font-family: var(--font-heading); font-size: 25px; white-space: nowrap; }
+.amplified { display: flex; gap: 17px; padding-top: 25px; margin-top: 25px; border-top: 1px dotted var(--line); }
+.amplified > span { color: var(--accent); font-size: 24px; }
+.amplified h3 { font-size: 20px; }
+.amplified p { color: var(--muted); font-size: 16px; margin-top: 5px; }
+.spoiler-block { margin: 15px 0 40px; border: 1px solid var(--line); }
+.spoiler-block summary { display: flex; align-items: center; gap: 18px; padding: 23px 25px; cursor: pointer; list-style: none; }
+.spoiler-block summary::-webkit-details-marker { display: none; }
+.spoiler-mark { font-size: 24px; color: var(--hb-p14); }
+.spoiler-block summary > span:nth-child(2) { font-size: 20px; }
+.spoiler-block small { display: block; font-size: 13px; color: var(--muted); }
+.reveal-label { margin-left: auto; color: var(--muted); font-size: 14px; white-space: nowrap; }
+.spoiler-content { display: flex; gap: 20px; align-items: center; padding: 0 25px 25px; }
+.spoiler-content p { font-size: 16px; margin-top: 4px; }
+.wiki-footer { display: flex; align-items: center; gap: 8px; border-top: 1px solid var(--line); padding: 20px 0 30px; font-size: 13px; color: var(--muted); }
+.wiki-footer > span:last-child { margin-left: auto; }
+
+/* Forge */
+.direction-forge { --paper: var(--hb-p10); --ink: var(--hb-p34); --accent: var(--hb-p38); --muted: var(--hb-p41); --line: var(--hb-p12); }
+.direction-forge .wiki-header { background: var(--hb-p10); border-bottom: 1px solid var(--hb-p12); }
+.direction-forge .header-inner { height: 120px; max-width: 1240px; }
+.direction-forge .header-right { color: var(--hb-p38); }
+.direction-forge .wiki-layout { max-width: 1240px; display: block; padding-top: 0; }
+.direction-forge .wiki-nav { display: flex; align-items: center; gap: 30px; height: 66px; padding: 0; border-bottom: 1px solid var(--line); }
+.direction-forge .nav-heading, .direction-forge .nav-flourish, .direction-forge .nav-spoilers { display: none; }
+.direction-forge .nav-current { margin: 0 auto 0 0; }
+.direction-forge .wiki-nav nav { display: flex; border: 0; gap: 23px; }
+.direction-forge .wiki-nav nav a { padding: 0; font-size: 15px; }
+.direction-forge .wiki-nav nav span { display: none; }
+.direction-forge .breadcrumb { margin: 24px 0 0; }
+.direction-forge .hero { position: relative; max-width: 1040px; margin: 0 auto; gap: 44px; grid-template-columns: minmax(0, 1fr) 300px; padding: 24px 0 34px; }
+.direction-forge .hero-copy, .direction-forge .stat-card { position: relative; }
+.direction-forge h1 { font-size: 72px; margin: 18px 0 15px; letter-spacing: -2px; color: var(--hb-p28); }
+.direction-forge .hero-tagline { color: var(--hb-p38); font-size: 30px; }
+.direction-forge .hero-summary { max-width: 490px; color: var(--hb-p41); }
+.direction-forge .hammer-stage { height: 164px; margin-top: 18px; justify-content: center; padding: 0; }
+.direction-forge .hero-hammer { width: 356px; height: 184px; filter: drop-shadow(0 10px 0 rgb(0 0 0 / 20%)); }
+.direction-forge .hero-staff { display: none; }
+.direction-forge .rhythm::before { background: repeating-linear-gradient(to bottom, transparent 0 11px, var(--hb-p38) 11px 12px); }
+.direction-forge .stat-card { margin-top: 22px; }
+.direction-forge .article-body { margin: 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 64px; }
+.direction-forge .article-body > section { padding: 33px 0; }
+.direction-forge .article-body .play-section { grid-column: 1 / -1; }
+.direction-forge .section-heading h2 { color: var(--hb-p28); }
+.direction-forge .section-index { color: var(--hb-p38); }
+.direction-forge .play-body { grid-template-columns: 1fr 1fr; align-items: center; gap: 64px; }
+.direction-forge .music-panel { background: var(--hb-p8); border-color: var(--hb-p12); }
+.direction-forge .click-legend { color: var(--hb-p34); }
+.direction-forge .mechanics-section { grid-row: span 2; }
+.direction-forge .mechanic-stats { margin: 35px 0 30px; }
+.direction-forge .big-stat { font-size: 30px; }
+.direction-forge .mechanic-stats > div { padding: 0 10px; font-size: 13px; }
+.direction-forge .mechanic-stats > div:first-child { padding-left: 0; }
+.direction-forge .section-caption { display: none; }
+.direction-forge .mechanic-table > div { padding: 16px 0; }
+.direction-forge .metal-callout { grid-template-columns: 96px 1fr; gap: 12px; }
+.direction-forge .metal-stats { grid-column: 2; padding: 0; }
+.direction-forge .unlock-content { gap: 10px; }
+.direction-forge .unlock-price { font-size: 20px; background: var(--hb-p34); color: var(--hb-p10); padding: 7px 11px; }
+.direction-forge .spoiler-block { grid-column: 1 / -1; background: var(--hb-p16); border-color: var(--hb-p14); }
+.direction-forge .wiki-footer { margin-top: 5px; }
+
+/* In-game */
+.direction-in-game { --paper: var(--hb-p39); --accent: var(--hb-p43); --muted: var(--hb-p39); --line: var(--hb-p41); background: var(--hb-p16); }
+.scene-hero { position: relative; min-height: 744px; overflow: hidden; background: var(--hb-p10); }
+.forge-scene { position: absolute; left: 50%; top: 0; width: 1440px; height: 744px; max-width: none; transform: translateX(-50%); }
+.direction-in-game .wiki-header { position: relative; z-index: 1; background: none; border: 0; }
+.direction-in-game .header-inner { max-width: 1320px; height: 124px; }
+.direction-in-game .header-right { color: var(--hb-p28); }
+.direction-in-game .header-right a { color: var(--hb-p28); }
+.scene-title { position: absolute; left: max(48px, calc(50% - 570px)); top: 188px; color: var(--hb-p28); text-shadow: 4px 4px 0 var(--hb-p10); }
+.scene-title .eyebrow { color: var(--hb-p34); padding: 0; letter-spacing: 2px; font-size: 14px; }
+.direction-in-game h1 { font-size: 86px; margin: 16px 0 13px; letter-spacing: -2px; }
+.scene-title > p { font-size: 30px; color: var(--hb-p38); }
+.scene-summary { position: absolute; left: max(48px, calc(50% - 570px)); top: 425px; width: 410px; padding: 0 4px 4px; font-size: 18px; line-height: 1.7; }
+.scene-stat { position: absolute; right: max(36px, calc(50% - 650px)); top: 154px; width: 292px; filter: drop-shadow(9px 12px 0 rgb(25 18 25 / 25%)); }
+.direction-in-game .stat-card { margin: 0; }
+.tree-ground { position: relative; overflow: clip; background: var(--hb-p16) url("/wiki/hammerbound/assets/bg_normal.png") center top / 3600px 588px repeat-y; image-rendering: pixelated; }
+.tree-map { position: relative; max-width: 1240px; margin: auto; padding: 58px 40px 0; }
+.tree-nav { position: relative; display: flex; justify-content: center; gap: 95px; padding-bottom: 82px; }
+.tree-nav::before { content: ""; position: absolute; top: 30px; left: 20%; right: 20%; height: 3px; background: var(--hb-p28); }
+.tree-nav a { position: relative; display: flex; align-items: center; flex-direction: column; gap: 13px; color: var(--hb-p28); font-size: 17px; text-shadow: 2px 2px 0 var(--hb-p33); }
+.tree-node { width: 64px; height: 64px; background: url("/wiki/hammerbound/assets/frame_iron.png") center / 64px 64px no-repeat; display: flex; align-items: center; justify-content: center; }
+.tree-nav a:hover .tree-node { filter: drop-shadow(0 0 6px var(--hb-p28)); }
+.tree-glyph { position: absolute; pointer-events: none; opacity: 1; }
+.glyph-one { top: 180px; left: -150px; }
+.glyph-two { right: -20px; top: 610px; }
+.glyph-three { left: 40px; bottom: 180px; }
+.direction-in-game .article-body { position: relative; margin: 0; display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: start; gap: 60px 72px; }
+.direction-in-game .article-body::before { content: ""; position: absolute; top: -45px; bottom: 150px; left: 54%; width: 3px; background: var(--hb-p28); }
+.direction-in-game .article-body > section, .direction-in-game .spoiler-block { position: relative; padding: 5px 8px 12px; border: 42px solid transparent; border-image: var(--frame) 21 fill / 42px / 0 stretch; color: var(--hb-p10); image-rendering: pixelated; }
+.direction-in-game .article-body > section::before { content: ""; position: absolute; top: 35px; right: -114px; width: 72px; height: 3px; background: var(--hb-p28); z-index: 0; }
+.direction-in-game .article-body > .metals-section::before, .direction-in-game .article-body > .unlock-section::before { right: auto; left: -114px; }
+.direction-in-game .article-body > .play-section::before { display: none; }
+.direction-in-game .play-section { grid-column: 1 / -1; margin: 0 90px; }
+.direction-in-game .section-heading { justify-content: center; gap: 12px; border-bottom: 1px solid var(--hb-p41); padding-bottom: 18px; margin-bottom: 22px; }
+.direction-in-game .section-heading h2 { color: var(--hb-p43); font-size: 26px; }
+.direction-in-game .section-index, .direction-in-game .section-caption { display: none; }
+.direction-in-game .play-body { display: grid; grid-template-columns: 1fr 1.1fr; align-items: center; gap: 30px; }
+.direction-in-game .music-panel { padding: 20px 8px 10px; border: 21px solid transparent; border-image: var(--frame) 21 fill / 21px / 0 stretch; background: none; image-rendering: pixelated; }
+.direction-in-game .click-legend { gap: 18px; font-size: 13px; }
+.direction-in-game .play-copy p { font-size: 16px; }
+.direction-in-game .failure-copy { font-size: 14px !important; }
+.direction-in-game .mechanics-section { margin-top: 30px; grid-row: span 2; }
+.direction-in-game .mechanic-stats { gap: 0; margin: 26px 0; }
+.direction-in-game .mechanic-stats > div { padding: 0 10px; font-size: 12px; }
+.direction-in-game .mechanic-stats > div:first-child { padding-left: 0; }
+.direction-in-game .big-stat { font-size: 28px; }
+.direction-in-game .mechanic-table > div { font-size: 15px; padding: 15px 0; }
+.direction-in-game .metals-section { margin-top: 105px; }
+.direction-in-game .metal-callout { grid-template-columns: 96px 1fr; gap: 14px; }
+.direction-in-game .metal-stats { grid-column: 1 / -1; justify-content: center; padding-top: 12px; }
+.direction-in-game .metal-callout p { font-size: 16px; }
+.direction-in-game .unlock-section { grid-column: 2; margin-top: -16px; }
+.direction-in-game .unlock-content { flex-direction: column; align-items: center; gap: 20px; text-align: center; }
+.direction-in-game .unlock-content h3 { font-size: 25px; }
+.direction-in-game .unlock-price { font-size: 25px; }
+.direction-in-game .amplified { padding-top: 22px; margin-top: 22px; gap: 12px; }
+.direction-in-game .spoiler-block { grid-column: 1 / -1; margin: 10px auto 20px; width: 75%; padding: 0; }
+.direction-in-game .spoiler-block summary { padding: 2px 5px; }
+.direction-in-game .spoiler-content { padding: 20px 5px 0; }
+.direction-in-game .wiki-footer { position: relative; margin-top: 15px; padding: 15px 0 25px; border: 0; color: var(--hb-p28); }
+.direction-in-game .wiki-footer a { margin-left: auto; font-size: 16px; text-shadow: 2px 2px 0 var(--hb-p33); }
+
+@media (min-width: 1500px) {
+	.direction-field-guide .wiki-layout { max-width: 1340px; gap: 60px; }
+}
+
+@media (max-width: 1050px) {
+	.wiki-layout { gap: 28px; grid-template-columns: 150px minmax(0, 1fr); padding-left: 28px; padding-right: 28px; }
+	.hero { gap: 24px; grid-template-columns: minmax(0, 1fr) 250px; }
+	.hammerbound-wiki h1 { font-size: 46px; }
+	.hero-hammer { width: 267px; height: 138px; }
+	.direction-forge .hero { gap: 30px; }
+	.direction-forge h1 { font-size: 65px; }
+	.direction-forge .play-body, .direction-forge .article-body { gap: 0 35px; }
+	.scene-title { left: 36px; }
+	.direction-in-game h1 { font-size: 65px; }
+	.scene-summary { left: 36px; width: 350px; }
+	.scene-stat { right: 24px; width: 270px; }
+	.tree-nav { gap: 60px; }
+	.direction-in-game .article-body { gap: 40px; }
+	.direction-in-game .play-section { margin: 0; }
+	.direction-in-game .play-body { grid-template-columns: 1fr; }
+	.direction-in-game .mechanic-stats { grid-template-columns: 1fr; gap: 18px; }
+	.direction-in-game .mechanic-stats > div { border: 0; padding: 0; }
+	.direction-in-game .metal-callout { grid-template-columns: 1fr; text-align: center; }
+	.direction-in-game .metal-callout > img { margin: auto; }
+}
+
+@media (max-width: 700px) {
+	.hammerbound-wiki { font-size: 17px; }
+	.header-inner { height: 104px; padding: 0 22px; }
+	.header-right { gap: 0; }
+	.wiki-wordmark { font-size: 24px; letter-spacing: 3px; }
+	.header-right a { display: none; }
+	.wiki-layout { display: block; padding: 22px 23px 0; }
+	.wiki-nav { display: none; }
+	.breadcrumb { font-size: 13px; gap: 10px; margin-bottom: 22px; }
+	.hero { display: flex; flex-direction: column; gap: 15px; }
+	.hero-copy { width: 100%; }
+	.eyebrow { font-size: 11px; padding-top: 3px; }
+	.hammerbound-wiki h1 { font-size: 44px; letter-spacing: -1px; margin: 19px 0 13px; }
+	.hero-tagline { font-size: 25px; }
+	.hero-summary { font-size: 17px; margin-top: 18px !important; }
+	.hammer-stage { height: 172px; margin-top: 12px; }
+	.hero-hammer { width: 267px; height: 138px; }
+	.hero-staff { inset: 20px 0 auto; }
+	.stat-card { width: 100%; padding: 10px 4px 9px; display: grid; grid-template-columns: 96px 1fr; gap: 0 16px; text-align: left; }
+	.stat-card h2 { grid-column: 1 / -1; text-align: center; font-size: 22px; }
+	.stat-card .card-divider { grid-column: 1 / -1; width: 100%; margin: 10px 0; }
+	.stat-icon { grid-column: 1; grid-row: 3 / 5; margin-top: 18px; }
+	.stat-card > p { grid-column: 2; margin: 3px 0 6px; font-size: 14px; }
+	.stat-card dl { grid-column: 2; font-size: 13px; }
+	.stat-card dl > div { padding: 3px 0; }
+	.card-cost { grid-column: 1 / -1; font-size: 19px; }
+	.article-body { margin-top: 29px; }
+	.article-body > section { padding: 28px 0; }
+	.section-heading { gap: 11px; margin-bottom: 20px; }
+	.section-heading h2 { font-size: 22px; }
+	.section-caption { display: none; }
+	.music-panel { padding: 23px 19px 19px; }
+	.click-legend { gap: 28px; font-size: 14px; }
+	.play-copy p { font-size: 17px; }
+	.failure-copy { font-size: 15px !important; }
+	.mechanic-stats { gap: 5px; }
+	.mechanic-stats > div { padding: 0 10px; font-size: 12px; line-height: 1.5; }
+	.big-stat { font-size: 26px; }
+	.big-stat small { font-size: 12px; margin-left: 3px; }
+	.mechanic-table > div { font-size: 15px; }
+	.metal-callout { grid-template-columns: 64px 1fr; gap: 15px; align-items: start; }
+	.metal-callout > img { width: 48px; height: 48px; margin-top: 10px; }
+	.metal-callout h3 { font-size: 24px; }
+	.metal-callout p { font-size: 16px; }
+	.metal-stats { gap: 30px; grid-column: 2; }
+	.metal-stats > span { font-size: 23px; }
+	.metal-stats small { font-size: 12px; }
+	.hover-card { left: -73px; width: 272px; }
+	.unlock-content { align-items: start; gap: 15px; flex-direction: column; }
+	.unlock-price { margin-top: 5px; }
+	.spoiler-block summary { padding: 18px 14px; gap: 12px; }
+	.spoiler-block summary > span:nth-child(2) { font-size: 17px; }
+	.spoiler-mark { font-size: 18px; }
+	.reveal-label { font-size: 12px; }
+	.spoiler-block small { font-size: 12px; }
+	.spoiler-content { gap: 10px; padding: 0 15px 20px; }
+	.wiki-footer { font-size: 12px; }
+	.direction-forge .header-inner { height: 112px; }
+	.direction-forge .wiki-layout { padding: 0 24px; }
+	.direction-forge .wiki-nav { height: 50px; }
+	.direction-forge .nav-current { font-size: 15px; }
+	.direction-forge .wiki-nav nav { display: none; }
+	.direction-forge .breadcrumb { margin-top: 22px; }
+	.direction-forge .hero { padding-top: 22px; padding-bottom: 32px; gap: 18px; }
+	.direction-forge h1 { font-size: 43px; }
+	.direction-forge .hero-tagline { font-size: 25px; }
+	.direction-forge .hero-summary { font-size: 17px; }
+	.direction-forge .hammer-stage { height: 170px; padding: 0; margin-top: 14px; justify-content: center; }
+	.direction-forge .hero-hammer { width: 267px; height: 138px; }
+	.direction-forge .stat-card { margin-top: 0; }
+	.direction-forge .article-body { display: block; }
+	.direction-forge .play-body { grid-template-columns: 1fr; gap: 23px; }
+	.direction-forge .article-body > section { padding: 30px 0; }
+	.direction-forge .mechanic-stats { margin: 20px 0; }
+	.direction-forge .big-stat { font-size: 26px; }
+	.direction-forge .metal-callout { grid-template-columns: 64px 1fr; gap: 15px; }
+	.direction-forge .metal-stats { grid-column: 2; gap: 28px; }
+	.direction-forge .unlock-content { gap: 12px; }
+	.direction-forge .unlock-price { font-size: 22px; }
+	.scene-hero { min-height: 1090px; background: var(--hb-p10) url("/wiki/hammerbound/assets/floor.png") center 496px / 704px 124px repeat; }
+	.forge-scene { width: 960px; height: 496px; }
+	.direction-in-game .header-inner { height: 112px; padding: 0 22px; }
+	.scene-title { top: 145px; left: 25px; right: 25px; text-shadow: 3px 3px 0 var(--hb-p10); }
+	.scene-title .eyebrow { font-size: 11px; }
+	.direction-in-game h1 { font-size: 45px; margin: 15px 0 10px; }
+	.scene-title > p { font-size: 23px; }
+	.scene-summary { top: 496px; left: 24px; width: calc(100% - 48px); padding: 0; font-size: 16px; }
+	.scene-stat { top: 712px; left: 24px; right: 24px; width: auto; transform: none; }
+	.direction-in-game .stat-card { padding: 0; }
+	.tree-map { padding: 35px 20px 0; }
+	.tree-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 25px 38px; padding-bottom: 50px; }
+	.tree-nav::before { top: 30px; bottom: 80px; width: auto; height: auto; background: none; border: 2px solid var(--hb-p28); }
+	.tree-nav a { gap: 8px; font-size: 15px; }
+	.glyph-one { top: 150px; left: -170px; }
+	.glyph-two { right: -20px; top: 800px; }
+	.glyph-three { left: -160px; bottom: 200px; }
+	.direction-in-game .article-body { display: block; }
+	.direction-in-game .article-body::before { top: 0; bottom: 80px; }
+	.direction-in-game .article-body > section { padding: 0 2px 4px; margin: 0 0 50px; }
+	.direction-in-game .article-body > section::before { display: none; }
+	.direction-in-game .section-heading { gap: 0; padding-bottom: 16px; margin-bottom: 20px; }
+	.direction-in-game .section-heading h2 { font-size: 21px; }
+	.direction-in-game .play-body { grid-template-columns: 1fr; gap: 21px; }
+	.direction-in-game .music-panel { border-width: 0; border-image: none; padding: 5px 0 15px; }
+	.direction-in-game .play-copy p { font-size: 16px; }
+	.direction-in-game .mechanic-stats { grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 18px 0; }
+	.direction-in-game .mechanic-stats > div { padding: 0; font-size: 11px; }
+	.direction-in-game .big-stat { font-size: 25px; }
+	.direction-in-game .big-stat small { font-size: 10px; }
+	.direction-in-game .mechanic-table > div { font-size: 13px; }
+	.direction-in-game .metal-callout { grid-template-columns: 48px 1fr; gap: 12px; text-align: left; }
+	.direction-in-game .metal-callout > img { margin: 7px 0 0; }
+	.direction-in-game .metal-callout h3 { font-size: 23px; }
+	.direction-in-game .metal-callout p { font-size: 15px; }
+	.direction-in-game .metal-stats { gap: 27px; padding-top: 15px; }
+	.direction-in-game .unlock-content p { font-size: 14px; }
+	.direction-in-game .spoiler-block { width: 100%; margin: 0; }
+	.direction-in-game .spoiler-block summary { gap: 10px; }
+	.direction-in-game .spoiler-block summary > span:nth-child(2) { font-size: 15px; }
+	.direction-in-game .reveal-label { font-size: 12px; }
+	.direction-in-game .wiki-footer { padding-top: 35px; gap: 25px; }
+	.direction-in-game .wiki-footer a { font-size: 14px; }
+
+}
