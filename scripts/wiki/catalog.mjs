@@ -1,24 +1,58 @@
 import path from "node:path";
 import { declarations, functionBody, label, literal, returnValue, sceneNodes, slug, value } from "./godot.mjs";
-import { addPlayerGuides } from "./guides.mjs";
+import { addPlayerFacts, addPlayerGuides } from "./guides.mjs";
 import { addHammerPages } from "./hammer-pages.mjs";
 
 const ROOT = "/wiki/hammerbound";
+const SKILL_ICONS = "assets/visual/skill_icons";
 const SECTIONS = [
-	["hammers", "Hammers"],
-	["metals", "Sword metals"],
-	["skills", "Normal skill tree"],
-	["void-skills", "Void skill tree"],
-	["swords", "Sword system"],
-	["cooking", "Cooking"],
-	["smashing", "Blacksmashing"],
-	["streak-and-stamina", "Streak & stamina"],
-	["currency", "Currency"],
-	["achievements", "Achievements"],
+	["hammers", "Hammers", `${SKILL_ICONS}/normal/small/hammer/hammer_steel.png`, "Every hammer plays differently. You start with Pennyroyal and unlock the rest in the skill trees."],
+	["metals", "Sword metals", `${SKILL_ICONS}/normal/small/ingots/ingots_gold.png`, "Swords come in different metals. Pricier metals pay more, and most have a trick of their own."],
+	["skills", "Normal skill tree", `${SKILL_ICONS}/normal/small/earnings/coin_gold.png`, "Spend marbles here between runs to unlock hammers, metals, cooking and more."],
+	["void-skills", "Void skill tree", `${SKILL_ICONS}/void/small/epilogue/spiral.png`, "Spend Voidstars from prestige here. These upgrades stay with you for good."],
+	["swords", "Sword system", `${SKILL_ICONS}/void/small/hero_blades/sword_shield_basic.png`, "How swords work: their shapes, how to fix them, and which metals customers order."],
+	["cooking", "Cooking", `${SKILL_ICONS}/normal/small/cooksmithing/chef_hat.png`, "Sometimes a customer wants food instead of a sword. Every dish is its own little game."],
+	["smashing", "Blacksmashing", `${SKILL_ICONS}/normal/small/blacksmashing/broken_glass.png`, "Smash things on the anvil for extra marbles."],
+	["streak-and-stamina", "Streak & stamina", `${SKILL_ICONS}/normal/small/furnace/flame_small.png`, "Your streak raises your pay. Stamina limits how often you can swing."],
+	["currency", "Currency", null, "Marbles buy upgrades in the normal skill tree, Voidstars in the void skill tree."],
+	["achievements", "Achievements", `${SKILL_ICONS}/void/small/earnings/crown.png`, "Every achievement in the game, secret ones included."],
 ];
+const ELEMENTS = "ui/hex/element_bar.tscn";
+const ACHIEVEMENT_ICONS = {
+	PHOTO_FINISH: `${SKILL_ICONS}/normal/small/hammer/hammer_blur.png`,
+	ONE_HIT_WONDER: `${SKILL_ICONS}/normal/small/hammer/hammer_impact.png`,
+	FLAWLESS: `${SKILL_ICONS}/normal/small/mercy/sword_kind.png`,
+	IN_THE_POCKET: `${SKILL_ICONS}/normal/small/furnace/flame_big.png`,
+	FIRST_BREAK: `${SKILL_ICONS}/void/small/darkness_grows/crack_purple.png`,
+	SCRAP_METAL_DEALER: `${SKILL_ICONS}/void/small/end/ingot_void_warped.png`,
+	MELTDOWN: `${SKILL_ICONS}/void/small/hammer/hammer_wildfire_remembered.png`,
+	OVERCHARGED: [ELEMENTS, "AtlasTexture_magic_icon"],
+	HAVE_AN_ICE_DAY: [ELEMENTS, "AtlasTexture_frost_icon"],
+	INSTANT_REGRET: `${SKILL_ICONS}/void/small/darkness_grows/cinder_purple.png`,
+	ROCK_BOTTOM: `${SKILL_ICONS}/normal/small/earnings/coin_copper.png`,
+	HIT_THE_GROUND_RUNNING: `${SKILL_ICONS}/normal/small/hammer/hammer_swing.png`,
+	ICARUS: `${SKILL_ICONS}/normal/small/furnace/sun.png`,
+	RUNNING_ON_FUMES: `${SKILL_ICONS}/normal/small/bellows/bellows_2.png`,
+	LUCKY_THIRTEEN: `${SKILL_ICONS}/normal/small/mercy/hand_gripping_hammer.png`,
+	DEJA_VU: `${SKILL_ICONS}/void/small/wisdom/two_suns.png`,
+	MARBLE_RAIN: `${SKILL_ICONS}/normal/small/earnings/coin_gold.png`,
+	HUMAN_METRONOME: `${SKILL_ICONS}/void/small/game_changer/anvil_musical.png`,
+	CAN_OPENER: `${SKILL_ICONS}/normal/small/ingots/ingots_steel.png`,
+	BOING: `${SKILL_ICONS}/normal/small/ingots/ingots_gold.png`,
+	FIRST_FIX: `${SKILL_ICONS}/normal/small/hammer/hammer_copper.png`,
+	LIFETIME_SERVICE: `${SKILL_ICONS}/normal/small/mercy/seal_royal.png`,
+	MARBLE_PILE: `${SKILL_ICONS}/void/small/wisdom/coins_ghostly.png`,
+	MARBLE_MILLIONAIRE: `${SKILL_ICONS}/void/small/earnings/diamond.png`,
+	ALL_IN: `${SKILL_ICONS}/normal/small/earnings/handshake.png`,
+	CLIMBING_THE_TREE: `${SKILL_ICONS}/void/small/epilogue/mountain_gold.png`,
+	LOST_IN_THE_VOID: `${SKILL_ICONS}/void/small/epilogue/sun_purple.png`,
+	UNION_BREAK: `${SKILL_ICONS}/normal/small/furnace/moon.png`,
+	BOOKWORM: `${SKILL_ICONS}/void/small/game_changer/brain_radiating.png`,
+};
+const MARBLE_TIERS = { PEBBLE: "Pebble", TRIBLE: "Trible", EMERARBLE: "Emerarble", MARBLE: "Marble", STARBLE: "Starble", SPARKLE: "Sparkle" };
 
 function plain(text) {
-	return text.replace(/\[\/?[^\]]+\]/g, "").replaceAll("**", "").replaceAll("`", "").trim();
+	return text.replace(/\[\/?[^\]]+\]/g, "").replace(/\*\*(.+?)\*\*/g, "$1").replaceAll("`", "").trim();
 }
 
 function markdownRows(text) {
@@ -30,13 +64,26 @@ function introduction(text, heading) {
 	return plain(after.split("\n").find((line) => /^[\p{L}]/u.test(line) && !line.startsWith("Source:")) ?? "");
 }
 
+function marbleAmount(amount) {
+	return amount < 1_000_000 ? amount.toLocaleString("en-US") : new Intl.NumberFormat("en-US", { notation: "compact", compactDisplay: "long" }).format(amount);
+}
+
 function enumNames(text, name) {
 	return text.match(new RegExp(`enum ${name} \\{([^}]+)\\}`))[1].split(",").map((entry) => entry.trim()).filter(Boolean);
 }
 
 export async function generateCatalog({ source, images, revision, crescendo }) {
 	const pages = [];
-	const sections = SECTIONS.map(([id, title]) => ({ id, title, href: `${ROOT}/${id}` }));
+	const sections = [];
+	for (const [id, title, icon, intro] of SECTIONS) sections.push({ id, title, href: `${ROOT}/${id}`, intro, icon: icon && await images.copy(icon) });
+	const atlasIcon = async (sceneFile, id) => {
+		const scene = await source(sceneFile);
+		const block = scene.match(new RegExp(`\\[sub_resource type="AtlasTexture" id="${id}"\\]\\natlas = ExtResource\\("([^"]+)"\\)\\nregion = Rect2\\(([^)]+)\\)`));
+		const texture = scene.match(new RegExp(`\\[ext_resource type="Texture2D"[^\\n]*path="res://([^"]+)"[^\\n]*id="${block[1]}"`))[1];
+		const [x, y, width, height] = block[2].split(",").map(Number);
+		const asset = await images.copy(texture);
+		return asset && { ...asset, frame: { x, y, width, height } };
+	};
 	const sourceRefs = (file, symbol) => [{ file, ...(symbol ? { symbol } : {}) }];
 	const fact = (name, amount, file, symbol, unit) => ({ label: name, value: amount, ...(unit ? { unit } : {}), sources: sourceRefs(file, symbol) });
 	const id = (section, key) => `${section}/${key}`;
@@ -163,7 +210,17 @@ export async function generateCatalog({ source, images, revision, crescendo }) {
 			page.facts.push(...factsFrom(await source(file), file, stats, properties, sceneFile));
 		}
 	}
-	add("swords", "shapes", "Sword shapes", "", { facts: [fact("Shapes", enumNames(sword, "Shape").map(label), swordFile, "Shape")], relations: pages.filter((page) => page.section === "metals").map((page) => ({ id: page.id, kind: "related" })), sources: sourceRefs(swordFile, "Shape") });
+	const swordScene = "mechanics/forge/sword/sword.tscn";
+	const bump = (await source(swordScene)).match(/\[sub_resource type="AtlasTexture"[^\n]*\]\n(?:[^\n]+\n)*?region = Rect2\(([^)]+)\)/)[1].split(",").map(Number);
+	const sheetPattern = sword.match(/"res:\/\/(assets\/visual\/swords\/sword_%s_%s\.png)"/)[1];
+	const swordGallery = [];
+	for (const shape of Object.values(value(sword, "SHAPE_NAMES"))) {
+		for (const metal of Object.values(metalNames)) {
+			const sheet = await images.copy(sheetPattern.replace("%s", metal).replace("%s", shape));
+			if (sheet) swordGallery.push({ title: label(metal), caption: label(shape), icon: { ...sheet, frame: { x: bump[0], y: bump[1], width: bump[2], height: bump[3] } } });
+		}
+	}
+	add("swords", "shapes", "Sword shapes", "", { gallery: { title: "Every sword", items: swordGallery }, facts: [fact("Shapes", enumNames(sword, "Shape").map(label), swordFile, "Shape")], relations: pages.filter((page) => page.section === "metals").map((page) => ({ id: page.id, kind: "related" })), sources: [...sourceRefs(swordFile, "Shape"), ...sourceRefs(swordScene, "bump")] });
 	add("swords", "repair", "Sword repair", "", { facts: factsFrom(sword, swordFile, [["good_heat_min", "Default good heat minimum"], ["good_heat_max", "Default good heat maximum"], ["bad_hits_remaining", "Default bad-hit tolerance"]]), relations: [{ id: "hammers/pennyroyal", kind: "related" }, { id: "streak-and-stamina/stamina", kind: "related" }], sources: sourceRefs(swordFile) });
 
 	const foodFile = "mechanics/forge/cooking/food_order.gd";
@@ -247,9 +304,29 @@ export async function generateCatalog({ source, images, revision, crescendo }) {
 	const currencyFile = "mechanics/currency/marbles_container.gd";
 	const currency = await source(currencyFile);
 	const denominations = value(currency, "MARBLE_VALUES");
-	add("currency", "marbles", "Marbles", "", { facts: [fact("Starting balance", value(state, "total_currency"), stateFile, "total_currency", "marbles")], tables: [{ title: "Denominations", columns: ["Value", "Marble"], rows: Object.entries(denominations).map(([amount, name]) => [Number(amount), label(name)]), sources: sourceRefs(currencyFile, "MARBLE_VALUES") }], sources: sourceRefs(currencyFile) });
+	const gallery = [];
+	const marbleSources = [];
+	for (const [tier, sceneFile] of Object.entries(value(currency, "TIER_SCENES"))) {
+		const scenePath = sceneFile.match(/res:\/\/([^"]+)/)[1];
+		const scene = await source(scenePath);
+		const sheet = scene.match(/\[ext_resource type="Texture2D"[^\n]*path="res:\/\/([^"]+)"/)[1];
+		const columns = Number(scene.match(/^hframes = (\d+)/m)[1]);
+		const scriptFile = scenePath.replace(/\.tscn$/, ".gd");
+		const types = [...(await source(scriptFile)).matchAll(/MarbleType\.(\w+):\s*\{"frame": (\d+), "value": ([\d_]+)\}/g)];
+		const asset = await images.copy(sheet);
+		const width = asset.width / columns;
+		for (const [, name, frame, amount] of types) {
+			if (denominations[Number(amount.replaceAll("_", ""))] !== name) throw new Error(`Marble ${name} missing from MARBLE_VALUES`);
+			gallery.push({ title: MARBLE_TIERS[tier], caption: marbleAmount(Number(amount.replaceAll("_", ""))), icon: { ...asset, frame: { x: Number(frame) * width, y: 0, width, height: asset.height } } });
+		}
+		marbleSources.push(...sourceRefs(scenePath), ...sourceRefs(scriptFile, "TYPE_INFO"));
+	}
+	if (gallery.length !== Object.keys(denominations).length) throw new Error("Marble gallery does not cover every denomination");
+	add("currency", "marbles", "Marbles", "", { facts: [fact("Starting balance", value(state, "total_currency"), stateFile, "total_currency", "marbles")], gallery: { title: "Every marble", items: gallery }, sources: [...sourceRefs(currencyFile, "MARBLE_VALUES"), ...marbleSources] });
 	const prestigeBody = functionBody(state, "prestige_reward");
-	add("currency", "voidstars", "Voidstars", "", { facts: [fact("Prestige earnings divisor", Number(prestigeBody.match(/\/\s*([\d_]+(?:\.\d+)?)/)[1].replaceAll("_", "")), stateFile, "prestige_reward", "marbles")], relations: [{ id: "skills/prestige", kind: "related" }], sources: sourceRefs(stateFile, "prestige_reward") });
+	const divisor = Number(prestigeBody.match(/\/\s*([\d_]+(?:\.\d+)?)/)[1].replaceAll("_", ""));
+	const earnings = [1, 10, 100, 1_000, 10_000].map((factor) => divisor * factor);
+	add("currency", "voidstars", "Voidstars", "", { facts: [fact("Prestige earnings divisor", divisor, stateFile, "prestige_reward", "marbles")], tables: [{ title: "How many Voidstars?", columns: ["Marbles earned in the climb", "Voidstars"], rows: earnings.map((amount) => [amount, Math.floor(Math.sqrt(amount / divisor))]), sources: sourceRefs(stateFile, "prestige_reward") }], relations: [{ id: "skills/prestige", kind: "related" }], sources: sourceRefs(stateFile, "prestige_reward") });
 
 	const achievementsFile = "utils/global/achievement_manager.gd";
 	const achievements = await source(achievementsFile);
@@ -260,7 +337,10 @@ export async function generateCatalog({ source, images, revision, crescendo }) {
 		const [apiName, title, description, hidden] = row;
 		if (!(apiName in thresholds)) throw new Error(`Steam achievement missing from game thresholds: ${apiName}`);
 		const summary = thresholds[apiName] > 1 ? description.replace(/\b(?:\d[\d,]*|three)\b/i, thresholds[apiName].toLocaleString("en-US")) : description;
+		const iconSpec = ACHIEVEMENT_ICONS[apiName.replace(/^ACH_/, "")];
+		if (!iconSpec) throw new Error(`Achievement has no wiki icon: ${apiName}`);
 		add("achievements", slug(apiName.replace(/^ACH_/, "")), title, summary, {
+			icon: Array.isArray(iconSpec) ? await atlasIcon(...iconSpec) : await images.copy(iconSpec),
 			facts: [fact("Progress target", thresholds[apiName], achievementsFile, "THRESHOLDS"), fact("Hidden on Steam", hidden === "yes", achievementDocs, apiName)],
 			sources: [...sourceRefs(achievementsFile, apiName), ...sourceRefs(achievementDocs, apiName)],
 		});
@@ -268,12 +348,14 @@ export async function generateCatalog({ source, images, revision, crescendo }) {
 
 	const spawnLevels = value(state, "METAL_SPAWN_LEVELS");
 	const spawnMetals = [...new Set(spawnLevels.flatMap((row) => Object.keys(row)))].sort((left, right) => Number(left) - Number(right));
-	add("swords", "orders", "Sword orders", "", { tables: [{ title: "Metal spawn pools", columns: ["Level", ...spawnMetals.map((metal) => `${label(Object.values(metalNames)[Number(metal)])} weight`)], rows: spawnLevels.map((row, index) => [index, ...spawnMetals.map((metal) => row[metal] ?? 0)]), sources: sourceRefs(stateFile, "METAL_SPAWN_LEVELS") }], sources: sourceRefs(stateFile, "METAL_SPAWN_LEVELS") });
-	const marble = await images.copy("assets/visual/ui/marbles_round_small.png");
-	const marbleFrames = value(await source("mechanics/currency/pebble.tscn"), "hframes");
+	const spawnNotes = state.slice(state.indexOf("const METAL_SPAWN_LEVELS")).split("\n").slice(1, spawnLevels.length + 1).map((line) => line.match(/#\s*(.+)$/)?.[1].trim());
+	if (spawnNotes.some((note) => !note)) throw new Error("Every METAL_SPAWN_LEVELS row needs a comment naming its upgrade");
+	const spawnLabel = (note) => note.startsWith("base") ? "At the start" : `After ${note.replace(/^(\w+?)(smithing| orders)/, (_, metal, kind) => `${label(metal)}${kind}`)}`;
+	add("swords", "orders", "Sword orders", "", { tables: [{ title: "Which metals get ordered", columns: ["Upgrades bought", ...spawnMetals.map((metal) => label(Object.values(metalNames)[Number(metal)]))], rows: spawnLevels.map((row, index) => [spawnLabel(spawnNotes[index]), ...spawnMetals.map((metal) => row[metal] ? `${row[metal]}%` : "")]), sources: sourceRefs(stateFile, "METAL_SPAWN_LEVELS") }], sources: sourceRefs(stateFile, "METAL_SPAWN_LEVELS") });
 	const stamina = await images.copy("assets/visual/ui/stamina_bar.png");
 	const pageIcons = {
-		"currency/marbles": marble ? { ...marble, frame: { x: 0, y: 0, width: marble.width / marbleFrames, height: marble.height } } : null,
+		"currency/marbles": gallery.find((item) => item.title === "Marble").icon,
+		"skills/prestige": await images.copy(`${SKILL_ICONS}/stars/star_light_pink.png`),
 		"currency/voidstars": await images.copy("assets/visual/skill_icons/stars/star_light_pink_small.png"),
 		"streak-and-stamina/streak": await images.copy("assets/visual/skill_icons/normal/small/furnace/flame_small.png"),
 		"streak-and-stamina/stamina": stamina ? { ...stamina, frame: { x: 0, y: 0, width: 107, height: 16 } } : null,
@@ -282,6 +364,7 @@ export async function generateCatalog({ source, images, revision, crescendo }) {
 		"swords/repair": await images.copy("assets/visual/skill_icons/normal/small/hammer/hammer_impact.png"),
 		"swords/orders": upgrades.get("steel_orders").icon,
 	};
+	sections.find((section) => section.id === "currency").icon = pageIcons["currency/marbles"];
 	for (const page of pages) {
 		if (Object.hasOwn(pageIcons, page.id)) page.icon = pageIcons[page.id];
 		for (const entry of page.facts) {
@@ -293,5 +376,6 @@ export async function generateCatalog({ source, images, revision, crescendo }) {
 	}
 	await addPlayerGuides(pages, source);
 	await addHammerPages(pages, source);
-	return { version: 1, sourceRevision: revision, sections, pages };
+	addPlayerFacts(pages);
+	return { version: 1, sourceRevision: revision, homeIcon: await images.copy("assets/visual/branding/hammerbound_icon/32.png"), sections, pages };
 }

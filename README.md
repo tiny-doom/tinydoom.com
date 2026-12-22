@@ -37,14 +37,19 @@ The weekly Discord cron needs `CRON_SECRET`, `DISCORD_BOT_TOKEN`, and
 mechanics, data, balance or art, regenerate it and commit the result:
 
 ```bash
-bun run wiki:generate ../hammerbound # path to the hammerbound checkout
+bun run wiki:generate [path/to/hammerbound] # defaults to a hammerbound checkout next to this repo
 ```
 
 It reads `mechanics/`, `levels/forge.gd`, `levels/hammer_select.gd`,
 `levels/upgrade_tree.tscn`, `utils/global/game_state_manager.gd`,
-`utils/global/achievement_manager.gd`, `docs/` and `assets/visual/`, and writes
+`utils/global/achievement_manager.gd`, `ui/hex/element_bar.tscn`, `docs/`,
+`tools/steam/achievements.md` and `assets/visual/`, and writes
 `src/domain/hammerbound-wiki/generated/` and `public/wiki/hammerbound/assets/`.
 Every source file and its hash is listed in `generated/catalog.json`.
+
+Player-facing wording lives in `scripts/wiki/guides.mjs` (guides, fact labels,
+tables) and `scripts/wiki/catalog.mjs` (section intros, achievement icons), so
+edit it there and regenerate rather than touching the generated files.
 
 ## Playtesting
 

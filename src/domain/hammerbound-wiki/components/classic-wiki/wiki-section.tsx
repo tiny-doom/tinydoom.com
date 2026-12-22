@@ -7,7 +7,8 @@ import { WikiStructuredData } from "./wiki-structured-data";
 
 export function WikiSection({ section }: { section: Section }) {
 	return <WikiShell title={section.title} section={section}>
-		<WikiStructuredData title={section.title} description={`${section.title} in Hammerbound.`} href={section.href} />
+		<WikiStructuredData title={section.title} description={section.intro} href={section.href} />
+		<p>{section.intro}</p>
 		<CatalogTable pages={getWikiPages(section.id)} />
 		<CatalogNavigation />
 	</WikiShell>;

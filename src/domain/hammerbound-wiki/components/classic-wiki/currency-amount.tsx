@@ -1,8 +1,12 @@
-import { formatWikiValue, getWikiPage } from "../../lib/catalog";
-import { WikiSprite } from "./catalog-item";
+import type { WikiFact } from "../../catalog.types";
+import { formatWikiFact, formatWikiValue, getWikiPage } from "../../lib/catalog";
+import { FittedSprite } from "./catalog-item";
 
 export function CurrencyAmount({ amount, currency }: { amount: number; currency: "marbles" | "voidstars" }) {
-	const icon = getWikiPage("currency", currency)?.icon;
-	const size = Math.max(icon?.frame?.width ?? icon?.width ?? 0, icon?.frame?.height ?? icon?.height ?? 0);
-	return <span className="classic-inline-currency"><WikiSprite asset={icon ?? null} scale={size ? Math.max(1, Math.floor(24 / size)) : 1} />{formatWikiValue(amount)} {currency}</span>;
+	return <span className="classic-inline-currency"><FittedSprite asset={getWikiPage("currency", currency)?.icon ?? null} box={12} />{formatWikiValue(amount)} {currency}</span>;
+}
+
+export function WikiFactValue({ fact }: { fact: WikiFact }) {
+	if (fact.display === undefined && typeof fact.value === "number" && (fact.unit === "marbles" || fact.unit === "voidstars")) return <CurrencyAmount amount={fact.value} currency={fact.unit} />;
+	return formatWikiFact(fact);
 }

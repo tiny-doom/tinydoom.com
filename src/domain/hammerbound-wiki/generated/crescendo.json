@@ -39,13 +39,12 @@
     "pennyroyal": "/wiki/hammerbound/assets/hammer_copper.png",
     "wildfire": "/wiki/hammerbound/assets/hammer_mithril.png",
     "voidCrescendo": "/wiki/hammerbound/assets/hammer_crescendo_remembered.png",
-    "marbleSheet": "/wiki/hammerbound/assets/marbles_round_small.png",
     "notes": "/wiki/hammerbound/assets/notes_charcoal.png",
     "heads": "/wiki/hammerbound/assets/hammer_heads.png",
     "handle": "/wiki/hammerbound/assets/hammer_handle.png",
     "clef": "/wiki/hammerbound/assets/crescendo_clef.png",
     "hammer": "/wiki/hammerbound/assets/crescendo-composite.png",
-    "marble": "/wiki/hammerbound/assets/marble.png",
+    "logoBorderless": "/wiki/hammerbound/assets/hammerbound_logo_borderless.png",
     "note": "/wiki/hammerbound/assets/note.png"
   },
   "palette": [
@@ -118,14 +117,12 @@
       "assets/visual/skill_icons/normal/small/hammer/hammer_copper.png": "c97c55d27d191ebd6c393184ddefc932316813a68c60ad76c0ef955e7597837a",
       "assets/visual/skill_icons/normal/small/hammer/hammer_mithril.png": "56140ea2ac0097c7ace08c44a596c5be4c98e16d290f6d537c8b4f96331ac44d",
       "assets/visual/skill_icons/void/small/hammer/hammer_crescendo_remembered.png": "5f4033adc30a342c3b2fdf337af05f02cc1286af705b38dfc9c61d3e6039f39b",
-      "assets/visual/ui/marbles_round_small.png": "b3a6f8bf2665119a5943e02085154639e2e207c488d31a8ed99e73c81a0b51da",
       "assets/visual/ui/notes_charcoal.png": "29680ade28c75ce8f40ea1dbdbc6150d54578ad43334dbba9332190c77dc95b2",
       "assets/visual/hammer/hammer_heads.png": "125d0d2f25b3a620ba9fd024b2b0a0f0960c15fd863997d395027d451d4d714a",
       "assets/visual/hammer/hammer_handle.png": "a45785d0f239e03e6ccba7ba6ff8791e333b33236abf803ace062890697bf9f7",
       "assets/visual/hammer/crescendo_clef.png": "99c65afb2fb9648b545ee4c54541bffcec8fa56af52a4615151ff6b136fe9ff1",
       "mechanics/forge/hammers/hammer.tscn": "c8b30cb95d285e768060a7474a7d9734b486426a4fd2cea84c814dfc988dec84",
       "mechanics/forge/hammers/crescendo/crescendo.tscn": "5ea050dd9ba79ec082e951f336d532dabb6cf521892985dce17c9fe74d8dfa96",
-      "mechanics/currency/pebble.tscn": "0fd26bae7a44b4630fce3cbc92c51a3c7e24a4526cafdbbfcd2d4f28ea82c49d",
       "utils/global/achievement_manager.gd": "8e94e92668352c45cb402bf0b4224fec354efa322e939c02bd197b231f0a4e27"
     }
   }

@@ -10,7 +10,7 @@ export async function generateMetadata({ params }: Props) {
 	const { section: id } = await params;
 	const section = getWikiSection(id);
 	if (!section) notFound();
-	return wikiMetadata(section.title, `${section.title} in Hammerbound.`, section.href);
+	return wikiMetadata(section.title, section.intro, section.href);
 }
 
 export default async function Page({ params }: Props) {

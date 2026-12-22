@@ -51,6 +51,7 @@ export interface WikiPage extends WikiTooltip {
 	sources: WikiSource[];
 	guide?: { title: string; paragraphs: string[]; sources: WikiSource[] }[];
 	metalInteractions?: Record<string, string>;
+	gallery?: { title: string; items: { title: string; caption: string; icon: WikiAsset }[] };
 	hammer?: {
 		flavour: string;
 		playstyle: string;
@@ -77,11 +78,14 @@ export interface WikiSection {
 	id: string;
 	title: string;
 	href: string;
+	intro: string;
+	icon: WikiAsset | null;
 }
 
 export interface WikiCatalog {
 	version: number;
 	sourceRevision: string;
+	homeIcon: WikiAsset | null;
 	sections: WikiSection[];
 	pages: WikiPage[];
 }

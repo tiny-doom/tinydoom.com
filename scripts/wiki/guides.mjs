@@ -1,80 +1,165 @@
 const HAMMERS = {
 	pennyroyal: {
-		summary: "Pennyroyal is a charge-and-release hammer with a forgiving heat window. Keep the blade warm, charge a swing and release on the raised bump. Its stamina bar refills between strikes.",
-		paragraphs: ["Aim at the raised bump, hold left click to charge and release to strike. Keep the sword inside Pennyroyal’s good-heat range. Right click works the bellows.", "Small taps cost no stamina and do no repair damage. They can chip Steel armor; charge a swing once the bump is exposed. Pennyroyal’s amplified version widens the good-heat range."],
+		summary: "Pennyroyal is your first hammer and the most forgiving one. Hold the mouse to wind up, let go to strike, and keep the sword at a good heat.",
+		paragraphs: ["Point at the bump on the sword, hold the left mouse button to wind up and let go to strike. Each swing uses some stamina, which refills while you rest. The sword works best when it's warm but not too hot, and right click works the bellows.", "Quick little taps are free. They don't use stamina, but they don't fix anything either. They're handy for knocking Steel armor off before a proper swing. Pennyroyal+ makes the comfortable heat range wider."],
 	},
 	crescendo: {
-		summary: "A rhythm hammer. Match the note’s mouse button and play on the beat to finish each sequence.",
-		paragraphs: ["Blue notes use left click; red notes use right click. Aim at the raised bump and follow the sheet from left to right. Crescendo uses neither stamina nor heat.", "A wrong button or off-beat click scatters the sequence. Missing the bump can damage the blade; a timing mistake that still hits the bump spares it. Keep alternating targets on Mithril."],
+		summary: "A rhythm hammer. Click along to the beat, and the last note of every tune hits extra hard.",
+		paragraphs: ["Blue notes mean left click and red notes mean right click. Point at the bump and play the notes from left to right, on the beat. Crescendo doesn't care about stamina or heat.", "Press the wrong button or miss the beat and the tune falls apart, but the sword is fine as long as you hit the bump. Missing the bump can damage the blade. On Mithril, keep switching between the two bumps."],
 	},
 	wildfire: {
-		summary: "Wildfire replaces the stamina bar with a heat meter. Hotter strikes deal more damage, but crossing into meltdown ends the run. Use the bellows to cool the blade before the next swing.",
-		paragraphs: ["Wildfire replaces stamina with a heat meter. Strikes add heat, the blade heats up between swings, and the bellows cool it. Heat does not fall on its own.", "The upper safe zone gives the strongest hits. Reaching the meltdown zone melts the equipment and ends the run. Cool before the next strike would push the meter over the edge."],
+		summary: "Wildfire swaps stamina for a heat meter. The hotter the sword, the harder you hit, but let it get too hot and it melts.",
+		paragraphs: ["Every strike adds heat, and the sword warms up a little on its own between swings. It never cools down by itself, so right click the bellows to cool it.", "The zone just below the top gives your strongest hits. Go past it and the sword melts, which ends your run. Cool it off before a strike that would tip it over."],
 	},
 	hex: {
 		metalInteractions: {
-			steel: "Taps chip armor and preserve the element stack. A completed fire or magic spell repairs the whole sword, including its armor.",
-			gold: "Finishing taps can trigger a spring-back. A completed fire or magic spell finishes the sword directly and cancels any spring-back animation.",
-			mithril: "Taps move the linked bumps as usual. A completed fire or magic spell repairs both bumps at once.",
+			steel: "Taps knock off armor and keep your collection. A spell fixes everything, armor included.",
+			gold: "A spell finishes the sword for good, so it can't spring back.",
+			mithril: "Taps move the two bumps as usual. A spell fixes both at once.",
 		},
-		summary: "Hex is an elemental hammer that collects fire or magic from a moving cursor. Tap matching elements, then hold right click to cast a spell that repairs the whole sword. Frost shatters the blade, and collecting too many fire or magic charges ends the run.",
-		paragraphs: ["Tap the bump while the cursor crosses an element. Matching elements build a stack. A different element clears the stack without adding itself; a blank zone leaves it alone. Armor chips preserve the stack.", "Hold right click once enough fire or magic is stored. A completed cast repairs the whole sword, including its armor or linked bumps. Releasing early preserves the charges. Collecting a second frost shatters the sword; overloading fire or magic ends the run."],
+		summary: "Hex is a magic hammer. Collect fire or magic, then cast a spell that fixes the whole sword at once. Watch out for frost.",
+		paragraphs: ["A cursor sweeps across a bar of elements. Tap the bump while it's over fire or magic to collect it. Collecting the same element again stacks it up, a different one wipes your stack, and blank spaces do nothing.", "Once you have enough, hold right click to cast. A finished spell repairs the whole sword. Let go early and you keep what you collected. Two frosts shatter the sword, and collecting too much fire or magic ends your run."],
 	},
 	"coup-de-grace": {
-		summary: "Coup de Grâce is a glass-cannon hammer with stronger hits. Charge and release as with Pennyroyal, keeping the blade at the right heat. Any failed strike breaks the hammer and ends the run, even with forgiveness upgrades.",
-		paragraphs: ["Charge and release as with Pennyroyal. Aim at the bump and keep the blade at the right heat. Coup de Grâce uses the normal stamina bar.", "Every good strike gets a damage bonus, but a failed strike breaks the hammer and ends the run. Forgiveness upgrades do not prevent this."],
+		summary: "Coup de Grâce hits hard and breaks easily. Every good strike is stronger, but one bad strike breaks the hammer and ends your run.",
+		paragraphs: ["It works like Pennyroyal: hold to wind up, let go to strike, and keep the sword at the right heat. It uses the normal stamina bar.", "There are no second chances. Even upgrades that forgive mistakes won't save you from a bad strike."],
 	},
 	singularity: {
-		summary: "Singularity is a charge-timing hammer with its own payout combo. Hold left click and release inside the purple window for a superhit. Each success raises the payout and narrows the window; releasing in red breaks the blade and resets the combo.",
-		paragraphs: ["Hold left click to fill the meter and release inside the purple window. Singularity uses no stamina. Releasing below the window fumbles the swing; overcharging shatters the blade.", "Consecutive purple hits climb the combo ladder. Each tier raises the payout and narrows the purple window; a red release resets the combo. Charge time stays constant."],
+		summary: "Singularity is all about timing one big swing. Let go in the purple zone for a superhit, and chain them together for bigger pay.",
+		paragraphs: ["Hold left click to fill the meter, then let go while it's in the purple zone. Singularity doesn't use stamina. Let go too early and you fumble. Hold on too long and the blade shatters.", "Every superhit in a row raises your pay and makes the purple zone smaller. A miss starts the chain over. The meter always takes the same time to fill."],
 	},
 };
 
 const METALS = {
-	copper: ["The starting sword metal. Repair its single stationary bump.", "Copper has no extra bump mechanic. Aim at the raised section and follow the rules of your chosen hammer."],
-	steel: ["An armored sword metal. Chip away the armor before repairing the bump.", "Every legal armor hit removes a chip regardless of charge. Armor chips do no repair damage. Crescendo still needs the correct beat and mouse button; heat-gated hammers can chip at any heat. Once the armor breaks, repair the exposed bump normally."],
-	gold: ["A springy sword metal. A finished bump can spring back to full height.", "After a finishing hit, the bump may pause and spring back up. Wait for the animation, then repair it again. Each spring-back lowers the chance of another one. Extra clicks during the animation do not skip it."],
-	mithril: ["A sword metal with linked seesaw bumps. Lowering one raises the other.", "Alternate between the raised bumps. Repeatedly hitting the same side raises its partner without finishing the sword. A finishing hit clears both when the partner is low enough. Hex’s repair spells finish the whole sword."],
-	kingsbane: ["A high-value sword metal unlocked by Banesmithing.", "Kingsbane currently uses a stationary bump. Follow your chosen hammer’s repair rules."],
-	nightsilver: ["A sword metal unlocked in the void skill tree.", "Nightsilver currently uses the standard stationary bump. Its higher value rewards each completed repair; the hammer’s heat, rhythm or charge rules still apply."],
-	voidstone: ["A valuable sword metal unlocked deep in the void skill tree.", "Voidstone currently uses the standard stationary bump. Unlocking it adds Voidstone swords to the order pool and changes the forge’s ingot pile."],
+	copper: ["Copper is the first metal you work with. It has one bump that stays put.", "Nothing tricky here. Hit the bump the way your hammer likes."],
+	steel: ["Steel has armor. Knock the armor off first, then fix the bump underneath.", "Every hit on the armor knocks off one piece, however hard you swing, and works at any heat. Armor hits don't fix the sword. With Crescendo you still need the right beat and button. Once the armor is gone, fix the bump as usual."],
+	gold: ["Gold is springy. Just when you think you're done, the bump can pop back up.", "After the finishing hit, the bump may pause and spring back. Wait for it, then fix it again. Every time it springs back, it gets less likely to happen again. Clicking during the bounce won't skip it."],
+	mithril: ["Mithril has two bumps on a seesaw. Push one down and the other goes up.", "Switch between the two bumps. Hitting the same one over and over only raises the other. Once the other bump is low enough, a finishing hit clears both. A Hex spell fixes both at once."],
+	kingsbane: ["Kingsbane is a pricey metal you unlock with Banesmithing.", "It has one bump that stays put. Hit it the way your hammer likes."],
+	nightsilver: ["Nightsilver is a metal from the void skill tree.", "It has one bump that stays put. It's worth more than most metals, so every fix pays well."],
+	voidstone: ["Voidstone is one of the most valuable metals, found deep in the void skill tree.", "It has one bump that stays put. Unlocking it adds Voidstone swords to your orders and changes the pile of ingots in the forge."],
 };
 
 const FOOD = {
-	steak: ["Cook both sides evenly, toss the steak to flip it and hold right click to serve.", "Hold left click to lift the pan, then release to toss. Move the pan under the falling steak to catch it. Holding too long slides the steak off the pan. Serve while it lies flat; the payout depends on doneness and how evenly the sides are cooked."],
-	pancake: ["Flip and catch the pancake, watching its raised edge for the cooking window.", "The controls match Steak. Hold and release left click to toss, catch it with the pan, and hold right click to serve while it lies flat. The edge lifts when the side on the pan is ready. Both sides affect the verdict."],
-	banana: ["Straighten the banana with light taps. Charged swings squash it.", "Aim at the banana and tap. Each hit straightens it and knocks it along the anvil, usually away from the hammer. Follow it without pushing it off an edge. A fully straightened banana is always perfect."],
-	wine: ["Fill the goblet to its marked line in a single pour.", "Hold left click to pour and release to stop. Aim the jug’s stream into the goblet. The order is judged after the liquid settles, so the moving surface can look higher than the final fill. Overflow spoils the order."],
-	popcorn: ["Move the crucible under the falling popcorn to catch it.", "Kernels pop faster as the order continues. Follow each falling kernel with the crucible. The order ends after the final kernel lands; the share caught determines the payout. Catching none spoils it."],
-	roast: ["Shake the salt box to season the roast before time runs out.", "Reverse the hand’s direction quickly to shake out a pinch. Enough pinches before the deadline gives a perfect order. If time expires, the payout depends on how much seasoning landed; none spoils the order."],
+	steak: ["Cook both sides evenly. Toss the steak to flip it, then hold right click to serve.", "Hold left click to lift the pan and let go to toss. Slide the pan under the steak to catch it. Hold too long and it slides off. Serve while it's lying flat. You're paid for how well it's cooked and how evenly both sides are done."],
+	pancake: ["Flip and catch the pancake. When its edge lifts, that side is done.", "It works like the steak: hold and let go of left click to toss, catch it with the pan, and hold right click to serve while it's flat. Both sides count."],
+	banana: ["Straighten the banana with gentle taps. Big swings squash it.", "Tap the banana. Each tap straightens it a bit and nudges it along the anvil, usually away from the hammer. Follow it, and don't knock it off the edge. A perfectly straight banana always counts as perfect."],
+	wine: ["Fill the goblet to the line in one pour.", "Hold left click to pour and let go to stop. Aim the stream into the goblet. The wine sloshes about, so the order is judged once it settles. Spill over the top and the order is ruined."],
+	popcorn: ["Catch the popcorn as it falls.", "Move the crucible under each falling kernel. They pop faster and faster. The order ends when the last kernel lands, and you're paid for how many you caught. Catch none and the order is ruined."],
+	roast: ["Shake salt on the roast before time runs out.", "Shake the hand back and forth quickly to sprinkle a pinch. Get enough pinches in before the timer ends for a perfect order. If time runs out, you're paid for how much salt landed. No salt at all ruins it."],
 };
 
 const SYSTEMS = {
-	"swords/shapes": ["Sword shapes change the blade’s outline. The sword metal and your hammer determine its repair rules.", "The available shapes are listed below. Aim at the raised bump rather than the flat blade, hilt or point."],
-	"swords/repair": ["Flatten the sword’s raised bump without breaking the blade.", "Aim at the bump and follow your hammer’s timing, heat or charge rules. Hitting another part of the sword causes structural damage. Forgiveness upgrades can absorb mistakes, except when a hammer explicitly ignores them."],
-	"swords/orders": ["Sword orders draw their metal from a shared spawn pool that changes with upgrades.", "Smithing unlocks and Orders upgrades advance the pool. Later pools favor more valuable metals and eventually stop offering the cheapest ones. The table lists each pool’s relative weights."],
-	"streak-and-stamina/streak": ["Successful play builds a streak that increases your earnings. Bad hits reset it.", "The current streak tier changes the payout multiplier. Hot Streak improves progress toward the next tier, while other upgrades raise the ceiling. Singularity uses its own combo ladder instead of the shared streak payout."],
-	"streak-and-stamina/stamina": ["Charged hammer swings spend stamina. It refills between strikes.", "Pennyroyal and Coup de Grâce use the stamina bar. Reaching zero causes exhaustion and resets the streak. Crescendo, Wildfire, Hex and Singularity replace stamina with their own mechanics."],
-	"streak-and-stamina/exhaustion": ["Running out of stamina slows the game and resets your streak.", "Exhaustion lasts until stamina refills or the run ends. Movement, charging and the countdown slow together. The heartbeat and pulsing bar mark the exhausted state."],
-	"currency/marbles": ["Marbles are the currency earned at the forge and spent in the normal skill tree.", "Repair swords, finish cooking orders and break smashables to earn marbles. The jar uses different marble shapes for larger denominations; the wallet keeps the full balance even when a marble falls out of view."],
-	"currency/voidstars": ["Prestige awards Voidstars for permanent purchases in the void skill tree.", "Prestige trades the current climb for Voidstars and resets normal-tree purchases and marbles. Void purchases, achievements and Remembered hammers remain. To calculate the reward, divide climb earnings by the divisor below, take the square root, then round down."],
+	"swords/shapes": ["Swords come in a few shapes. The shape changes the outline of the blade, while the metal and your hammer decide how you fix it.", "Always aim for the bump, not the flat of the blade, the handle or the tip."],
+	"swords/repair": ["Your job is to hammer the bump on the sword flat without breaking the blade.", "Hit the bump and follow your hammer's rules for timing, heat or wind-up. Hitting anywhere else damages the sword. Some upgrades forgive a few mistakes, unless your hammer says otherwise."],
+	"swords/orders": ["Which metals customers order depends on the upgrades you've bought.", "Each smithing unlock and Orders upgrade shifts the mix toward pricier metals, and eventually the cheapest ones stop showing up. The table shows the chance of each metal after each upgrade."],
+	"streak-and-stamina/streak": ["Keep hitting well and your streak grows, and so does your pay. One bad hit resets it.", "The higher your streak, the more each sword pays. The Hot Streak upgrade fills it faster, and other upgrades raise the top. Singularity has its own combo instead."],
+	"streak-and-stamina/stamina": ["Winding up a swing costs stamina. It refills while you rest.", "Only Pennyroyal and Coup de Grâce use stamina. Run out and you get exhausted, which resets your streak. The other hammers have their own meters instead."],
+	"streak-and-stamina/exhaustion": ["Run out of stamina and you get exhausted. The game slows down and your streak resets.", "It lasts until your stamina refills or the run ends. Everything slows down together, and a heartbeat and a pulsing bar let you know."],
+	"currency/marbles": ["Marbles are the money of the forge. You earn them by fixing swords, cooking and smashing things, and spend them in the normal skill tree.", "Bigger amounts show up in your jar as fancier marbles. Here's every one."],
+	"currency/voidstars": ["Voidstars come from prestige, and they buy upgrades in the void skill tree that you keep for good.", "Prestige starts your climb over. You lose your marbles and normal upgrades, but keep your void upgrades, achievements and remembered hammers. The more marbles you earned in the climb, the more Voidstars you get, though each extra one takes more marbles than the last."],
 };
 
 const SMASHABLES = {
-	"piggy-bank": "A loot-filled piggy bank that bursts into marbles when broken.",
+	"piggy-bank": "A piggy bank full of loot that bursts into marbles when it breaks.",
 	hourglass: "An hourglass that spills sand as you smash it.",
-	vase: "A breakable vase. Keep it on the anvil while chipping away its HP.",
-	"snow-globe": "A snow globe that spills white particles when struck and smashed.",
-	teapot: "A teapot that spills tea-colored particles when hit.",
-	watermelon: "A heavy watermelon that stays flattened on the anvil after the final hit.",
-	"rubber-duck": "A rubber duck that needs a fixed number of hits, regardless of hammer damage.",
-	"jewelry-box": "A loot-filled jewelry box that bursts into marbles when broken.",
-	lute: "A light smashable that releases musical notes when struck.",
-	beehive: "A beehive that releases a swarm of bees when broken.",
-	"marble-bust": "A heavy stone bust with a large HP pool.",
-	"church-bell": "A heavy bell that rings when struck.",
-	safe: "A tough, loot-filled safe with a high payout scale.",
+	vase: "A breakable vase. Keep it on the anvil while you smash it.",
+	"snow-globe": "A snow globe that spills snow when you hit it.",
+	teapot: "A teapot that splashes tea when you hit it.",
+	watermelon: "A heavy watermelon that stays squashed on the anvil after the last hit.",
+	"rubber-duck": "A rubber duck that always takes the same number of hits, however hard you swing.",
+	"jewelry-box": "A jewelry box full of loot that bursts into marbles when it breaks.",
+	lute: "A light lute that plays musical notes when you hit it.",
+	beehive: "A beehive that lets loose a swarm of bees when it breaks.",
+	"marble-bust": "A heavy stone bust that takes a lot of hits.",
+	"church-bell": "A heavy bell that rings when you hit it.",
+	safe: "A tough safe full of loot that pays very well.",
 };
+
+const SMASHING = ["Hit the object to smash it. Every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. If it falls off the edge, it's gone. Heavier things move less.", "The better your best sword metal, the more smashing pays. Some objects are full of loot and burst into a shower of marbles."];
+
+function percent(amount) {
+	return `${Number((amount * 100).toFixed(2))}%`;
+}
+
+function sentenceCase(text) {
+	return text.charAt(0) + text.slice(1).toLowerCase();
+}
+
+function factValue(page, label) {
+	return page.facts.find((fact) => fact.label === label)?.value;
+}
+
+function shown(fact, label, display) {
+	return { ...fact, label, ...(display === undefined ? {} : { display }) };
+}
+
+function playerFacts(page) {
+	const facts = [];
+	const add = (name, label, display) => {
+		const fact = page.facts.find((entry) => entry.label === name);
+		if (!fact) throw new Error(`Missing ${name} on ${page.id}`);
+		facts.push(shown(fact, label, typeof display === "function" ? display(fact.value) : display));
+	};
+	switch (page.section) {
+		case "skills":
+		case "void-skills":
+			if (factValue(page, "Demo locked")) add("Demo locked", "In the demo", "No, full game only");
+			break;
+		case "metals":
+			add("Base HP", "Toughness", (value) => `${value}`);
+			add("Base value", "Worth");
+			if (page.slug === "steel") add("Armor chips", "Armor", (value) => `${value} hits to break`);
+			if (page.slug === "gold") add("Successive spring-back chances", "Springs back", (value) => `${value.map(percent).join(", then ")} of the time`);
+			break;
+		case "cooking":
+			add("Tool", "Tool");
+			add("Base value", "Pays");
+			add("Perfect bonus", "Perfect pays", (value) => `${value} times as much`);
+			if (page.slug === "popcorn") add("Kernels", "Kernels");
+			if (page.slug === "roast") {
+				add("Pinches Needed", "Pinches needed");
+				add("Time Limit", "Time limit", (value) => `${value} seconds`);
+			}
+			break;
+		case "smashing": {
+			if (factValue(page, "Hits to break") !== undefined) add("Hits to break", "Hits to break");
+			else add("HP", "Toughness", (value) => `${value}`);
+			const pays = factValue(page, "Base payout versus best metal") * factValue(page, "Payout scale");
+			add("Payout scale", "Pays", `${Number(pays.toFixed(2))} times your best sword`);
+			if (factValue(page, "Contains loot")) add("Contains loot", "Loot inside", "Yes");
+			break;
+		}
+		case "achievements":
+			if (factValue(page, "Hidden on Steam")) add("Hidden on Steam", "Secret", "Yes");
+			break;
+	}
+	switch (page.id) {
+		case "swords/shapes": add("Shapes", "Shapes", (value) => value.join(", ")); break;
+		case "swords/repair":
+			add("Default good heat minimum", "Best heat", `${factValue(page, "Default good heat minimum")} to ${factValue(page, "Default good heat maximum")}`);
+			add("Default bad-hit tolerance", "Free mistakes", (value) => `${value}`);
+			break;
+		case "streak-and-stamina/stamina": {
+			const full = factValue(page, "Starting stamina");
+			add("Stamina per strike", "Full bar", `${Math.floor(full / factValue(page, "Stamina per strike"))} swings`);
+			add("Stamina refill", "Refills in", `${full / factValue(page, "Stamina refill")} seconds`);
+			break;
+		}
+		case "streak-and-stamina/exhaustion": add("Game speed", "Game speed", (value) => `${percent(value)} of normal`); break;
+		case "currency/marbles": add("Starting balance", "You start with"); break;
+	}
+	return facts;
+}
+
+function playerTable(table) {
+	switch (table.title) {
+		case "Combo ladder": return { ...table, title: "Superhit combo", columns: ["Superhits in a row", "Pay"], rows: table.rows.map(([hits, multiplier]) => [hits, `${multiplier} times`]) };
+		case "Doneness": return { ...table, title: "How it's cooked", columns: ["The verdict", "Pay"], rows: table.rows.map(([, names, pay]) => [names.map(sentenceCase).join(", "), percent(pay)]) };
+		case "Streak levels": return { ...table, title: "Streak levels", columns: ["Streak", "Pay"], rows: table.rows.map(([name, multiplier]) => [name, multiplier === 1 ? "Normal" : `${multiplier} times`]) };
+	}
+	return table;
+}
 
 export async function addPlayerGuides(pages, source) {
 	for (const file of ["docs/cooking.md", "docs/blacksmashing.md", "docs/streak-and-stamina.md", "docs/currency.md"]) await source(file);
@@ -98,12 +183,19 @@ export async function addPlayerGuides(pages, source) {
 			file = { currency: "docs/currency.md", swords: "mechanics/forge/sword/sword.gd", "streak-and-stamina": "docs/streak-and-stamina.md" }[page.section];
 		} else if (page.section === "smashing") {
 			page.summary = SMASHABLES[page.slug];
-			guide = ["Aim at the object and strike. Every hit knocks it along the anvil; pump the bellows from the side to push it back toward the middle. An object that falls off the edge is lost. Its weight changes how far hits and gusts move it.", "The payout scales with the value of your best unlocked sword metal, the object’s payout scale and your upgrades. Loot-filled objects also release a visible shower of marbles."];
+			guide = SMASHING;
 			file = "docs/blacksmashing.md";
 		}
 		if (guide) {
-			page.guide = [{ title: page.section === "hammers" || page.section === "cooking" ? `Playing ${page.title}` : "Mechanics", paragraphs: guide, sources: [{ file }] }];
+			page.guide = [{ title: page.section === "hammers" || page.section === "cooking" ? `Playing ${page.title}` : "How it works", paragraphs: guide, sources: [{ file }] }];
 			if (!page.sources.some((entry) => entry.file === file)) page.sources.push({ file });
 		}
+	}
+}
+
+export function addPlayerFacts(pages) {
+	for (const page of pages) {
+		page.facts = playerFacts(page);
+		page.tables = page.tables.map(playerTable);
 	}
 }

@@ -5,20 +5,35 @@ import type { WikiCatalog, WikiFact, WikiSearchEntry, WikiValue } from "../catal
 export const wikiRoot = "/wiki/hammerbound";
 const catalog: WikiCatalog = {
 	...generatedCatalog,
+	homeIcon: catalogAsset(generatedCatalog.homeIcon),
+	sections: generatedCatalog.sections.map((section) => ({ ...section, icon: catalogAsset(section.icon) })),
 	pages: generatedCatalog.pages.map((page) => ({
 		...page,
 		status: catalogChoice(page.status, ["available", "planned", "coming-soon"] as const),
-		icon: page.icon ? { ...page.icon, provenance: catalogChoice(page.icon.provenance, ["game-original", "asset-pack", "lara"] as const) } : null,
+		icon: catalogAsset(page.icon),
+		gallery: page.gallery && { ...page.gallery, items: page.gallery.items.map((item) => ({ ...item, icon: catalogAsset(item.icon) ?? missingAsset(item.title) })) },
 		relations: page.relations.map((relation) => ({ ...relation, kind: catalogChoice(relation.kind, ["requires", "alternative", "demo-requires", "unlocked-by", "related"] as const) })),
 		upgrade: page.upgrade ? { ...page.upgrade, currency: catalogChoice(page.upgrade.currency, ["marbles", "voidstars"] as const) } : undefined,
 	})),
 };
 const searchIndex: WikiSearchEntry[] = generatedSearchIndex;
 
+function catalogAsset<T extends { provenance: string }>(asset: T | null | undefined) {
+	return asset ? { ...asset, provenance: catalogChoice(asset.provenance, ["game-original", "asset-pack", "lara"] as const) } : null;
+}
+
+function missingAsset(title: string): never {
+	throw new Error(`Wiki gallery item has no art: ${title}`);
+}
+
 function catalogChoice<T extends string>(value: string, choices: readonly T[]): T {
 	const choice = choices.find((candidate) => candidate === value);
 	if (choice === undefined) throw new Error(`Unknown wiki catalog value: ${value}`);
 	return choice;
+}
+
+export function getWikiHomeIcon() {
+	return catalog.homeIcon;
 }
 
 export function getWikiSections() {
@@ -41,6 +56,10 @@ export function getWikiPageById(id: string) {
 	return catalog.pages.find((page) => page.id === id);
 }
 
+function sectionOrder(title: string) {
+	return catalog.sections.findIndex((section) => section.title === title);
+}
+
 function normalizeSearch(text: string) {
 	return text.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim().replace(/\s+/g, " ");
 }
@@ -50,7 +69,7 @@ export function searchWiki(query: string) {
 	if (!normalized) return [];
 	const words = normalized.split(/\s+/);
 	return searchIndex.filter((entry) => words.every((word) => entry.keywords.includes(word)))
-		.sort((left, right) => Number(normalizeSearch(right.title) === normalized) - Number(normalizeSearch(left.title) === normalized));
+		.sort((left, right) => Number(normalizeSearch(right.title) === normalized) - Number(normalizeSearch(left.title) === normalized) || sectionOrder(left.section) - sectionOrder(right.section));
 }
 
 export function formatWikiFact(fact: WikiFact) {

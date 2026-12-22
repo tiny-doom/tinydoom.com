@@ -5,7 +5,7 @@
     "summary": "Oy, copper!",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/copper-orders",
-    "keywords": "copper orders copper orders normal skill tree oy, copper! cost 200 maximum points 1 available without prerequisites true unavailable in the demo false  "
+    "keywords": "copper orders copper orders normal skill tree oy, copper!   "
   },
   {
     "id": "skills/copper-hammer",
@@ -13,7 +13,7 @@
     "summary": "Your trusty companion.",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/copper-hammer",
-    "keywords": "pennyroyal copper hammer normal skill tree your trusty companion. cost 200 maximum points 1 available without prerequisites true unavailable in the demo false  "
+    "keywords": "pennyroyal copper hammer normal skill tree your trusty companion.   "
   },
   {
     "id": "skills/shiny-copper",
@@ -21,7 +21,7 @@
     "summary": "Copper swords are worth a lot more (+30%)",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/shiny-copper",
-    "keywords": "shiny copper shiny copper normal skill tree copper swords are worth a lot more (+30%) cost 500 maximum points 3 available without prerequisites false unavailable in the demo false  "
+    "keywords": "shiny copper shiny copper normal skill tree copper swords are worth a lot more (+30%)   "
   },
   {
     "id": "skills/forgive-forget-1",
@@ -29,7 +29,7 @@
     "summary": "+1 mistake before sword shatters.",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/forgive-forget-1",
-    "keywords": "forgive & forget i forgive forget 1 normal skill tree +1 mistake before sword shatters. cost 500 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "forgive & forget i forgive forget 1 normal skill tree +1 mistake before sword shatters.   "
   },
   {
     "id": "skills/longer-days-1",
@@ -37,7 +37,7 @@
     "summary": "The sun lingers. More time to work!",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/longer-days-1",
-    "keywords": "longer days i longer days 1 normal skill tree the sun lingers. more time to work! cost 500 maximum points 2 available without prerequisites false unavailable in the demo false  "
+    "keywords": "longer days i longer days 1 normal skill tree the sun lingers. more time to work!   "
   },
   {
     "id": "skills/steelsmithing",
@@ -45,7 +45,7 @@
     "summary": "Armored swords can now appear.",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/steelsmithing",
-    "keywords": "steelsmithing steelsmithing normal skill tree armored swords can now appear. cost 1000 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "steelsmithing steelsmithing normal skill tree armored swords can now appear.   "
   },
   {
     "id": "skills/steel-orders",
@@ -53,7 +53,7 @@
     "summary": "Steel swords appear twice as often.",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/steel-orders",
-    "keywords": "steel orders steel orders normal skill tree steel swords appear twice as often. cost 750 maximum points 3 available without prerequisites false unavailable in the demo false  "
+    "keywords": "steel orders steel orders normal skill tree steel swords appear twice as often.   "
   },
   {
     "id": "skills/shimmering-steel",
@@ -61,7 +61,7 @@
     "summary": "Steel swords are worth a lot more (+30%)",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/shimmering-steel",
-    "keywords": "shimmering steel shimmering steel normal skill tree steel swords are worth a lot more (+30%) cost 750 maximum points 3 available without prerequisites false unavailable in the demo false  "
+    "keywords": "shimmering steel shimmering steel normal skill tree steel swords are worth a lot more (+30%)   "
   },
   {
     "id": "skills/hot-damn-1",
@@ -69,7 +69,7 @@
     "summary": "Build streak faster.",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/hot-damn-1",
-    "keywords": "hot streak i hot damn 1 normal skill tree build streak faster. cost 3000 maximum points 5 available without prerequisites false unavailable in the demo false  "
+    "keywords": "hot streak i hot damn 1 normal skill tree build streak faster.   "
   },
   {
     "id": "skills/forgive-forget-2",
@@ -77,7 +77,7 @@
     "summary": "+1 additional mistake allowed.",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/forgive-forget-2",
-    "keywords": "forgive & forget ii forgive forget 2 normal skill tree +1 additional mistake allowed. cost 3000 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "forgive & forget ii forgive forget 2 normal skill tree +1 additional mistake allowed.   "
   },
   {
     "id": "skills/blowhard-1",
@@ -85,7 +85,7 @@
     "summary": "Your forge can run even hotter! Maximum streak multiplier: 12.5x.",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/blowhard-1",
-    "keywords": "blowhard i blowhard 1 normal skill tree your forge can run even hotter! maximum streak multiplier: 12.5x. cost 3000 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "blowhard i blowhard 1 normal skill tree your forge can run even hotter! maximum streak multiplier: 12.5x.   "
   },
   {
     "id": "skills/crescendo",
@@ -93,7 +93,7 @@
     "summary": "Every fourth hit sings.",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/crescendo",
-    "keywords": "crescendo crescendo normal skill tree every fourth hit sings. cost 6000 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "crescendo crescendo normal skill tree every fourth hit sings.   "
   },
   {
     "id": "skills/goofsmithing",
@@ -101,7 +101,7 @@
     "summary": "Cooking orders (steak, pancake, banana) and tier-0 smashables start arriving.",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/goofsmithing",
-    "keywords": "goofsmithing goofsmithing normal skill tree cooking orders (steak, pancake, banana) and tier-0 smashables start arriving. cost 6000 maximum points 1 available without prerequisites false unavailable in the demo true  "
+    "keywords": "goofsmithing goofsmithing normal skill tree cooking orders (steak, pancake, banana) and tier-0 smashables start arriving. in the demo true  "
   },
   {
     "id": "skills/word-of-mouth",
@@ -109,7 +109,7 @@
     "summary": "Odd jobs arrive more often: cooking order weight ×2 and smash chance +0.1 per rank.",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/word-of-mouth",
-    "keywords": "word of mouth word of mouth normal skill tree odd jobs arrive more often: cooking order weight ×2 and smash chance +0.1 per rank. cost 10000 maximum points 3 available without prerequisites false unavailable in the demo false  "
+    "keywords": "word of mouth word of mouth normal skill tree odd jobs arrive more often: cooking order weight ×2 and smash chance +0.1 per rank.   "
   },
   {
     "id": "skills/chefs-kiss",
@@ -117,7 +117,7 @@
     "summary": "Cooking and smashing pay ×1.3 per rank.",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/chefs-kiss",
-    "keywords": "chef's kiss chefs kiss normal skill tree cooking and smashing pay ×1.3 per rank. cost 10000 maximum points 3 available without prerequisites false unavailable in the demo false  "
+    "keywords": "chef's kiss chefs kiss normal skill tree cooking and smashing pay ×1.3 per rank.   "
   },
   {
     "id": "skills/smash-hit",
@@ -125,7 +125,7 @@
     "summary": "Even more stuff to smash!",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/smash-hit",
-    "keywords": "smash hit smash hit normal skill tree even more stuff to smash! cost 30000 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "smash hit smash hit normal skill tree even more stuff to smash!   "
   },
   {
     "id": "skills/flipside",
@@ -133,7 +133,7 @@
     "summary": "A new culinary adventure! Three more dishes join the menu.",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/flipside",
-    "keywords": "flipside flipside normal skill tree a new culinary adventure! three more dishes join the menu. cost 30000 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "flipside flipside normal skill tree a new culinary adventure! three more dishes join the menu.   "
   },
   {
     "id": "skills/wrecking-ball",
@@ -141,7 +141,7 @@
     "summary": "Smashables get knocked half as far, so fewer tumble off the anvil.",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/wrecking-ball",
-    "keywords": "wrecking ball wrecking ball normal skill tree smashables get knocked half as far, so fewer tumble off the anvil. cost 30000 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "wrecking ball wrecking ball normal skill tree smashables get knocked half as far, so fewer tumble off the anvil.   "
   },
   {
     "id": "skills/no-soup-for-you",
@@ -149,7 +149,7 @@
     "summary": "Your customers are pickier eaters, but pay better.",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/no-soup-for-you",
-    "keywords": "no soup for you no soup for you normal skill tree your customers are pickier eaters, but pay better. cost 30000 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "no soup for you no soup for you normal skill tree your customers are pickier eaters, but pay better.   "
   },
   {
     "id": "skills/steady-hand-1",
@@ -157,7 +157,7 @@
     "summary": "Precise work pays better. All swords are worth 10% more.",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/steady-hand-1",
-    "keywords": "steady hand i steady hand 1 normal skill tree precise work pays better. all swords are worth 10% more. cost 40000 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "steady hand i steady hand 1 normal skill tree precise work pays better. all swords are worth 10% more.   "
   },
   {
     "id": "skills/goldsmithing",
@@ -165,7 +165,7 @@
     "summary": "Gold swords will now appear!",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/goldsmithing",
-    "keywords": "goldsmithing goldsmithing normal skill tree gold swords will now appear! cost 6000 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "goldsmithing goldsmithing normal skill tree gold swords will now appear!   "
   },
   {
     "id": "skills/glittering-gold",
@@ -173,7 +173,7 @@
     "summary": "Gold swords are worth a lot more (+30%)",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/glittering-gold",
-    "keywords": "glittering gold glittering gold normal skill tree gold swords are worth a lot more (+30%) cost 10000 maximum points 3 available without prerequisites false unavailable in the demo false  "
+    "keywords": "glittering gold glittering gold normal skill tree gold swords are worth a lot more (+30%)   "
   },
   {
     "id": "skills/gold-orders",
@@ -181,7 +181,7 @@
     "summary": "Gold swords appear twice as often.",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/gold-orders",
-    "keywords": "gold orders gold orders normal skill tree gold swords appear twice as often. cost 10000 maximum points 3 available without prerequisites false unavailable in the demo false  "
+    "keywords": "gold orders gold orders normal skill tree gold swords appear twice as often.   "
   },
   {
     "id": "skills/wildfire",
@@ -189,7 +189,7 @@
     "summary": "Keep it hot, but don't melt it!",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/wildfire",
-    "keywords": "wildfire wildfire normal skill tree keep it hot, but don't melt it! cost 30000 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "wildfire wildfire normal skill tree keep it hot, but don't melt it!   "
   },
   {
     "id": "skills/blowhard-2",
@@ -197,7 +197,7 @@
     "summary": "Fan the flames! Maximum streak multiplier +2.5x.",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/blowhard-2",
-    "keywords": "blowhard ii blowhard 2 normal skill tree fan the flames! maximum streak multiplier +2.5x. cost 40000 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "blowhard ii blowhard 2 normal skill tree fan the flames! maximum streak multiplier +2.5x.   "
   },
   {
     "id": "skills/hot-damn-2",
@@ -205,7 +205,7 @@
     "summary": "Build streak much faster.",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/hot-damn-2",
-    "keywords": "hot streak ii hot damn 2 normal skill tree build streak much faster. cost 40000 maximum points 3 available without prerequisites false unavailable in the demo false  "
+    "keywords": "hot streak ii hot damn 2 normal skill tree build streak much faster.   "
   },
   {
     "id": "skills/longer-days-2",
@@ -213,7 +213,7 @@
     "summary": "The sun sets a little later. More time to work!",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/longer-days-2",
-    "keywords": "longer days ii longer days 2 normal skill tree the sun sets a little later. more time to work! cost 50000 maximum points 3 available without prerequisites false unavailable in the demo false  "
+    "keywords": "longer days ii longer days 2 normal skill tree the sun sets a little later. more time to work!   "
   },
   {
     "id": "skills/banesmithing",
@@ -221,7 +221,7 @@
     "summary": "Kingsbane swords appear.",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/banesmithing",
-    "keywords": "banesmithing banesmithing normal skill tree kingsbane swords appear. cost 120000 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "banesmithing banesmithing normal skill tree kingsbane swords appear.   "
   },
   {
     "id": "skills/kingsbane-orders",
@@ -229,7 +229,7 @@
     "summary": "Kingsbane orders appear more often.",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/kingsbane-orders",
-    "keywords": "kingsbane orders kingsbane orders normal skill tree kingsbane orders appear more often. cost 75000 maximum points 3 available without prerequisites false unavailable in the demo false  "
+    "keywords": "kingsbane orders kingsbane orders normal skill tree kingsbane orders appear more often.   "
   },
   {
     "id": "skills/kingsbane-value",
@@ -237,7 +237,7 @@
     "summary": "Kingsbane swords ×1.5 per rank.",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/kingsbane-value",
-    "keywords": "a royal price kingsbane value normal skill tree kingsbane swords ×1.5 per rank. cost 150000 maximum points 3 available without prerequisites false unavailable in the demo false  "
+    "keywords": "a royal price kingsbane value normal skill tree kingsbane swords ×1.5 per rank.   "
   },
   {
     "id": "skills/blowhard-3",
@@ -245,7 +245,7 @@
     "summary": "A roaring forge raises your maximum streak multiplier by 5x.",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/blowhard-3",
-    "keywords": "blowhard iii blowhard 3 normal skill tree a roaring forge raises your maximum streak multiplier by 5x. cost 375000 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "blowhard iii blowhard 3 normal skill tree a roaring forge raises your maximum streak multiplier by 5x.   "
   },
   {
     "id": "skills/coup-de-grace",
@@ -253,7 +253,7 @@
     "summary": "Unlocks the glass-cannon hammer.",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/coup-de-grace",
-    "keywords": "coup de grace coup de grace normal skill tree unlocks the glass-cannon hammer. cost 1125000 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "coup de grace coup de grace normal skill tree unlocks the glass-cannon hammer.   "
   },
   {
     "id": "skills/royal-seal",
@@ -261,7 +261,7 @@
     "summary": "The royal stamp of quality. All orders are worth 50% more.",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/royal-seal",
-    "keywords": "royal seal royal seal normal skill tree the royal stamp of quality. all orders are worth 50% more. cost 1500000 maximum points 3 available without prerequisites false unavailable in the demo false  "
+    "keywords": "royal seal royal seal normal skill tree the royal stamp of quality. all orders are worth 50% more.   "
   },
   {
     "id": "skills/steady-hand-3",
@@ -269,7 +269,7 @@
     "summary": "Masterwork doesn't come cheap. All swords are worth 20% more.",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/steady-hand-3",
-    "keywords": "steady hand iii steady hand 3 normal skill tree masterwork doesn't come cheap. all swords are worth 20% more. cost 1500000 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "steady hand iii steady hand 3 normal skill tree masterwork doesn't come cheap. all swords are worth 20% more.   "
   },
   {
     "id": "skills/mithrilsmithing",
@@ -277,7 +277,7 @@
     "summary": "The ancient art of mithril forging.",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/mithrilsmithing",
-    "keywords": "mithrilsmithing mithrilsmithing normal skill tree the ancient art of mithril forging. cost 80000 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "mithrilsmithing mithrilsmithing normal skill tree the ancient art of mithril forging.   "
   },
   {
     "id": "skills/mithril-orders",
@@ -285,7 +285,7 @@
     "summary": "Mithril blades appear in your queue.",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/mithril-orders",
-    "keywords": "mithril orders mithril orders normal skill tree mithril blades appear in your queue. cost 50000 maximum points 3 available without prerequisites false unavailable in the demo false  "
+    "keywords": "mithril orders mithril orders normal skill tree mithril blades appear in your queue.   "
   },
   {
     "id": "skills/handshake-deal",
@@ -293,7 +293,7 @@
     "summary": "A firm handshake goes a long way. All swords are worth 50% more.",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/handshake-deal",
-    "keywords": "handshake deal handshake deal normal skill tree a firm handshake goes a long way. all swords are worth 50% more. cost 1000000 maximum points 3 available without prerequisites false unavailable in the demo false  "
+    "keywords": "handshake deal handshake deal normal skill tree a firm handshake goes a long way. all swords are worth 50% more.   "
   },
   {
     "id": "skills/lustrous-mithril",
@@ -301,7 +301,7 @@
     "summary": "Mithril swords are worth a lot more (+50%)",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/lustrous-mithril",
-    "keywords": "lustrous mithril lustrous mithril normal skill tree mithril swords are worth a lot more (+50%) cost 100000 maximum points 3 available without prerequisites false unavailable in the demo false  "
+    "keywords": "lustrous mithril lustrous mithril normal skill tree mithril swords are worth a lot more (+50%)   "
   },
   {
     "id": "skills/hot-damn-3",
@@ -309,7 +309,7 @@
     "summary": "Build streak super fast.",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/hot-damn-3",
-    "keywords": "hot streak iii hot damn 3 normal skill tree build streak super fast. cost 250000 maximum points 3 available without prerequisites false unavailable in the demo false  "
+    "keywords": "hot streak iii hot damn 3 normal skill tree build streak super fast.   "
   },
   {
     "id": "skills/steady-hand-2",
@@ -317,7 +317,7 @@
     "summary": "Your handiwork commands a premium. All swords are worth 15% more.",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/steady-hand-2",
-    "keywords": "steady hand ii steady hand 2 normal skill tree your handiwork commands a premium. all swords are worth 15% more. cost 1000000 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "steady hand ii steady hand 2 normal skill tree your handiwork commands a premium. all swords are worth 15% more.   "
   },
   {
     "id": "skills/hex",
@@ -325,7 +325,7 @@
     "summary": "Build magic, then spend it in one big blow.",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/hex",
-    "keywords": "hex hex normal skill tree build magic, then spend it in one big blow. cost 750000 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "hex hex normal skill tree build magic, then spend it in one big blow.   "
   },
   {
     "id": "skills/prestige",
@@ -333,7 +333,7 @@
     "summary": "Transcend into the void.",
     "section": "Normal skill tree",
     "href": "/wiki/hammerbound/skills/prestige",
-    "keywords": "prestige! prestige normal skill tree transcend into the void. cost 8000000 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "prestige! prestige normal skill tree transcend into the void.   "
   },
   {
     "id": "void-skills/cross-metal-properties",
@@ -341,7 +341,7 @@
     "summary": "Any sword can carry another metal's twist, e.g. Gold with Steel armor.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/cross-metal-properties",
-    "keywords": "unnatural alloys cross metal properties void skill tree any sword can carry another metal's twist, e.g. gold with steel armor. cost 1 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "unnatural alloys cross metal properties void skill tree any sword can carry another metal's twist, e.g. gold with steel armor.   "
   },
   {
     "id": "void-skills/remembered-wealth",
@@ -349,7 +349,7 @@
     "summary": "All earnings ×2: swords, cooking, smashing, apprentices.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/remembered-wealth",
-    "keywords": "remembered wealth remembered wealth void skill tree all earnings ×2: swords, cooking, smashing, apprentices. cost 3 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "remembered wealth remembered wealth void skill tree all earnings ×2: swords, cooking, smashing, apprentices.   "
   },
   {
     "id": "void-skills/void-earnings-2",
@@ -357,7 +357,7 @@
     "summary": "Round bonuses (Perfect Round, Full House, Five of a Kind, Mass Production) pay double.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/void-earnings-2",
-    "keywords": "the market kneels void earnings 2 void skill tree round bonuses (perfect round, full house, five of a kind, mass production) pay double. cost 3 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "the market kneels void earnings 2 void skill tree round bonuses (perfect round, full house, five of a kind, mass production) pay double.   "
   },
   {
     "id": "void-skills/warped-stock",
@@ -365,7 +365,7 @@
     "summary": "Hybrid swords turn up far more often.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/warped-stock",
-    "keywords": "mongrel metals warped stock void skill tree hybrid swords turn up far more often. cost 4 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "mongrel metals warped stock void skill tree hybrid swords turn up far more often.   "
   },
   {
     "id": "void-skills/void-crescendo",
@@ -373,7 +373,7 @@
     "summary": "From the top: Crescendo stays in your hands through every prestige.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/void-crescendo",
-    "keywords": "crescendo da capo void crescendo void skill tree from the top: crescendo stays in your hands through every prestige. cost 2 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "crescendo da capo void crescendo void skill tree from the top: crescendo stays in your hands through every prestige.   "
   },
   {
     "id": "void-skills/void-wildfire",
@@ -381,7 +381,7 @@
     "summary": "The fire never quite goes out: Wildfire stays through every prestige.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/void-wildfire",
-    "keywords": "wildfire rekindled void wildfire void skill tree the fire never quite goes out: wildfire stays through every prestige. cost 3 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "wildfire rekindled void wildfire void skill tree the fire never quite goes out: wildfire stays through every prestige.   "
   },
   {
     "id": "void-skills/void-hex",
@@ -389,7 +389,7 @@
     "summary": "Some curses refuse to lift: Hex stays through every prestige.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/void-hex",
-    "keywords": "stubborn hex void hex void skill tree some curses refuse to lift: hex stays through every prestige. cost 4 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "stubborn hex void hex void skill tree some curses refuse to lift: hex stays through every prestige.   "
   },
   {
     "id": "void-skills/void-coup-de-grace",
@@ -397,7 +397,7 @@
     "summary": "After the coup, the new order: Coup de Grâce stays through every prestige.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/void-coup-de-grace",
-    "keywords": "revolution void coup de grace void skill tree after the coup, the new order: coup de grace stays through every prestige. cost 5 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "revolution void coup de grace void skill tree after the coup, the new order: coup de grace stays through every prestige.   "
   },
   {
     "id": "void-skills/void-sparks",
@@ -405,7 +405,7 @@
     "summary": "The sparks have started falling the wrong way.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/void-sparks",
-    "keywords": "the void beckons void sparks void skill tree the sparks have started falling the wrong way. cost 2 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "the void beckons void sparks void skill tree the sparks have started falling the wrong way.   "
   },
   {
     "id": "void-skills/singing-metals",
@@ -413,7 +413,7 @@
     "summary": "The song in the forge is no longer only yours.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/singing-metals",
-    "keywords": "something hums along singing metals void skill tree the song in the forge is no longer only yours. cost 3 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "something hums along singing metals void skill tree the song in the forge is no longer only yours.   "
   },
   {
     "id": "void-skills/it-spirals",
@@ -421,7 +421,7 @@
     "summary": "The floor has grown impatient.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/it-spirals",
-    "keywords": "it turns inward it spirals void skill tree the floor has grown impatient. cost 4 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "it turns inward it spirals void skill tree the floor has grown impatient.   "
   },
   {
     "id": "void-skills/anvil-cracks",
@@ -429,7 +429,7 @@
     "summary": "There is light where there should be iron.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/anvil-cracks",
-    "keywords": "something wants out anvil cracks void skill tree there is light where there should be iron. cost 5 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "something wants out anvil cracks void skill tree there is light where there should be iron.   "
   },
   {
     "id": "void-skills/whispers",
@@ -437,7 +437,7 @@
     "summary": "Every blow is answered, very quietly.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/whispers",
-    "keywords": "it speaks your name whispers void skill tree every blow is answered, very quietly. cost 6 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "it speaks your name whispers void skill tree every blow is answered, very quietly.   "
   },
   {
     "id": "void-skills/hero-commissions",
@@ -445,7 +445,7 @@
     "summary": "Legendary blades arrive, glowing, with a name and a fortune attached.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/hero-commissions",
-    "keywords": "a hero calls hero commissions void skill tree legendary blades arrive, glowing, with a name and a fortune attached. cost 30 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "a hero calls hero commissions void skill tree legendary blades arrive, glowing, with a name and a fortune attached.   "
   },
   {
     "id": "void-skills/forge-ghostly-eye",
@@ -453,7 +453,7 @@
     "summary": "The walls are thinner than they were.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/forge-ghostly-eye",
-    "keywords": "the walls have learned my name forge ghostly eye void skill tree the walls are thinner than they were. cost 40 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "the walls have learned my name forge ghostly eye void skill tree the walls are thinner than they were.   "
   },
   {
     "id": "void-skills/legends-are-forged",
@@ -461,7 +461,7 @@
     "summary": "Hero commissions arrive more often and are worth more.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/legends-are-forged",
-    "keywords": "legends are forged legends are forged void skill tree hero commissions arrive more often and are worth more. cost 45 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "legends are forged legends are forged void skill tree hero commissions arrive more often and are worth more.   "
   },
   {
     "id": "void-skills/forge-tentacles",
@@ -469,7 +469,7 @@
     "summary": "It's in the corner. It has always been in the corner.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/forge-tentacles",
-    "keywords": "something is counting my bones forge tentacles void skill tree it's in the corner. it has always been in the corner. cost 60 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "something is counting my bones forge tentacles void skill tree it's in the corner. it has always been in the corner.   "
   },
   {
     "id": "void-skills/final-commission",
@@ -477,7 +477,7 @@
     "summary": "Every forge round becomes the final boss: one sword, 60 s, three stages of three twists.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/final-commission",
-    "keywords": "the final commission final commission void skill tree every forge round becomes the final boss: one sword, 60 s, three stages of three twists. cost 80 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "the final commission final commission void skill tree every forge round becomes the final boss: one sword, 60 s, three stages of three twists.   "
   },
   {
     "id": "void-skills/the-tiniest-doom",
@@ -485,7 +485,7 @@
     "summary": "Glows eerie purple; buying it rolls the credits. Unlocks when the boss is beaten.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/the-tiniest-doom",
-    "keywords": "the tiniest doom the tiniest doom void skill tree glows eerie purple; buying it rolls the credits. unlocks when the boss is beaten. cost 0 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "the tiniest doom the tiniest doom void skill tree glows eerie purple; buying it rolls the credits. unlocks when the boss is beaten.   "
   },
   {
     "id": "void-skills/nightsilversmithing",
@@ -493,7 +493,7 @@
     "summary": "Nightsilver swords join the order pool.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/nightsilversmithing",
-    "keywords": "nightsilver nightsilversmithing void skill tree nightsilver swords join the order pool. cost 10 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "nightsilver nightsilversmithing void skill tree nightsilver swords join the order pool.   "
   },
   {
     "id": "void-skills/nightsilver-orders",
@@ -501,7 +501,7 @@
     "summary": "Nightsilver orders appear more often.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/nightsilver-orders",
-    "keywords": "nightsilver deliveries nightsilver orders void skill tree nightsilver orders appear more often. cost 5 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "nightsilver deliveries nightsilver orders void skill tree nightsilver orders appear more often.   "
   },
   {
     "id": "void-skills/nightsilver-value",
@@ -509,7 +509,7 @@
     "summary": "Nightsilver swords sell for ×2.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/nightsilver-value",
-    "keywords": "moonlit profits nightsilver value void skill tree nightsilver swords sell for ×2. cost 6 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "moonlit profits nightsilver value void skill tree nightsilver swords sell for ×2.   "
   },
   {
     "id": "void-skills/nightsilver-streak-cap",
@@ -517,7 +517,7 @@
     "summary": "Streak ceiling rises to 60×.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/nightsilver-streak-cap",
-    "keywords": "sixtyfold nightsilver streak cap void skill tree streak ceiling rises to 60×. cost 8 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "sixtyfold nightsilver streak cap void skill tree streak ceiling rises to 60×.   "
   },
   {
     "id": "void-skills/singularity",
@@ -525,7 +525,7 @@
     "summary": "Unlocks the Singularity hammer: charge meter, 2× to 100× combo ladder.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/singularity",
-    "keywords": "singularity singularity void skill tree unlocks the singularity hammer: charge meter, 2× to 100× combo ladder. cost 15 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "singularity singularity void skill tree unlocks the singularity hammer: charge meter, 2× to 100× combo ladder.   "
   },
   {
     "id": "void-skills/nightsilver-general-value",
@@ -533,7 +533,7 @@
     "summary": "Every sword metal sells for ×1.5.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/nightsilver-general-value",
-    "keywords": "everything is precious nightsilver general value void skill tree every sword metal sells for ×1.5. cost 8 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "everything is precious nightsilver general value void skill tree every sword metal sells for ×1.5.   "
   },
   {
     "id": "void-skills/nightsilver-bargain",
@@ -541,7 +541,7 @@
     "summary": "Nightsilver pays 10× and pops up twice as often.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/nightsilver-bargain",
-    "keywords": "the nightsilver bargain nightsilver bargain void skill tree nightsilver pays 10× and pops up twice as often. cost 10 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "the nightsilver bargain nightsilver bargain void skill tree nightsilver pays 10× and pops up twice as often.   "
   },
   {
     "id": "void-skills/voidstonesmithing",
@@ -549,7 +549,7 @@
     "summary": "Voidstone swords join the order pool; the forge's ingot pile becomes void ingots.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/voidstonesmithing",
-    "keywords": "voidstone voidstonesmithing void skill tree voidstone swords join the order pool; the forge's ingot pile becomes void ingots. cost 20 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "voidstone voidstonesmithing void skill tree voidstone swords join the order pool; the forge's ingot pile becomes void ingots.   "
   },
   {
     "id": "void-skills/voidstone-orders",
@@ -557,7 +557,7 @@
     "summary": "Voidstone orders appear more often.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/voidstone-orders",
-    "keywords": "voidstone deliveries voidstone orders void skill tree voidstone orders appear more often. cost 10 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "voidstone deliveries voidstone orders void skill tree voidstone orders appear more often.   "
   },
   {
     "id": "void-skills/voidstone-value",
@@ -565,7 +565,7 @@
     "summary": "Voidstone swords sell for ×2.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/voidstone-value",
-    "keywords": "the price of nothing voidstone value void skill tree voidstone swords sell for ×2. cost 12 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "the price of nothing voidstone value void skill tree voidstone swords sell for ×2.   "
   },
   {
     "id": "void-skills/voidstone-streak-cap",
@@ -573,7 +573,7 @@
     "summary": "Streak ceiling rises to 100×.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/voidstone-streak-cap",
-    "keywords": "hundredfold voidstone streak cap void skill tree streak ceiling rises to 100×. cost 15 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "hundredfold voidstone streak cap void skill tree streak ceiling rises to 100×.   "
   },
   {
     "id": "void-skills/master-of-none",
@@ -581,7 +581,7 @@
     "summary": "Morphs into a random unlocked hammer for every sword, rainbow sparks, slightly higher multiplier.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/master-of-none",
-    "keywords": "master of none master of none void skill tree morphs into a random unlocked hammer for every sword, rainbow sparks, slightly higher multiplier. cost 30 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "master of none master of none void skill tree morphs into a random unlocked hammer for every sword, rainbow sparks, slightly higher multiplier.   "
   },
   {
     "id": "void-skills/blue-apprentice",
@@ -589,7 +589,7 @@
     "summary": "Hires an apprentice who earns marbles in the background.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/blue-apprentice",
-    "keywords": "blue apprentice blue apprentice void skill tree hires an apprentice who earns marbles in the background. cost 3 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "blue apprentice blue apprentice void skill tree hires an apprentice who earns marbles in the background.   "
   },
   {
     "id": "void-skills/apprentice-offline-earnings",
@@ -597,7 +597,7 @@
     "summary": "Apprentices keep earning while the game is closed.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/apprentice-offline-earnings",
-    "keywords": "while you sleep apprentice offline earnings void skill tree apprentices keep earning while the game is closed. cost 8 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "while you sleep apprentice offline earnings void skill tree apprentices keep earning while the game is closed.   "
   },
   {
     "id": "void-skills/grey-apprentice",
@@ -605,7 +605,7 @@
     "summary": "Hires a second apprentice.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/grey-apprentice",
-    "keywords": "grey apprentice grey apprentice void skill tree hires a second apprentice. cost 6 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "grey apprentice grey apprentice void skill tree hires a second apprentice.   "
   },
   {
     "id": "void-skills/anvils-sing",
@@ -613,7 +613,7 @@
     "summary": "The apprentices' anvils keep time with something.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/anvils-sing",
-    "keywords": "they hum when you sleep anvils sing void skill tree the apprentices' anvils keep time with something. cost 3 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "they hum when you sleep anvils sing void skill tree the apprentices' anvils keep time with something.   "
   },
   {
     "id": "void-skills/gold-apprentice",
@@ -621,7 +621,7 @@
     "summary": "Hires a third apprentice.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/gold-apprentice",
-    "keywords": "gold apprentice gold apprentice void skill tree hires a third apprentice. cost 10 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "gold apprentice gold apprentice void skill tree hires a third apprentice.   "
   },
   {
     "id": "void-skills/anvils-watch",
@@ -629,7 +629,7 @@
     "summary": "They were always looking back.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/anvils-watch",
-    "keywords": "don't look at the anvils anvils watch void skill tree they were always looking back. cost 5 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "don't look at the anvils anvils watch void skill tree they were always looking back.   "
   },
   {
     "id": "void-skills/green-apprentice",
@@ -637,7 +637,7 @@
     "summary": "Hires a fourth apprentice.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/green-apprentice",
-    "keywords": "green apprentice green apprentice void skill tree hires a fourth apprentice. cost 15 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "green apprentice green apprentice void skill tree hires a fourth apprentice.   "
   },
   {
     "id": "void-skills/workshop-capstone",
@@ -645,183 +645,183 @@
     "summary": "The whole workshop's passive income ×2.",
     "section": "Void skill tree",
     "href": "/wiki/hammerbound/void-skills/workshop-capstone",
-    "keywords": "the workshop never sleeps workshop capstone void skill tree the whole workshop's passive income ×2. cost 40 maximum points 1 available without prerequisites false unavailable in the demo false  "
+    "keywords": "the workshop never sleeps workshop capstone void skill tree the whole workshop's passive income ×2.   "
   },
   {
     "id": "hammers/pennyroyal",
     "title": "Pennyroyal",
-    "summary": "Pennyroyal is a charge-and-release hammer with a forgiving heat window. Keep the blade warm, charge a swing and release on the raised bump. Its stamina bar refills between strikes.",
+    "summary": "Pennyroyal is your first hammer and the most forgiving one. Hold the mouse to wind up, let go to strike, and keep the sword at a good heat.",
     "section": "Hammers",
     "href": "/wiki/hammerbound/hammers/pennyroyal",
-    "keywords": "pennyroyal pennyroyal hammers pennyroyal is a charge-and-release hammer with a forgiving heat window. keep the blade warm, charge a swing and release on the raised bump. its stamina bar refills between strikes. base damage 13 playstyle \"plain stamina (forgiving)\" good heat [30,85] amplified good heat [25,90] stamina multiplier 1.1 free-tap charge ceiling 0.5 stamina cost just above the tap ceiling 0.08 playing pennyroyal aim at the raised bump, hold left click to charge and release to strike. keep the sword inside pennyroyal’s good-heat range. right click works the bellows. small taps cost no stamina and do no repair damage. they can chip steel armor; charge a swing once the bump is exposed. pennyroyal’s amplified version widens the good-heat range. "
+    "keywords": "pennyroyal pennyroyal hammers pennyroyal is your first hammer and the most forgiving one. hold the mouse to wind up, let go to strike, and keep the sword at a good heat.  playing pennyroyal point at the bump on the sword, hold the left mouse button to wind up and let go to strike. each swing uses some stamina, which refills while you rest. the sword works best when it's warm but not too hot, and right click works the bellows. quick little taps are free. they don't use stamina, but they don't fix anything either. they're handy for knocking steel armor off before a proper swing. pennyroyal+ makes the comfortable heat range wider. "
   },
   {
     "id": "hammers/crescendo",
     "title": "Crescendo",
-    "summary": "A rhythm hammer. Match the note’s mouse button and play on the beat to finish each sequence.",
+    "summary": "A rhythm hammer. Click along to the beat, and the last note of every tune hits extra hard.",
     "section": "Hammers",
     "href": "/wiki/hammerbound/hammers/crescendo",
-    "keywords": "crescendo crescendo hammers a rhythm hammer. match the note’s mouse button and play on the beat to finish each sequence. base damage 15 playstyle \"beat / rhythm meter\" notes per sequence 4 normal note damage 1 signature damage 5 bonus per crescendo 1 mithril damage scale 0.6 mithril mercy notes 12 on-beat window 8 rhythm lapse 4 playing crescendo blue notes use left click; red notes use right click. aim at the raised bump and follow the sheet from left to right. crescendo uses neither stamina nor heat. a wrong button or off-beat click scatters the sequence. missing the bump can damage the blade; a timing mistake that still hits the bump spares it. keep alternating targets on mithril. "
+    "keywords": "crescendo crescendo hammers a rhythm hammer. click along to the beat, and the last note of every tune hits extra hard.  playing crescendo blue notes mean left click and red notes mean right click. point at the bump and play the notes from left to right, on the beat. crescendo doesn't care about stamina or heat. press the wrong button or miss the beat and the tune falls apart, but the sword is fine as long as you hit the bump. missing the bump can damage the blade. on mithril, keep switching between the two bumps. "
   },
   {
     "id": "hammers/wildfire",
     "title": "Wildfire",
-    "summary": "Wildfire replaces the stamina bar with a heat meter. Hotter strikes deal more damage, but crossing into meltdown ends the run. Use the bellows to cool the blade before the next swing.",
+    "summary": "Wildfire swaps stamina for a heat meter. The hotter the sword, the harder you hit, but let it get too hot and it melts.",
     "section": "Hammers",
     "href": "/wiki/hammerbound/hammers/wildfire",
-    "keywords": "wildfire wildfire hammers wildfire replaces the stamina bar with a heat meter. hotter strikes deal more damage, but crossing into meltdown ends the run. use the bellows to cool the blade before the next swing. base damage 22 playstyle \"heat meter (4 zones)\" middle heat starts 22 hot pocket starts 64 meltdown heat 92 heat per strike 9 passive heat gain 2.5 bellows cooling 26 middle damage 1.2 hot pocket damage 1.7 amplified hot pocket damage 2.1 playing wildfire wildfire replaces stamina with a heat meter. strikes add heat, the blade heats up between swings, and the bellows cool it. heat does not fall on its own. the upper safe zone gives the strongest hits. reaching the meltdown zone melts the equipment and ends the run. cool before the next strike would push the meter over the edge. "
+    "keywords": "wildfire wildfire hammers wildfire swaps stamina for a heat meter. the hotter the sword, the harder you hit, but let it get too hot and it melts.  playing wildfire every strike adds heat, and the sword warms up a little on its own between swings. it never cools down by itself, so right click the bellows to cool it. the zone just below the top gives your strongest hits. go past it and the sword melts, which ends your run. cool it off before a strike that would tip it over. "
   },
   {
     "id": "hammers/hex",
     "title": "Hex",
-    "summary": "Hex is an elemental hammer that collects fire or magic from a moving cursor. Tap matching elements, then hold right click to cast a spell that repairs the whole sword. Frost shatters the blade, and collecting too many fire or magic charges ends the run.",
+    "summary": "Hex is a magic hammer. Collect fire or magic, then cast a spell that fixes the whole sword at once. Watch out for frost.",
     "section": "Hammers",
     "href": "/wiki/hammerbound/hammers/hex",
-    "keywords": "hex hex hammers hex is an elemental hammer that collects fire or magic from a moving cursor. tap matching elements, then hold right click to cast a spell that repairs the whole sword. frost shatters the blade, and collecting too many fire or magic charges ends the run. base damage 13 playstyle \"elemental charge zones\" cursor travel time 1.2 minimum zone width 0.18 first magic offer chance 0.35 second magic offer chance 0.65 double magic chance 0.2 cast time 1.5 normal tap damage 0.4 playing hex tap the bump while the cursor crosses an element. matching elements build a stack. a different element clears the stack without adding itself; a blank zone leaves it alone. armor chips preserve the stack. hold right click once enough fire or magic is stored. a completed cast repairs the whole sword, including its armor or linked bumps. releasing early preserves the charges. collecting a second frost shatters the sword; overloading fire or magic ends the run. "
+    "keywords": "hex hex hammers hex is a magic hammer. collect fire or magic, then cast a spell that fixes the whole sword at once. watch out for frost.  playing hex a cursor sweeps across a bar of elements. tap the bump while it's over fire or magic to collect it. collecting the same element again stacks it up, a different one wipes your stack, and blank spaces do nothing. once you have enough, hold right click to cast. a finished spell repairs the whole sword. let go early and you keep what you collected. two frosts shatter the sword, and collecting too much fire or magic ends your run. "
   },
   {
     "id": "hammers/coup-de-grace",
     "title": "Coup de Grâce",
-    "summary": "Coup de Grâce is a glass-cannon hammer with stronger hits. Charge and release as with Pennyroyal, keeping the blade at the right heat. Any failed strike breaks the hammer and ends the run, even with forgiveness upgrades.",
+    "summary": "Coup de Grâce hits hard and breaks easily. Every good strike is stronger, but one bad strike breaks the hammer and ends your run.",
     "section": "Hammers",
     "href": "/wiki/hammerbound/hammers/coup-de-grace",
-    "keywords": "coup de grace coup de grace hammers coup de grace is a glass-cannon hammer with stronger hits. charge and release as with pennyroyal, keeping the blade at the right heat. any failed strike breaks the hammer and ends the run, even with forgiveness upgrades. base damage 30 playstyle \"plain stamina (glass cannon)\" damage multiplier 1.3 amplified damage multiplier 1.6 playing coup de grace charge and release as with pennyroyal. aim at the bump and keep the blade at the right heat. coup de grace uses the normal stamina bar. every good strike gets a damage bonus, but a failed strike breaks the hammer and ends the run. forgiveness upgrades do not prevent this. "
+    "keywords": "coup de grace coup de grace hammers coup de grace hits hard and breaks easily. every good strike is stronger, but one bad strike breaks the hammer and ends your run.  playing coup de grace it works like pennyroyal: hold to wind up, let go to strike, and keep the sword at the right heat. it uses the normal stamina bar. there are no second chances. even upgrades that forgive mistakes won't save you from a bad strike. "
   },
   {
     "id": "hammers/singularity",
     "title": "Singularity",
-    "summary": "Singularity is a charge-timing hammer with its own payout combo. Hold left click and release inside the purple window for a superhit. Each success raises the payout and narrows the window; releasing in red breaks the blade and resets the combo.",
+    "summary": "Singularity is all about timing one big swing. Let go in the purple zone for a superhit, and chain them together for bigger pay.",
     "section": "Hammers",
     "href": "/wiki/hammerbound/hammers/singularity",
-    "keywords": "singularity singularity hammers singularity is a charge-timing hammer with its own payout combo. hold left click and release inside the purple window for a superhit. each success raises the payout and narrows the window; releasing in red breaks the blade and resets the combo. base damage 38 playstyle \"charge meter (combo ladder)\" purple window starts 0.5 overcharge starts 0.95 tightest purple start 0.78 tightest purple end 0.86 window stops shrinking at 12 superhit damage 6 charge time 1.1 playing singularity hold left click to fill the meter and release inside the purple window. singularity uses no stamina. releasing below the window fumbles the swing; overcharging shatters the blade. consecutive purple hits climb the combo ladder. each tier raises the payout and narrows the purple window; a red release resets the combo. charge time stays constant. combo ladder superhits payout multiplier [[3,\"2×\"],[5,\"5×\"],[8,\"10×\"],[12,\"20×\"],[16,\"30×\"],[20,\"40×\"],[24,\"50×\"],[28,\"60×\"],[32,\"70×\"],[36,\"80×\"],[40,\"90×\"],[44,\"100×\"]]"
+    "keywords": "singularity singularity hammers singularity is all about timing one big swing. let go in the purple zone for a superhit, and chain them together for bigger pay.  playing singularity hold left click to fill the meter, then let go while it's in the purple zone. singularity doesn't use stamina. let go too early and you fumble. hold on too long and the blade shatters. every superhit in a row raises your pay and makes the purple zone smaller. a miss starts the chain over. the meter always takes the same time to fill. superhit combo superhits in a row pay [[3,\"2 times\"],[5,\"5 times\"],[8,\"10 times\"],[12,\"20 times\"],[16,\"30 times\"],[20,\"40 times\"],[24,\"50 times\"],[28,\"60 times\"],[32,\"70 times\"],[36,\"80 times\"],[40,\"90 times\"],[44,\"100 times\"]]"
   },
   {
     "id": "metals/copper",
     "title": "Copper",
-    "summary": "The starting sword metal. Repair its single stationary bump.",
+    "summary": "Copper is the first metal you work with. It has one bump that stays put.",
     "section": "Sword metals",
     "href": "/wiki/hammerbound/metals/copper",
-    "keywords": "copper copper sword metals the starting sword metal. repair its single stationary bump. base hp 30 base value 35 mechanics copper has no extra bump mechanic. aim at the raised section and follow the rules of your chosen hammer. "
+    "keywords": "copper copper sword metals copper is the first metal you work with. it has one bump that stays put. toughness 30 worth 35 how it works nothing tricky here. hit the bump the way your hammer likes. "
   },
   {
     "id": "metals/steel",
     "title": "Steel",
-    "summary": "An armored sword metal. Chip away the armor before repairing the bump.",
+    "summary": "Steel has armor. Knock the armor off first, then fix the bump underneath.",
     "section": "Sword metals",
     "href": "/wiki/hammerbound/metals/steel",
-    "keywords": "steel steel sword metals an armored sword metal. chip away the armor before repairing the bump. base hp 50 base value 120 armor chips 5 mechanics every legal armor hit removes a chip regardless of charge. armor chips do no repair damage. crescendo still needs the correct beat and mouse button; heat-gated hammers can chip at any heat. once the armor breaks, repair the exposed bump normally. "
+    "keywords": "steel steel sword metals steel has armor. knock the armor off first, then fix the bump underneath. toughness 50 worth 120 armor 5 how it works every hit on the armor knocks off one piece, however hard you swing, and works at any heat. armor hits don't fix the sword. with crescendo you still need the right beat and button. once the armor is gone, fix the bump as usual. "
   },
   {
     "id": "metals/gold",
     "title": "Gold",
-    "summary": "A springy sword metal. A finished bump can spring back to full height.",
+    "summary": "Gold is springy. Just when you think you're done, the bump can pop back up.",
     "section": "Sword metals",
     "href": "/wiki/hammerbound/metals/gold",
-    "keywords": "gold gold sword metals a springy sword metal. a finished bump can spring back to full height. base hp 80 base value 500 successive spring-back chances [0.4,0.1] spring-back pause 0.4 mechanics after a finishing hit, the bump may pause and spring back up. wait for the animation, then repair it again. each spring-back lowers the chance of another one. extra clicks during the animation do not skip it. "
+    "keywords": "gold gold sword metals gold is springy. just when you think you're done, the bump can pop back up. toughness 80 worth 500 springs back [0.4,0.1] how it works after the finishing hit, the bump may pause and spring back. wait for it, then fix it again. every time it springs back, it gets less likely to happen again. clicking during the bounce won't skip it. "
   },
   {
     "id": "metals/mithril",
     "title": "Mithril",
-    "summary": "A sword metal with linked seesaw bumps. Lowering one raises the other.",
+    "summary": "Mithril has two bumps on a seesaw. Push one down and the other goes up.",
     "section": "Sword metals",
     "href": "/wiki/hammerbound/metals/mithril",
-    "keywords": "mithril mithril sword metals a sword metal with linked seesaw bumps. lowering one raises the other. base hp 100 base value 1500 partner raise ratio 0.5 partner finish fraction 0.25 mechanics alternate between the raised bumps. repeatedly hitting the same side raises its partner without finishing the sword. a finishing hit clears both when the partner is low enough. hex’s repair spells finish the whole sword. "
+    "keywords": "mithril mithril sword metals mithril has two bumps on a seesaw. push one down and the other goes up. toughness 100 worth 1500 how it works switch between the two bumps. hitting the same one over and over only raises the other. once the other bump is low enough, a finishing hit clears both. a hex spell fixes both at once. "
   },
   {
     "id": "metals/kingsbane",
     "title": "Kingsbane",
-    "summary": "A high-value sword metal unlocked by Banesmithing.",
+    "summary": "Kingsbane is a pricey metal you unlock with Banesmithing.",
     "section": "Sword metals",
     "href": "/wiki/hammerbound/metals/kingsbane",
-    "keywords": "kingsbane kingsbane sword metals a high-value sword metal unlocked by banesmithing. base hp 100 base value 3000 mechanics kingsbane currently uses a stationary bump. follow your chosen hammer’s repair rules. "
+    "keywords": "kingsbane kingsbane sword metals kingsbane is a pricey metal you unlock with banesmithing. toughness 100 worth 3000 how it works it has one bump that stays put. hit it the way your hammer likes. "
   },
   {
     "id": "metals/nightsilver",
     "title": "Nightsilver",
-    "summary": "A sword metal unlocked in the void skill tree.",
+    "summary": "Nightsilver is a metal from the void skill tree.",
     "section": "Sword metals",
     "href": "/wiki/hammerbound/metals/nightsilver",
-    "keywords": "nightsilver nightsilver sword metals a sword metal unlocked in the void skill tree. base hp 90 base value 6000 mechanics nightsilver currently uses the standard stationary bump. its higher value rewards each completed repair; the hammer’s heat, rhythm or charge rules still apply. "
+    "keywords": "nightsilver nightsilver sword metals nightsilver is a metal from the void skill tree. toughness 90 worth 6000 how it works it has one bump that stays put. it's worth more than most metals, so every fix pays well. "
   },
   {
     "id": "metals/voidstone",
     "title": "Voidstone",
-    "summary": "A valuable sword metal unlocked deep in the void skill tree.",
+    "summary": "Voidstone is one of the most valuable metals, found deep in the void skill tree.",
     "section": "Sword metals",
     "href": "/wiki/hammerbound/metals/voidstone",
-    "keywords": "voidstone voidstone sword metals a valuable sword metal unlocked deep in the void skill tree. base hp 120 base value 12000 mechanics voidstone currently uses the standard stationary bump. unlocking it adds voidstone swords to the order pool and changes the forge’s ingot pile. "
+    "keywords": "voidstone voidstone sword metals voidstone is one of the most valuable metals, found deep in the void skill tree. toughness 120 worth 12000 how it works it has one bump that stays put. unlocking it adds voidstone swords to your orders and changes the pile of ingots in the forge. "
   },
   {
     "id": "swords/shapes",
     "title": "Sword shapes",
-    "summary": "Sword shapes change the blade’s outline. The sword metal and your hammer determine its repair rules.",
+    "summary": "Swords come in a few shapes. The shape changes the outline of the blade, while the metal and your hammer decide how you fix it.",
     "section": "Sword system",
     "href": "/wiki/hammerbound/swords/shapes",
-    "keywords": "sword shapes shapes sword system sword shapes change the blade’s outline. the sword metal and your hammer determine its repair rules. shapes [\"basic\",\"spiky\",\"wavy\"] mechanics the available shapes are listed below. aim at the raised bump rather than the flat blade, hilt or point. "
+    "keywords": "sword shapes shapes sword system swords come in a few shapes. the shape changes the outline of the blade, while the metal and your hammer decide how you fix it. shapes [\"basic\",\"spiky\",\"wavy\"] how it works always aim for the bump, not the flat of the blade, the handle or the tip. "
   },
   {
     "id": "swords/repair",
     "title": "Sword repair",
-    "summary": "Flatten the sword’s raised bump without breaking the blade.",
+    "summary": "Your job is to hammer the bump on the sword flat without breaking the blade.",
     "section": "Sword system",
     "href": "/wiki/hammerbound/swords/repair",
-    "keywords": "sword repair repair sword system flatten the sword’s raised bump without breaking the blade. default good heat minimum 40 default good heat maximum 80 default bad-hit tolerance 0 mechanics aim at the bump and follow your hammer’s timing, heat or charge rules. hitting another part of the sword causes structural damage. forgiveness upgrades can absorb mistakes, except when a hammer explicitly ignores them. "
+    "keywords": "sword repair repair sword system your job is to hammer the bump on the sword flat without breaking the blade. best heat 40 free mistakes 0 how it works hit the bump and follow your hammer's rules for timing, heat or wind-up. hitting anywhere else damages the sword. some upgrades forgive a few mistakes, unless your hammer says otherwise. "
   },
   {
     "id": "cooking/steak",
     "title": "Steak",
-    "summary": "Cook both sides evenly, toss the steak to flip it and hold right click to serve.",
+    "summary": "Cook both sides evenly. Toss the steak to flip it, then hold right click to serve.",
     "section": "Cooking",
     "href": "/wiki/hammerbound/cooking/steak",
-    "keywords": "steak steak cooking cook both sides evenly, toss the steak to flip it and hold right click to serve. tool \"pan\" verb \"flip\" base value 200 perfect bonus 2.5 charge time 1 flip charge 0.6 serve hold 0.5 even tolerance 0.5 perfect gap 0.12 seconds to done 3 playing steak hold left click to lift the pan, then release to toss. move the pan under the falling steak to catch it. holding too long slides the steak off the pan. serve while it lies flat; the payout depends on doneness and how evenly the sides are cooked. doneness doneness verdicts payout multiplier [[0,[\"still bleeding\",\"still mooing\",\"raw\",\"blue\",\"a vet could save it\"],\"0.4×\"],[0.4,[\"lukewarm\",\"rare\",\"barely warm\",\"shown the pan\"],\"0.7×\"],[0.7,[\"medium rare\",\"pink in the middle\",\"just right\",\"chef's kiss\"],\"1×\"],[1,[\"well done\",\"cooked through\",\"no pink\",\"shoe leather, almost\"],\"1×\"],[1.35,[\"lump of coal\",\"charcoal\",\"briquette\",\"cremated\",\"call the fire brigade\"],\"0.15×\"]]"
+    "keywords": "steak steak cooking cook both sides evenly. toss the steak to flip it, then hold right click to serve. tool \"pan\" pays 200 perfect pays 2.5 playing steak hold left click to lift the pan and let go to toss. slide the pan under the steak to catch it. hold too long and it slides off. serve while it's lying flat. you're paid for how well it's cooked and how evenly both sides are done. how it's cooked the verdict pay [[\"still bleeding, still mooing, raw, blue, a vet could save it\",\"40%\"],[\"lukewarm, rare, barely warm, shown the pan\",\"70%\"],[\"medium rare, pink in the middle, just right, chef's kiss\",\"100%\"],[\"well done, cooked through, no pink, shoe leather, almost\",\"100%\"],[\"lump of coal, charcoal, briquette, cremated, call the fire brigade\",\"15%\"]]"
   },
   {
     "id": "cooking/pancake",
     "title": "Pancake",
-    "summary": "Flip and catch the pancake, watching its raised edge for the cooking window.",
+    "summary": "Flip and catch the pancake. When its edge lifts, that side is done.",
     "section": "Cooking",
     "href": "/wiki/hammerbound/cooking/pancake",
-    "keywords": "pancake pancake cooking flip and catch the pancake, watching its raised edge for the cooking window. tool \"pan\" verb \"flip\" base value 150 perfect bonus 2.5 seconds to done 2.5 charge time 1 flip charge 0.6 serve hold 0.5 even tolerance 0.5 perfect gap 0.12 playing pancake the controls match steak. hold and release left click to toss, catch it with the pan, and hold right click to serve while it lies flat. the edge lifts when the side on the pan is ready. both sides affect the verdict. doneness doneness verdicts payout multiplier [[0,[\"raw batter\",\"still soup\",\"gooey\",\"underdone\"],\"0.4×\"],[0.4,[\"pale\",\"anaemic\",\"needs a minute\",\"blonde\"],\"0.7×\"],[0.7,[\"golden\",\"fluffy\",\"just right\",\"sunday morning\"],\"1×\"],[1,[\"crispy\",\"toasty\",\"brown edges\",\"grandma style\"],\"1×\"],[1.35,[\"charcoal\",\"frisbee\",\"hockey puck\",\"burnt offering\"],\"0.15×\"]]"
+    "keywords": "pancake pancake cooking flip and catch the pancake. when its edge lifts, that side is done. tool \"pan\" pays 150 perfect pays 2.5 playing pancake it works like the steak: hold and let go of left click to toss, catch it with the pan, and hold right click to serve while it's flat. both sides count. how it's cooked the verdict pay [[\"raw batter, still soup, gooey, underdone\",\"40%\"],[\"pale, anaemic, needs a minute, blonde\",\"70%\"],[\"golden, fluffy, just right, sunday morning\",\"100%\"],[\"crispy, toasty, brown edges, grandma style\",\"100%\"],[\"charcoal, frisbee, hockey puck, burnt offering\",\"15%\"]]"
   },
   {
     "id": "cooking/banana",
     "title": "Banana",
-    "summary": "Straighten the banana with light taps. Charged swings squash it.",
+    "summary": "Straighten the banana with gentle taps. Big swings squash it.",
     "section": "Cooking",
     "href": "/wiki/hammerbound/cooking/banana",
-    "keywords": "banana banana cooking straighten the banana with light taps. charged swings squash it. tool \"hammer\" verb \"straighten\" base value 120 perfect bonus 2.5 squish power 0.7 knock 16 away bias 0.75 playing banana aim at the banana and tap. each hit straightens it and knocks it along the anvil, usually away from the hammer. follow it without pushing it off an edge. a fully straightened banana is always perfect. "
+    "keywords": "banana banana cooking straighten the banana with gentle taps. big swings squash it. tool \"hammer\" pays 120 perfect pays 2.5 playing banana tap the banana. each tap straightens it a bit and nudges it along the anvil, usually away from the hammer. follow it, and don't knock it off the edge. a perfectly straight banana always counts as perfect. "
   },
   {
     "id": "cooking/wine",
     "title": "Wine",
-    "summary": "Fill the goblet to its marked line in a single pour.",
+    "summary": "Fill the goblet to the line in one pour.",
     "section": "Cooking",
     "href": "/wiki/hammerbound/cooking/wine",
-    "keywords": "wine wine cooking fill the goblet to its marked line in a single pour. tool \"jug\" verb \"fill\" base value 180 perfect bonus 2.5 perfect band 1.5 short band 12 settle time 1.2 playing wine hold left click to pour and release to stop. aim the jug’s stream into the goblet. the order is judged after the liquid settles, so the moving surface can look higher than the final fill. overflow spoils the order. "
+    "keywords": "wine wine cooking fill the goblet to the line in one pour. tool \"jug\" pays 180 perfect pays 2.5 playing wine hold left click to pour and let go to stop. aim the stream into the goblet. the wine sloshes about, so the order is judged once it settles. spill over the top and the order is ruined. "
   },
   {
     "id": "cooking/popcorn",
     "title": "Popcorn",
-    "summary": "Move the crucible under the falling popcorn to catch it.",
+    "summary": "Catch the popcorn as it falls.",
     "section": "Cooking",
     "href": "/wiki/hammerbound/cooking/popcorn",
-    "keywords": "popcorn popcorn cooking move the crucible under the falling popcorn to catch it. tool \"crucible\" verb \"catch\" base value 220 perfect bonus 2.5 kernels 16 pop interval [1.1,0.2] mouth half 15 playing popcorn kernels pop faster as the order continues. follow each falling kernel with the crucible. the order ends after the final kernel lands; the share caught determines the payout. catching none spoils it. "
+    "keywords": "popcorn popcorn cooking catch the popcorn as it falls. tool \"crucible\" pays 220 perfect pays 2.5 kernels 16 playing popcorn move the crucible under each falling kernel. they pop faster and faster. the order ends when the last kernel lands, and you're paid for how many you caught. catch none and the order is ruined. "
   },
   {
     "id": "cooking/roast",
     "title": "Roast",
-    "summary": "Shake the salt box to season the roast before time runs out.",
+    "summary": "Shake salt on the roast before time runs out.",
     "section": "Cooking",
     "href": "/wiki/hammerbound/cooking/roast",
-    "keywords": "roast roast cooking shake the salt box to season the roast before time runs out. tool \"salt\" verb \"shake\" base value 160 perfect bonus 2.5 pinches needed 22 time limit 11 grains per pinch 6 playing roast reverse the hand’s direction quickly to shake out a pinch. enough pinches before the deadline gives a perfect order. if time expires, the payout depends on how much seasoning landed; none spoils the order. "
+    "keywords": "roast roast cooking shake salt on the roast before time runs out. tool \"salt\" pays 160 perfect pays 2.5 pinches needed 22 time limit 11 playing roast shake the hand back and forth quickly to sprinkle a pinch. get enough pinches in before the timer ends for a perfect order. if time runs out, you're paid for how much salt landed. no salt at all ruins it. "
   },
   {
     "id": "smashing/piggy-bank",
     "title": "Piggy Bank",
-    "summary": "A loot-filled piggy bank that bursts into marbles when broken.",
+    "summary": "A piggy bank full of loot that bursts into marbles when it breaks.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/piggy-bank",
-    "keywords": "piggy bank piggy bank blacksmashing a loot-filled piggy bank that bursts into marbles when broken. hp 60 weight 1 payout scale 1 tier 1 base payout versus best metal 2 contains loot true mechanics aim at the object and strike. every hit knocks it along the anvil; pump the bellows from the side to push it back toward the middle. an object that falls off the edge is lost. its weight changes how far hits and gusts move it. the payout scales with the value of your best unlocked sword metal, the object’s payout scale and your upgrades. loot-filled objects also release a visible shower of marbles. "
+    "keywords": "piggy bank piggy bank blacksmashing a piggy bank full of loot that bursts into marbles when it breaks. toughness 60 pays 1 loot inside true how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best sword metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
   },
   {
     "id": "smashing/hourglass",
@@ -829,135 +829,135 @@
     "summary": "An hourglass that spills sand as you smash it.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/hourglass",
-    "keywords": "hourglass hourglass blacksmashing an hourglass that spills sand as you smash it. hp 40 weight 1 payout scale 0.7 tier 0 base payout versus best metal 2 contains loot false mechanics aim at the object and strike. every hit knocks it along the anvil; pump the bellows from the side to push it back toward the middle. an object that falls off the edge is lost. its weight changes how far hits and gusts move it. the payout scales with the value of your best unlocked sword metal, the object’s payout scale and your upgrades. loot-filled objects also release a visible shower of marbles. "
+    "keywords": "hourglass hourglass blacksmashing an hourglass that spills sand as you smash it. toughness 40 pays 0.7 how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best sword metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
   },
   {
     "id": "smashing/vase",
     "title": "Vase",
-    "summary": "A breakable vase. Keep it on the anvil while chipping away its HP.",
+    "summary": "A breakable vase. Keep it on the anvil while you smash it.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/vase",
-    "keywords": "vase vase blacksmashing a breakable vase. keep it on the anvil while chipping away its hp. hp 50 weight 1 payout scale 0.8 tier 0 base payout versus best metal 2 contains loot false mechanics aim at the object and strike. every hit knocks it along the anvil; pump the bellows from the side to push it back toward the middle. an object that falls off the edge is lost. its weight changes how far hits and gusts move it. the payout scales with the value of your best unlocked sword metal, the object’s payout scale and your upgrades. loot-filled objects also release a visible shower of marbles. "
+    "keywords": "vase vase blacksmashing a breakable vase. keep it on the anvil while you smash it. toughness 50 pays 0.8 how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best sword metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
   },
   {
     "id": "smashing/snow-globe",
     "title": "Snow Globe",
-    "summary": "A snow globe that spills white particles when struck and smashed.",
+    "summary": "A snow globe that spills snow when you hit it.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/snow-globe",
-    "keywords": "snow globe snow globe blacksmashing a snow globe that spills white particles when struck and smashed. hp 50 weight 1.1 payout scale 0.9 tier 0 base payout versus best metal 2 contains loot false mechanics aim at the object and strike. every hit knocks it along the anvil; pump the bellows from the side to push it back toward the middle. an object that falls off the edge is lost. its weight changes how far hits and gusts move it. the payout scales with the value of your best unlocked sword metal, the object’s payout scale and your upgrades. loot-filled objects also release a visible shower of marbles. "
+    "keywords": "snow globe snow globe blacksmashing a snow globe that spills snow when you hit it. toughness 50 pays 0.9 how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best sword metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
   },
   {
     "id": "smashing/teapot",
     "title": "Teapot",
-    "summary": "A teapot that spills tea-colored particles when hit.",
+    "summary": "A teapot that splashes tea when you hit it.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/teapot",
-    "keywords": "teapot teapot blacksmashing a teapot that spills tea-colored particles when hit. hp 55 weight 1 payout scale 0.9 tier 0 base payout versus best metal 2 contains loot false mechanics aim at the object and strike. every hit knocks it along the anvil; pump the bellows from the side to push it back toward the middle. an object that falls off the edge is lost. its weight changes how far hits and gusts move it. the payout scales with the value of your best unlocked sword metal, the object’s payout scale and your upgrades. loot-filled objects also release a visible shower of marbles. "
+    "keywords": "teapot teapot blacksmashing a teapot that splashes tea when you hit it. toughness 55 pays 0.9 how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best sword metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
   },
   {
     "id": "smashing/watermelon",
     "title": "Watermelon",
-    "summary": "A heavy watermelon that stays flattened on the anvil after the final hit.",
+    "summary": "A heavy watermelon that stays squashed on the anvil after the last hit.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/watermelon",
-    "keywords": "watermelon watermelon blacksmashing a heavy watermelon that stays flattened on the anvil after the final hit. hp 45 weight 1.2 payout scale 0.5 tier 0 base payout versus best metal 2 contains loot false mechanics aim at the object and strike. every hit knocks it along the anvil; pump the bellows from the side to push it back toward the middle. an object that falls off the edge is lost. its weight changes how far hits and gusts move it. the payout scales with the value of your best unlocked sword metal, the object’s payout scale and your upgrades. loot-filled objects also release a visible shower of marbles. "
+    "keywords": "watermelon watermelon blacksmashing a heavy watermelon that stays squashed on the anvil after the last hit. toughness 45 pays 0.5 how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best sword metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
   },
   {
     "id": "smashing/rubber-duck",
     "title": "Rubber Duck",
-    "summary": "A rubber duck that needs a fixed number of hits, regardless of hammer damage.",
+    "summary": "A rubber duck that always takes the same number of hits, however hard you swing.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/rubber-duck",
-    "keywords": "rubber duck rubber duck blacksmashing a rubber duck that needs a fixed number of hits, regardless of hammer damage. hits to break 4 weight 1 payout scale 0.6 tier 0 base payout versus best metal 2 contains loot false mechanics aim at the object and strike. every hit knocks it along the anvil; pump the bellows from the side to push it back toward the middle. an object that falls off the edge is lost. its weight changes how far hits and gusts move it. the payout scales with the value of your best unlocked sword metal, the object’s payout scale and your upgrades. loot-filled objects also release a visible shower of marbles. "
+    "keywords": "rubber duck rubber duck blacksmashing a rubber duck that always takes the same number of hits, however hard you swing. hits to break 4 pays 0.6 how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best sword metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
   },
   {
     "id": "smashing/jewelry-box",
     "title": "Jewelry Box",
-    "summary": "A loot-filled jewelry box that bursts into marbles when broken.",
+    "summary": "A jewelry box full of loot that bursts into marbles when it breaks.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/jewelry-box",
-    "keywords": "jewelry box jewelry box blacksmashing a loot-filled jewelry box that bursts into marbles when broken. hp 90 weight 1.3 payout scale 2 tier 1 base payout versus best metal 2 contains loot true mechanics aim at the object and strike. every hit knocks it along the anvil; pump the bellows from the side to push it back toward the middle. an object that falls off the edge is lost. its weight changes how far hits and gusts move it. the payout scales with the value of your best unlocked sword metal, the object’s payout scale and your upgrades. loot-filled objects also release a visible shower of marbles. "
+    "keywords": "jewelry box jewelry box blacksmashing a jewelry box full of loot that bursts into marbles when it breaks. toughness 90 pays 2 loot inside true how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best sword metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
   },
   {
     "id": "smashing/lute",
     "title": "Lute",
-    "summary": "A light smashable that releases musical notes when struck.",
+    "summary": "A light lute that plays musical notes when you hit it.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/lute",
-    "keywords": "lute lute blacksmashing a light smashable that releases musical notes when struck. hp 70 weight 0.9 payout scale 1.5 tier 1 base payout versus best metal 2 contains loot false mechanics aim at the object and strike. every hit knocks it along the anvil; pump the bellows from the side to push it back toward the middle. an object that falls off the edge is lost. its weight changes how far hits and gusts move it. the payout scales with the value of your best unlocked sword metal, the object’s payout scale and your upgrades. loot-filled objects also release a visible shower of marbles. "
+    "keywords": "lute lute blacksmashing a light lute that plays musical notes when you hit it. toughness 70 pays 1.5 how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best sword metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
   },
   {
     "id": "smashing/beehive",
     "title": "Beehive",
-    "summary": "A beehive that releases a swarm of bees when broken.",
+    "summary": "A beehive that lets loose a swarm of bees when it breaks.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/beehive",
-    "keywords": "beehive beehive blacksmashing a beehive that releases a swarm of bees when broken. hp 80 weight 1.1 payout scale 1.5 tier 1 base payout versus best metal 2 contains loot false mechanics aim at the object and strike. every hit knocks it along the anvil; pump the bellows from the side to push it back toward the middle. an object that falls off the edge is lost. its weight changes how far hits and gusts move it. the payout scales with the value of your best unlocked sword metal, the object’s payout scale and your upgrades. loot-filled objects also release a visible shower of marbles. "
+    "keywords": "beehive beehive blacksmashing a beehive that lets loose a swarm of bees when it breaks. toughness 80 pays 1.5 how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best sword metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
   },
   {
     "id": "smashing/marble-bust",
     "title": "Marble Bust",
-    "summary": "A heavy stone bust with a large HP pool.",
+    "summary": "A heavy stone bust that takes a lot of hits.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/marble-bust",
-    "keywords": "marble bust marble bust blacksmashing a heavy stone bust with a large hp pool. hp 150 weight 1.5 payout scale 2.5 tier 1 base payout versus best metal 2 contains loot false mechanics aim at the object and strike. every hit knocks it along the anvil; pump the bellows from the side to push it back toward the middle. an object that falls off the edge is lost. its weight changes how far hits and gusts move it. the payout scales with the value of your best unlocked sword metal, the object’s payout scale and your upgrades. loot-filled objects also release a visible shower of marbles. "
+    "keywords": "marble bust marble bust blacksmashing a heavy stone bust that takes a lot of hits. toughness 150 pays 2.5 how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best sword metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
   },
   {
     "id": "smashing/church-bell",
     "title": "Church Bell",
-    "summary": "A heavy bell that rings when struck.",
+    "summary": "A heavy bell that rings when you hit it.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/church-bell",
-    "keywords": "church bell church bell blacksmashing a heavy bell that rings when struck. hp 220 weight 1.7 payout scale 3.5 tier 1 base payout versus best metal 2 contains loot false mechanics aim at the object and strike. every hit knocks it along the anvil; pump the bellows from the side to push it back toward the middle. an object that falls off the edge is lost. its weight changes how far hits and gusts move it. the payout scales with the value of your best unlocked sword metal, the object’s payout scale and your upgrades. loot-filled objects also release a visible shower of marbles. "
+    "keywords": "church bell church bell blacksmashing a heavy bell that rings when you hit it. toughness 220 pays 3.5 how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best sword metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
   },
   {
     "id": "smashing/safe",
     "title": "Safe",
-    "summary": "A tough, loot-filled safe with a high payout scale.",
+    "summary": "A tough safe full of loot that pays very well.",
     "section": "Blacksmashing",
     "href": "/wiki/hammerbound/smashing/safe",
-    "keywords": "safe safe blacksmashing a tough, loot-filled safe with a high payout scale. hp 200 weight 1.6 payout scale 5 tier 1 base payout versus best metal 2 contains loot true mechanics aim at the object and strike. every hit knocks it along the anvil; pump the bellows from the side to push it back toward the middle. an object that falls off the edge is lost. its weight changes how far hits and gusts move it. the payout scales with the value of your best unlocked sword metal, the object’s payout scale and your upgrades. loot-filled objects also release a visible shower of marbles. "
+    "keywords": "safe safe blacksmashing a tough safe full of loot that pays very well. toughness 200 pays 5 loot inside true how it works hit the object to smash it. every hit knocks it along the anvil, so pump the bellows from the side to blow it back toward the middle. if it falls off the edge, it's gone. heavier things move less. the better your best sword metal, the more smashing pays. some objects are full of loot and burst into a shower of marbles. "
   },
   {
     "id": "streak-and-stamina/streak",
     "title": "Streak",
-    "summary": "Successful play builds a streak that increases your earnings. Bad hits reset it.",
+    "summary": "Keep hitting well and your streak grows, and so does your pay. One bad hit resets it.",
     "section": "Streak & stamina",
     "href": "/wiki/hammerbound/streak-and-stamina/streak",
-    "keywords": "streak streak streak & stamina successful play builds a streak that increases your earnings. bad hits reset it. hits per level 5 base streak progress 0.67 hot streak increment 0.03 default streak ceiling 10 mechanics the current streak tier changes the payout multiplier. hot streak improves progress toward the next tier, while other upgrades raise the ceiling. singularity uses its own combo ladder instead of the shared streak payout. streak levels level multiplier [[\"normal\",\"1×\"],[\"heating up\",\"2.5×\"],[\"on fire\",\"5×\"],[\"blazing\",\"10×\"]]"
+    "keywords": "streak streak streak & stamina keep hitting well and your streak grows, and so does your pay. one bad hit resets it.  how it works the higher your streak, the more each sword pays. the hot streak upgrade fills it faster, and other upgrades raise the top. singularity has its own combo instead. streak levels streak pay [[\"normal\",\"normal\"],[\"heating up\",\"2.5 times\"],[\"on fire\",\"5 times\"],[\"blazing\",\"10 times\"]]"
   },
   {
     "id": "streak-and-stamina/stamina",
     "title": "Stamina",
-    "summary": "Charged hammer swings spend stamina. It refills between strikes.",
+    "summary": "Winding up a swing costs stamina. It refills while you rest.",
     "section": "Streak & stamina",
     "href": "/wiki/hammerbound/streak-and-stamina/stamina",
-    "keywords": "stamina stamina streak & stamina charged hammer swings spend stamina. it refills between strikes. starting stamina 60 stamina per strike 30 stamina refill 15 mechanics pennyroyal and coup de grace use the stamina bar. reaching zero causes exhaustion and resets the streak. crescendo, wildfire, hex and singularity replace stamina with their own mechanics. "
+    "keywords": "stamina stamina streak & stamina winding up a swing costs stamina. it refills while you rest. full bar 30 refills in 15 how it works only pennyroyal and coup de grace use stamina. run out and you get exhausted, which resets your streak. the other hammers have their own meters instead. "
   },
   {
     "id": "streak-and-stamina/exhaustion",
     "title": "Exhaustion",
-    "summary": "Running out of stamina slows the game and resets your streak.",
+    "summary": "Run out of stamina and you get exhausted. The game slows down and your streak resets.",
     "section": "Streak & stamina",
     "href": "/wiki/hammerbound/streak-and-stamina/exhaustion",
-    "keywords": "exhaustion exhaustion streak & stamina running out of stamina slows the game and resets your streak. game speed 0.75 fade in 1 recovery fade 0.5 mechanics exhaustion lasts until stamina refills or the run ends. movement, charging and the countdown slow together. the heartbeat and pulsing bar mark the exhausted state. "
+    "keywords": "exhaustion exhaustion streak & stamina run out of stamina and you get exhausted. the game slows down and your streak resets. game speed 0.75 how it works it lasts until your stamina refills or the run ends. everything slows down together, and a heartbeat and a pulsing bar let you know. "
   },
   {
     "id": "currency/marbles",
     "title": "Marbles",
-    "summary": "Marbles are the currency earned at the forge and spent in the normal skill tree.",
+    "summary": "Marbles are the money of the forge. You earn them by fixing swords, cooking and smashing things, and spend them in the normal skill tree.",
     "section": "Currency",
     "href": "/wiki/hammerbound/currency/marbles",
-    "keywords": "marbles marbles currency marbles are the currency earned at the forge and spent in the normal skill tree. starting balance 0 mechanics repair swords, finish cooking orders and break smashables to earn marbles. the jar uses different marble shapes for larger denominations; the wallet keeps the full balance even when a marble falls out of view. denominations value marble [[1,\"pebble 1\"],[5,\"pebble 5\"],[10,\"pebble 10\"],[20,\"pebble 20\"],[50,\"trible 50\"],[100,\"trible 100\"],[200,\"trible 200\"],[500,\"trible 500\"],[1000,\"trible 1k\"],[2000,\"trible 2k\"],[5000,\"trible 5k\"],[10000,\"trible 10k\"],[20000,\"trible 20k\"],[50000,\"emerarble 50k\"],[100000,\"emerarble 100k\"],[200000,\"emerarble 200k\"],[500000,\"emerarble 500k\"],[1000000,\"marble 1m\"],[2000000,\"marble 2m\"],[5000000,\"marble 5m\"],[10000000,\"marble 10m\"],[20000000,\"marble 20m\"],[50000000,\"marble 50m\"],[100000000,\"marble 100m\"],[200000000,\"marble 200m\"],[500000000,\"marble 500m\"],[1000000000,\"marble 1b\"],[2000000000,\"starble 2b\"],[5000000000,\"starble 5b\"],[10000000000,\"starble 10b\"],[20000000000,\"starble 20b\"],[50000000000,\"starble 50b\"],[100000000000,\"starble 100b\"],[200000000000,\"starble 200b\"],[1000000000000,\"sparkle 1t\"],[5000000000000,\"sparkle 5t\"],[10000000000000,\"sparkle 10t\"],[30000000000000,\"sparkle 30t\"],[100000000000000,\"sparkle 100t\"]]"
+    "keywords": "marbles marbles currency marbles are the money of the forge. you earn them by fixing swords, cooking and smashing things, and spend them in the normal skill tree. you start with 0 how it works bigger amounts show up in your jar as fancier marbles. here's every one. "
   },
   {
     "id": "currency/voidstars",
     "title": "Voidstars",
-    "summary": "Prestige awards Voidstars for permanent purchases in the void skill tree.",
+    "summary": "Voidstars come from prestige, and they buy upgrades in the void skill tree that you keep for good.",
     "section": "Currency",
     "href": "/wiki/hammerbound/currency/voidstars",
-    "keywords": "voidstars voidstars currency prestige awards voidstars for permanent purchases in the void skill tree. prestige earnings divisor 100000 mechanics prestige trades the current climb for voidstars and resets normal-tree purchases and marbles. void purchases, achievements and remembered hammers remain. to calculate the reward, divide climb earnings by the divisor below, take the square root, then round down. "
+    "keywords": "voidstars voidstars currency voidstars come from prestige, and they buy upgrades in the void skill tree that you keep for good.  how it works prestige starts your climb over. you lose your marbles and normal upgrades, but keep your void upgrades, achievements and remembered hammers. the more marbles you earned in the climb, the more voidstars you get, though each extra one takes more marbles than the last. how many voidstars? marbles earned in the climb voidstars [[100000,1],[1000000,3],[10000000,10],[100000000,31],[1000000000,100]]"
   },
   {
     "id": "achievements/photo-finish",
@@ -965,7 +965,7 @@
     "summary": "Fix a sword with under half a second left.",
     "section": "Achievements",
     "href": "/wiki/hammerbound/achievements/photo-finish",
-    "keywords": "photo finish photo finish achievements fix a sword with under half a second left. progress target 1 hidden on steam false  "
+    "keywords": "photo finish photo finish achievements fix a sword with under half a second left.   "
   },
   {
     "id": "achievements/one-hit-wonder",
@@ -973,7 +973,7 @@
     "summary": "Fix a sword in a single strike.",
     "section": "Achievements",
     "href": "/wiki/hammerbound/achievements/one-hit-wonder",
-    "keywords": "one hit wonder one hit wonder achievements fix a sword in a single strike. progress target 1 hidden on steam false  "
+    "keywords": "one hit wonder one hit wonder achievements fix a sword in a single strike.   "
   },
   {
     "id": "achievements/flawless",
@@ -981,7 +981,7 @@
     "summary": "Finish a full run without a bad hit.",
     "section": "Achievements",
     "href": "/wiki/hammerbound/achievements/flawless",
-    "keywords": "can't touch this flawless achievements finish a full run without a bad hit. progress target 1 hidden on steam false  "
+    "keywords": "can't touch this flawless achievements finish a full run without a bad hit.   "
   },
   {
     "id": "achievements/in-the-pocket",
@@ -989,15 +989,15 @@
     "summary": "Reach the top streak tier.",
     "section": "Achievements",
     "href": "/wiki/hammerbound/achievements/in-the-pocket",
-    "keywords": "in the pocket in the pocket achievements reach the top streak tier. progress target 1 hidden on steam false  "
+    "keywords": "in the pocket in the pocket achievements reach the top streak tier.   "
   },
   {
     "id": "achievements/first-break",
-    "title": "And Don't F* It Up",
+    "title": "And Don't F*** It Up",
     "summary": "Break your first blade.",
     "section": "Achievements",
     "href": "/wiki/hammerbound/achievements/first-break",
-    "keywords": "and don't f* it up first break achievements break your first blade. progress target 1 hidden on steam false  "
+    "keywords": "and don't f*** it up first break achievements break your first blade.   "
   },
   {
     "id": "achievements/scrap-metal-dealer",
@@ -1005,7 +1005,7 @@
     "summary": "Break 50 swords.",
     "section": "Achievements",
     "href": "/wiki/hammerbound/achievements/scrap-metal-dealer",
-    "keywords": "scrap metal dealer scrap metal dealer achievements break 50 swords. progress target 50 hidden on steam false  "
+    "keywords": "scrap metal dealer scrap metal dealer achievements break 50 swords.   "
   },
   {
     "id": "achievements/meltdown",
@@ -1013,7 +1013,7 @@
     "summary": "Melt a sword into a puddle.",
     "section": "Achievements",
     "href": "/wiki/hammerbound/achievements/meltdown",
-    "keywords": "meltdown meltdown achievements melt a sword into a puddle. progress target 1 hidden on steam true  "
+    "keywords": "meltdown meltdown achievements melt a sword into a puddle. secret true  "
   },
   {
     "id": "achievements/overcharged",
@@ -1021,7 +1021,7 @@
     "summary": "Overload Hex with five matching elements.",
     "section": "Achievements",
     "href": "/wiki/hammerbound/achievements/overcharged",
-    "keywords": "magsimum overcharged achievements overload hex with five matching elements. progress target 1 hidden on steam true  "
+    "keywords": "magsimum overcharged achievements overload hex with five matching elements. secret true  "
   },
   {
     "id": "achievements/have-an-ice-day",
@@ -1029,7 +1029,7 @@
     "summary": "Shatter a sword by collecting two frost elements.",
     "section": "Achievements",
     "href": "/wiki/hammerbound/achievements/have-an-ice-day",
-    "keywords": "have an ice day have an ice day achievements shatter a sword by collecting two frost elements. progress target 1 hidden on steam true  "
+    "keywords": "have an ice day have an ice day achievements shatter a sword by collecting two frost elements. secret true  "
   },
   {
     "id": "achievements/instant-regret",
@@ -1037,7 +1037,7 @@
     "summary": "Break a sword with the first strike of a run.",
     "section": "Achievements",
     "href": "/wiki/hammerbound/achievements/instant-regret",
-    "keywords": "you basically suck instant regret achievements break a sword with the first strike of a run. progress target 1 hidden on steam true  "
+    "keywords": "you basically suck instant regret achievements break a sword with the first strike of a run. secret true  "
   },
   {
     "id": "achievements/rock-bottom",
@@ -1045,7 +1045,7 @@
     "summary": "Break a sword while holding no marbles.",
     "section": "Achievements",
     "href": "/wiki/hammerbound/achievements/rock-bottom",
-    "keywords": "rock bottom rock bottom achievements break a sword while holding no marbles. progress target 1 hidden on steam true  "
+    "keywords": "rock bottom rock bottom achievements break a sword while holding no marbles. secret true  "
   },
   {
     "id": "achievements/hit-the-ground-running",
@@ -1053,7 +1053,7 @@
     "summary": "Fix the first sword within five seconds.",
     "section": "Achievements",
     "href": "/wiki/hammerbound/achievements/hit-the-ground-running",
-    "keywords": "hit the ground running hit the ground running achievements fix the first sword within five seconds. progress target 1 hidden on steam false  "
+    "keywords": "hit the ground running hit the ground running achievements fix the first sword within five seconds.   "
   },
   {
     "id": "achievements/icarus",
@@ -1061,7 +1061,7 @@
     "summary": "Ride Wildfire's hot pocket for five seconds without melting.",
     "section": "Achievements",
     "href": "/wiki/hammerbound/achievements/icarus",
-    "keywords": "icarus icarus achievements ride wildfire's hot pocket for five seconds without melting. progress target 1 hidden on steam false  "
+    "keywords": "icarus icarus achievements ride wildfire's hot pocket for five seconds without melting.   "
   },
   {
     "id": "achievements/running-on-fumes",
@@ -1069,7 +1069,7 @@
     "summary": "Fix a sword while exhausted.",
     "section": "Achievements",
     "href": "/wiki/hammerbound/achievements/running-on-fumes",
-    "keywords": "running on fumes running on fumes achievements fix a sword while exhausted. progress target 1 hidden on steam false  "
+    "keywords": "running on fumes running on fumes achievements fix a sword while exhausted.   "
   },
   {
     "id": "achievements/lucky-thirteen",
@@ -1077,7 +1077,7 @@
     "summary": "Fix 13 swords in one run.",
     "section": "Achievements",
     "href": "/wiki/hammerbound/achievements/lucky-thirteen",
-    "keywords": "tryhard lucky thirteen achievements fix 13 swords in one run. progress target 13 hidden on steam false  "
+    "keywords": "tryhard lucky thirteen achievements fix 13 swords in one run.   "
   },
   {
     "id": "achievements/deja-vu",
@@ -1085,7 +1085,7 @@
     "summary": "Get the same sword shape and hilt twice in a row.",
     "section": "Achievements",
     "href": "/wiki/hammerbound/achievements/deja-vu",
-    "keywords": "deja vu deja vu achievements get the same sword shape and hilt twice in a row. progress target 1 hidden on steam true  "
+    "keywords": "deja vu deja vu achievements get the same sword shape and hilt twice in a row. secret true  "
   },
   {
     "id": "achievements/marble-rain",
@@ -1093,7 +1093,7 @@
     "summary": "Earn at least 10,000 marbles from one sword.",
     "section": "Achievements",
     "href": "/wiki/hammerbound/achievements/marble-rain",
-    "keywords": "overpriced marble rain achievements earn at least 10,000 marbles from one sword. progress target 10000 hidden on steam false  "
+    "keywords": "overpriced marble rain achievements earn at least 10,000 marbles from one sword.   "
   },
   {
     "id": "achievements/human-metronome",
@@ -1101,7 +1101,7 @@
     "summary": "Land 32 consecutive on-beat Crescendo hits.",
     "section": "Achievements",
     "href": "/wiki/hammerbound/achievements/human-metronome",
-    "keywords": "human metronome human metronome achievements land 32 consecutive on-beat crescendo hits. progress target 32 hidden on steam false  "
+    "keywords": "human metronome human metronome achievements land 32 consecutive on-beat crescendo hits.   "
   },
   {
     "id": "achievements/can-opener",
@@ -1109,7 +1109,7 @@
     "summary": "Crack Steel armor with one hit.",
     "section": "Achievements",
     "href": "/wiki/hammerbound/achievements/can-opener",
-    "keywords": "can opener can opener achievements crack steel armor with one hit. progress target 1 hidden on steam false  "
+    "keywords": "can opener can opener achievements crack steel armor with one hit.   "
   },
   {
     "id": "achievements/boing",
@@ -1117,7 +1117,7 @@
     "summary": "Get 3 Gold bouncebacks in a row.",
     "section": "Achievements",
     "href": "/wiki/hammerbound/achievements/boing",
-    "keywords": "boi-oi-oing! boing achievements get 3 gold bouncebacks in a row. progress target 3 hidden on steam true  "
+    "keywords": "boi-oi-oing! boing achievements get 3 gold bouncebacks in a row. secret true  "
   },
   {
     "id": "achievements/first-fix",
@@ -1125,7 +1125,7 @@
     "summary": "Fix your first sword.",
     "section": "Achievements",
     "href": "/wiki/hammerbound/achievements/first-fix",
-    "keywords": "look, ma! first fix achievements fix your first sword. progress target 1 hidden on steam false  "
+    "keywords": "look, ma! first fix achievements fix your first sword.   "
   },
   {
     "id": "achievements/lifetime-service",
@@ -1133,7 +1133,7 @@
     "summary": "Fix 1,000 swords.",
     "section": "Achievements",
     "href": "/wiki/hammerbound/achievements/lifetime-service",
-    "keywords": "lifetime service award lifetime service achievements fix 1,000 swords. progress target 1000 hidden on steam false  "
+    "keywords": "lifetime service award lifetime service achievements fix 1,000 swords.   "
   },
   {
     "id": "achievements/marble-pile",
@@ -1141,7 +1141,7 @@
     "summary": "Hold 100,000 marbles.",
     "section": "Achievements",
     "href": "/wiki/hammerbound/achievements/marble-pile",
-    "keywords": "can't hold all these marbles marble pile achievements hold 100,000 marbles. progress target 100000 hidden on steam false  "
+    "keywords": "can't hold all these marbles marble pile achievements hold 100,000 marbles.   "
   },
   {
     "id": "achievements/marble-millionaire",
@@ -1149,7 +1149,7 @@
     "summary": "Hold 1,000,000 marbles.",
     "section": "Achievements",
     "href": "/wiki/hammerbound/achievements/marble-millionaire",
-    "keywords": "schoolyard superstar marble millionaire achievements hold 1,000,000 marbles. progress target 1000000 hidden on steam false  "
+    "keywords": "schoolyard superstar marble millionaire achievements hold 1,000,000 marbles.   "
   },
   {
     "id": "achievements/all-in",
@@ -1157,7 +1157,7 @@
     "summary": "Spend your entire balance in the upgrade tree.",
     "section": "Achievements",
     "href": "/wiki/hammerbound/achievements/all-in",
-    "keywords": "all in all in achievements spend your entire balance in the upgrade tree. progress target 1 hidden on steam false  "
+    "keywords": "all in all in achievements spend your entire balance in the upgrade tree.   "
   },
   {
     "id": "achievements/climbing-the-tree",
@@ -1165,7 +1165,7 @@
     "summary": "Buy every normal-tree upgrade.",
     "section": "Achievements",
     "href": "/wiki/hammerbound/achievements/climbing-the-tree",
-    "keywords": "stamp collector climbing the tree achievements buy every normal-tree upgrade. progress target 1 hidden on steam false  "
+    "keywords": "stamp collector climbing the tree achievements buy every normal-tree upgrade.   "
   },
   {
     "id": "achievements/lost-in-the-void",
@@ -1173,7 +1173,7 @@
     "summary": "Touch the Void Forge.",
     "section": "Achievements",
     "href": "/wiki/hammerbound/achievements/lost-in-the-void",
-    "keywords": "lost in the void lost in the void achievements touch the void forge. progress target 1 hidden on steam true  "
+    "keywords": "lost in the void lost in the void achievements touch the void forge. secret true  "
   },
   {
     "id": "achievements/union-break",
@@ -1181,7 +1181,7 @@
     "summary": "Let a full run pass without swinging.",
     "section": "Achievements",
     "href": "/wiki/hammerbound/achievements/union-break",
-    "keywords": "union break union break achievements let a full run pass without swinging. progress target 1 hidden on steam true  "
+    "keywords": "union break union break achievements let a full run pass without swinging. secret true  "
   },
   {
     "id": "achievements/bookworm",
@@ -1189,14 +1189,14 @@
     "summary": "Read every upgrade tooltip.",
     "section": "Achievements",
     "href": "/wiki/hammerbound/achievements/bookworm",
-    "keywords": "bookworm bookworm achievements read every upgrade tooltip. progress target 1 hidden on steam false  "
+    "keywords": "bookworm bookworm achievements read every upgrade tooltip.   "
   },
   {
     "id": "swords/orders",
     "title": "Sword orders",
-    "summary": "Sword orders draw their metal from a shared spawn pool that changes with upgrades.",
+    "summary": "Which metals customers order depends on the upgrades you've bought.",
     "section": "Sword system",
     "href": "/wiki/hammerbound/swords/orders",
-    "keywords": "sword orders orders sword system sword orders draw their metal from a shared spawn pool that changes with upgrades.  mechanics smithing unlocks and orders upgrades advance the pool. later pools favor more valuable metals and eventually stop offering the cheapest ones. the table lists each pool’s relative weights. metal spawn pools level copper weight steel weight gold weight mithril weight [[0,100,0,0,0],[1,70,30,0,0],[2,50,50,0,0],[3,40,60,0,0],[4,30,70,0,0],[5,20,45,35,0],[6,15,35,50,0],[7,12,28,60,0],[8,10,20,70,0],[9,8,17,55,20],[10,5,15,50,30],[11,3,15,42,40],[12,0,15,30,55]]"
+    "keywords": "sword orders orders sword system which metals customers order depends on the upgrades you've bought.  how it works each smithing unlock and orders upgrade shifts the mix toward pricier metals, and eventually the cheapest ones stop showing up. the table shows the chance of each metal after each upgrade. which metals get ordered upgrades bought copper steel gold mithril [[\"at the start\",\"100%\",\"\",\"\",\"\"],[\"after steelsmithing\",\"70%\",\"30%\",\"\",\"\"],[\"after steel orders 1\",\"50%\",\"50%\",\"\",\"\"],[\"after steel orders 2\",\"40%\",\"60%\",\"\",\"\"],[\"after steel orders 3\",\"30%\",\"70%\",\"\",\"\"],[\"after goldsmithing\",\"20%\",\"45%\",\"35%\",\"\"],[\"after gold orders 1\",\"15%\",\"35%\",\"50%\",\"\"],[\"after gold orders 2\",\"12%\",\"28%\",\"60%\",\"\"],[\"after gold orders 3\",\"10%\",\"20%\",\"70%\",\"\"],[\"after mithrilsmithing\",\"8%\",\"17%\",\"55%\",\"20%\"],[\"after mithril orders 1\",\"5%\",\"15%\",\"50%\",\"30%\"],[\"after mithril orders 2\",\"3%\",\"15%\",\"42%\",\"40%\"],[\"after mithril orders 3\",\"\",\"15%\",\"30%\",\"55%\"]]"
   }
 ]

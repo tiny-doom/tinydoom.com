@@ -26,14 +26,19 @@ describe("Hammerbound wiki catalog", () => {
 		expect(getWikiPage("hammers", "singularity")?.hammer?.primaryUpgradeId).toBe("void-skills/singularity");
 	});
 
-	test("formats sourced ranges and percentages for players", () => {
-		const facts = getWikiPage("hammers", "pennyroyal")?.facts;
-		const heat = facts?.find((fact) => fact.label === "Good heat");
-		const tap = facts?.find((fact) => fact.label === "Free-tap charge ceiling");
-		if (!heat || !tap) throw new Error("Missing Pennyroyal heat or tap facts");
-		expect(formatWikiFact(heat)).toBe("30 to 85 heat");
-		expect(formatWikiFact(tap)).toBe("50% of full charge");
+	test("words hammer stats for players", () => {
+		const stats = getWikiPage("hammers", "pennyroyal")?.hammer?.stats;
+		const heat = stats?.find((fact) => fact.label === "Best heat");
+		const stamina = stats?.find((fact) => fact.label === "Stamina");
+		if (!heat || !stamina) throw new Error("Missing Pennyroyal heat or stamina stats");
+		expect(formatWikiFact(heat)).toBe("30 to 85");
+		expect(formatWikiFact(stamina)).toBe("10% more than usual");
 		expect(formatWikiFact({ label: "Price", value: 200, unit: "marbles", sources: [] })).toBe("200 marbles");
+	});
+
+	test("shows every marble and gives every achievement game art", () => {
+		expect(getWikiPage("currency", "marbles")?.gallery?.items.map((item) => item.caption)).toContain("100 trillion");
+		expect(getWikiPages("achievements").every((page) => page.icon)).toBe(true);
 	});
 
 	test("formats generated values without losing false or zero", () => {

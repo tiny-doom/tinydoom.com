@@ -106,7 +106,6 @@ for (const [name, relative] of Object.entries({
 	pennyroyal: "assets/visual/skill_icons/normal/small/hammer/hammer_copper.png",
 	wildfire: "assets/visual/skill_icons/normal/small/hammer/hammer_mithril.png",
 	voidCrescendo: "assets/visual/skill_icons/void/small/hammer/hammer_crescendo_remembered.png",
-	marbleSheet: "assets/visual/ui/marbles_round_small.png",
 	notes: "assets/visual/ui/notes_charcoal.png",
 	heads: "assets/visual/hammer/hammer_heads.png",
 	handle: "assets/visual/hammer/hammer_handle.png",
@@ -143,13 +142,25 @@ hammerContext.drawImage(clef, headLeft - left, headTop - top);
 await writeFile(path.join(assets, "crescendo-composite.png"), hammerCanvas.toBuffer("image/png"));
 art.hammer = "/wiki/hammerbound/assets/crescendo-composite.png";
 
-const marbleSheet = await image("marbleSheet");
-const marbleFrames = Number(capture(await source("mechanics/currency/pebble.tscn"), /^hframes = (\d+)/m));
-const marbleSize = marbleSheet.width / marbleFrames;
-const marbleCanvas = createCanvas(marbleSize, marbleSheet.height);
-marbleCanvas.getContext("2d").drawImage(marbleSheet, 0, 0, marbleSize, marbleSheet.height, 0, 0, marbleSize, marbleSheet.height);
-await writeFile(path.join(assets, "marble.png"), marbleCanvas.toBuffer("image/png"));
-art.marble = "/wiki/hammerbound/assets/marble.png";
+const logo = await image("logo");
+const logoCanvas = createCanvas(logo.width, logo.height);
+const logoContext = logoCanvas.getContext("2d");
+logoContext.drawImage(logo, 0, 0);
+const logoPixels = logoContext.getImageData(0, 0, logo.width, logo.height);
+const alphaAt = (x, y) => x < 0 || y < 0 || x >= logo.width || y >= logo.height ? 0 : logoPixels.data[(y * logo.width + x) * 4 + 3];
+const outline = [];
+for (let y = 0; y < logo.height; y++) {
+	for (let x = 0; x < logo.width; x++) {
+		const index = (y * logo.width + x) * 4;
+		const color = `#${Buffer.from(logoPixels.data.subarray(index, index + 3)).toString("hex")}`;
+		if (alphaAt(x, y) && color === palette[21] && [[1, 0], [-1, 0], [0, 1], [0, -1], [1, 1], [1, -1], [-1, 1], [-1, -1]].some(([dx, dy]) => !alphaAt(x + dx, y + dy))) outline.push(index);
+	}
+}
+if (!outline.length) throw new Error("Logo outline colour not found");
+for (const index of outline) logoPixels.data[index + 3] = 0;
+logoContext.putImageData(logoPixels, 0, 0);
+await writeFile(path.join(assets, "hammerbound_logo_borderless.png"), logoCanvas.toBuffer("image/png"));
+art.logoBorderless = "/wiki/hammerbound/assets/hammerbound_logo_borderless.png";
 
 const noteCanvas = createCanvas(8, 12);
 noteCanvas.getContext("2d").drawImage(await image("notes"), 16, 0, 8, 12, 0, 0, 8, 12);
