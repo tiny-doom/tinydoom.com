@@ -1,9 +1,12 @@
 import { createHash } from "node:crypto";
 import { execFileSync } from "node:child_process";
-import { mkdir, readFile, copyFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { createCanvas, loadImage } from "@napi-rs/canvas";
+import { assetPipeline } from "./assets.mjs";
+import { generateCatalog } from "./catalog.mjs";
+import { buildSearchIndex } from "./search-index.mjs";
 
 const site = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const commonGit = path.resolve(site, execFileSync("git", ["-C", site, "rev-parse", "--git-common-dir"], { encoding: "utf8" }).trim());
@@ -13,6 +16,7 @@ const assets = path.join(site, "public/wiki/hammerbound/assets");
 const sourceFiles = new Map();
 await mkdir(output, { recursive: true });
 await mkdir(assets, { recursive: true });
+const images = assetPipeline({ game, assets, sources: sourceFiles });
 
 async function source(relative) {
 	const bytes = await readFile(path.join(game, relative));
@@ -39,10 +43,7 @@ function field(text, name) {
 }
 
 async function copy(relative, name = path.basename(relative)) {
-	const bytes = await readFile(path.join(game, relative));
-	sourceFiles.set(relative, createHash("sha256").update(bytes).digest("hex"));
-	await copyFile(path.join(game, relative), path.join(assets, name));
-	return `/wiki/hammerbound/assets/${name}`;
+	return (await images.copy(relative, name))?.src ?? "/wiki/hammerbound/assets/neutral.png";
 }
 
 const style = await source("mechanics/forge/hammers/crescendo/crescendo.gd");
@@ -86,6 +87,14 @@ while (frameOffset < paletteBytes.length) {
 }
 if (!palette.length) throw new Error("Game palette contains no palette chunk");
 
+const neutral = createCanvas(32, 32);
+const neutralContext = neutral.getContext("2d");
+neutralContext.fillStyle = palette[39];
+neutralContext.fillRect(8, 7, 16, 18);
+neutralContext.clearRect(8, 7, 3, 3);
+neutralContext.clearRect(21, 22, 3, 3);
+await writeFile(path.join(assets, "neutral.png"), neutral.toBuffer("image/png"));
+
 const art = {};
 for (const [name, relative] of Object.entries({
 	logo: "assets/visual/branding/hammerbound_logo.png",
@@ -94,10 +103,16 @@ for (const [name, relative] of Object.entries({
 	fontHeading: "assets/visual/fonts/Retrobit.ttf",
 	crescendo: "assets/visual/skill_icons/normal/small/hammer/hammer_steel.png",
 	mithril: "assets/visual/skill_icons/normal/large/ingots/ingot_mithril.png",
+	copper: "assets/visual/skill_icons/normal/small/ingots/ingots_copper.png",
+	steel: "assets/visual/skill_icons/normal/large/ingots/ingot_steel.png",
+	gold: "assets/visual/skill_icons/normal/large/ingots/ingot_gold.png",
+	hex: "assets/visual/skill_icons/void/small/hammer/hammer_nightsilver.png",
+	coup: "assets/visual/skill_icons/void/small/hammer/hammer_kingsbane.png",
+	singularity: "assets/visual/skill_icons/void/small/hammer/hammer_void.png",
 	pennyroyal: "assets/visual/skill_icons/normal/small/hammer/hammer_copper.png",
 	wildfire: "assets/visual/skill_icons/normal/small/hammer/hammer_mithril.png",
 	voidCrescendo: "assets/visual/skill_icons/void/small/hammer/hammer_crescendo_remembered.png",
-	marbleSheet: "assets/visual/ui/ui_set.png",
+	marbleSheet: "assets/visual/ui/marbles_round_small.png",
 	wall: "assets/visual/forge/wall.png",
 	anvil: "assets/visual/forge/anvil.png",
 	floor: "assets/visual/forge/floor.png",
@@ -107,6 +122,7 @@ for (const [name, relative] of Object.entries({
 	shadows: "assets/visual/forge/shadows.png",
 	log: "assets/visual/forge/log.png",
 	stone: "assets/visual/skill_tree/bg_normal.png",
+	sparkles: "assets/visual/skill_tree/sparkles_dark_bg.png",
 	glyph: "assets/visual/skill_tree/glyphs/glyph_big_1.png",
 	glyphSmall: "assets/visual/skill_tree/glyphs/glyph01.png",
 	nodeFrame: "assets/visual/skill_icons/normal/small/frames/frame_iron.png",
@@ -148,8 +164,11 @@ hammerContext.drawImage(clef, headLeft - left, headTop - top);
 await writeFile(path.join(assets, "crescendo-composite.png"), hammerCanvas.toBuffer("image/png"));
 art.hammer = "/wiki/hammerbound/assets/crescendo-composite.png";
 
-const marbleCanvas = createCanvas(12, 10);
-marbleCanvas.getContext("2d").drawImage(await image("marbleSheet"), 87, 3, 12, 10, 0, 0, 12, 10);
+const marbleSheet = await image("marbleSheet");
+const marbleFrames = Number(capture(await source("mechanics/currency/pebble.tscn"), /^hframes = (\d+)/m));
+const marbleSize = marbleSheet.width / marbleFrames;
+const marbleCanvas = createCanvas(marbleSize, marbleSheet.height);
+marbleCanvas.getContext("2d").drawImage(marbleSheet, 0, 0, marbleSize, marbleSheet.height, 0, 0, marbleSize, marbleSheet.height);
 await writeFile(path.join(assets, "marble.png"), marbleCanvas.toBuffer("image/png"));
 art.marble = "/wiki/hammerbound/assets/marble.png";
 
@@ -220,6 +239,30 @@ sceneContext.drawImage(hammerCanvas, 204, 135);
 await writeFile(path.join(assets, "forge-scene.png"), sceneCanvas.toBuffer("image/png"));
 art.forgeScene = "/wiki/hammerbound/assets/forge-scene.png";
 
+const backdrop = createCanvas(480, 360);
+const backdropContext = backdrop.getContext("2d");
+backdropContext.imageSmoothingEnabled = false;
+const sky = backdropContext.createLinearGradient(0, 0, 0, 240);
+sky.addColorStop(0, palette[16]);
+sky.addColorStop(0.6, palette[19]);
+sky.addColorStop(1, palette[10]);
+backdropContext.fillStyle = sky;
+backdropContext.fillRect(0, 0, 480, 360);
+const sparkles = await image("sparkles");
+let seed = 27;
+const random = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+for (let index = 0; index < 24; index++) {
+	backdropContext.globalAlpha = 0.35 + random() * 0.6;
+	backdropContext.drawImage(sparkles, Math.floor(random() * 480), Math.floor(random() * 180));
+}
+for (let y = 0; y < sceneCanvas.height; y++) {
+	backdropContext.globalAlpha = Math.min(1, y / 70);
+	backdropContext.drawImage(sceneCanvas, 0, y, 480, 1, 0, 112 + y, 480, 1);
+}
+await writeFile(path.join(assets, "wiki-backdrop.png"), backdrop.toBuffer("image/png"));
+art.backdrop = "/wiki/hammerbound/assets/wiki-backdrop.png";
+
+const achievements = await source("utils/global/achievement_manager.gd");
 const data = {
 	slug: "crescendo",
 	title: field(crescendoNode, "title"),
@@ -238,6 +281,8 @@ const data = {
 	hitWindowFrames: Number(capture(sheet, /@export var hit_window_frames: float = ([\d.]+)/)),
 	amplified: field(crescendoNode, "amplified_description"),
 	unlockCost: Number(capture(crescendoNode, /^cost = (\d+)/m)),
+	metronomeHits: Number(capture(achievements, /HUMAN_METRONOME:\s*(\d+)/)),
+	amplifiedWindow: Number(capture(style, /hit_window_frames \*= ([\d.]+)/)),
 	prerequisites: capture(crescendoNode, /^prerequisite_nodes = (.+)$/m).match(/NodePath\("\.\.\/([^\"]+)"\)/g).map((part) => capture(part, /\.\.\/([^\"]+)/)),
 	mithril: {
 		title: "Mithril",
@@ -251,4 +296,9 @@ const data = {
 };
 await writeFile(path.join(output, "crescendo.json"), `${JSON.stringify(data, null, 2)}\n`);
 await writeFile(path.join(assets, "palette.css"), `:root {\n${palette.map((color, index) => `\t--hb-p${index}: ${color};`).join("\n")}\n}\n`);
-console.log(`Generated ${data.title}: ${data.sequence} notes, ${data.unlockCost} marbles. ${sourceFiles.size} source files.`);
+const catalog = await generateCatalog({ source, images, revision: data.sources.revision, crescendo: data });
+catalog.sources = Object.fromEntries(sourceFiles);
+await writeFile(path.join(output, "catalog.json"), `${JSON.stringify(catalog, null, 2)}\n`);
+await images.save(output);
+await buildSearchIndex(output);
+console.log(`Generated ${catalog.pages.length} wiki pages across ${catalog.sections.length} sections from ${sourceFiles.size} source files.`);

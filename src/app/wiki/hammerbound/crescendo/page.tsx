@@ -1,4 +1,4 @@
-import { CrescendoPage } from "@/domain/hammerbound-wiki/crescendo-page";
+import { CrescendoWiki } from "@/domain/hammerbound-wiki/public";
 
 export default async function Page({
 	searchParams,
@@ -6,5 +6,5 @@ export default async function Page({
 	searchParams: Promise<{ direction?: string }>;
 }) {
 	const { direction } = await searchParams;
-	return <CrescendoPage direction={direction ?? "field-guide"} />;
+	return <CrescendoWiki variant={direction === "forge-wiki" || direction === "forge" ? "forge-wiki" : "parchment"} />;
 }

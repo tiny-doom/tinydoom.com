@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "skills/copper-orders",
+    "title": "Copper Orders",
+    "summary": "Oy, copper!",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/copper-orders",
+    "keywords": "copper orders copper orders normal skill tree oy, copper! cost 200 maximum points 1 starts unlocked true demo locked false"
+  },
+  {
+    "id": "skills/copper-hammer",
+    "title": "Pennyroyal",
+    "summary": "Your trusty companion.",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/copper-hammer",
+    "keywords": "pennyroyal copper hammer normal skill tree your trusty companion. cost 200 maximum points 1 starts unlocked true demo locked false"
+  },
+  {
+    "id": "skills/shiny-copper",
+    "title": "Shiny Copper",
+    "summary": "Copper swords are worth a lot more (+30%)",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/shiny-copper",
+    "keywords": "shiny copper shiny copper normal skill tree copper swords are worth a lot more (+30%) cost 500 maximum points 3 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/forgive-forget-1",
+    "title": "Forgive & Forget I",
+    "summary": "+1 mistake before sword shatters.",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/forgive-forget-1",
+    "keywords": "forgive & forget i forgive forget 1 normal skill tree +1 mistake before sword shatters. cost 500 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/longer-days-1",
+    "title": "Longer Days I",
+    "summary": "The sun lingers. More time to work!",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/longer-days-1",
+    "keywords": "longer days i longer days 1 normal skill tree the sun lingers. more time to work! cost 500 maximum points 2 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/steelsmithing",
+    "title": "Steelsmithing",
+    "summary": "Armored swords can now appear.",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/steelsmithing",
+    "keywords": "steelsmithing steelsmithing normal skill tree armored swords can now appear. cost 1000 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/steel-orders",
+    "title": "Steel Orders",
+    "summary": "Steel swords appear twice as often.",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/steel-orders",
+    "keywords": "steel orders steel orders normal skill tree steel swords appear twice as often. cost 750 maximum points 3 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/shimmering-steel",
+    "title": "Shimmering Steel",
+    "summary": "Steel swords are worth a lot more (+30%)",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/shimmering-steel",
+    "keywords": "shimmering steel shimmering steel normal skill tree steel swords are worth a lot more (+30%) cost 750 maximum points 3 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/hot-damn-1",
+    "title": "Hot Streak I",
+    "summary": "Build streak faster.",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/hot-damn-1",
+    "keywords": "hot streak i hot damn 1 normal skill tree build streak faster. cost 3000 maximum points 5 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/forgive-forget-2",
+    "title": "Forgive & Forget II",
+    "summary": "+1 additional mistake allowed.",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/forgive-forget-2",
+    "keywords": "forgive & forget ii forgive forget 2 normal skill tree +1 additional mistake allowed. cost 3000 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/blowhard-1",
+    "title": "Blowhard I",
+    "summary": "Your forge can run even hotter! Maximum streak multiplier: 12.5x.",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/blowhard-1",
+    "keywords": "blowhard i blowhard 1 normal skill tree your forge can run even hotter! maximum streak multiplier: 12.5x. cost 3000 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/crescendo",
+    "title": "Crescendo",
+    "summary": "Every fourth hit sings.",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/crescendo",
+    "keywords": "crescendo crescendo normal skill tree every fourth hit sings. cost 6000 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/goofsmithing",
+    "title": "Goofsmithing",
+    "summary": "Cooking orders (steak, pancake, banana) and tier-0 smashables start arriving.",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/goofsmithing",
+    "keywords": "goofsmithing goofsmithing normal skill tree cooking orders (steak, pancake, banana) and tier-0 smashables start arriving. cost 6000 maximum points 1 starts unlocked false demo locked true"
+  },
+  {
+    "id": "skills/word-of-mouth",
+    "title": "Word of Mouth",
+    "summary": "Odd jobs arrive more often: cooking order weight ×2 and smash chance +0.1 per rank.",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/word-of-mouth",
+    "keywords": "word of mouth word of mouth normal skill tree odd jobs arrive more often: cooking order weight ×2 and smash chance +0.1 per rank. cost 10000 maximum points 3 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/chefs-kiss",
+    "title": "Chef's Kiss",
+    "summary": "Cooking and smashing pay ×1.3 per rank.",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/chefs-kiss",
+    "keywords": "chef's kiss chefs kiss normal skill tree cooking and smashing pay ×1.3 per rank. cost 10000 maximum points 3 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/smash-hit",
+    "title": "Smash Hit",
+    "summary": "Even more stuff to smash!",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/smash-hit",
+    "keywords": "smash hit smash hit normal skill tree even more stuff to smash! cost 30000 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/flipside",
+    "title": "Flipside",
+    "summary": "A new culinary adventure! Three more dishes join the menu.",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/flipside",
+    "keywords": "flipside flipside normal skill tree a new culinary adventure! three more dishes join the menu. cost 30000 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/wrecking-ball",
+    "title": "Wrecking Ball",
+    "summary": "Smashables get knocked half as far, so fewer tumble off the anvil.",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/wrecking-ball",
+    "keywords": "wrecking ball wrecking ball normal skill tree smashables get knocked half as far, so fewer tumble off the anvil. cost 30000 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/no-soup-for-you",
+    "title": "No Soup For You",
+    "summary": "Your customers are pickier eaters, but pay better.",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/no-soup-for-you",
+    "keywords": "no soup for you no soup for you normal skill tree your customers are pickier eaters, but pay better. cost 30000 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/steady-hand-1",
+    "title": "Steady Hand I",
+    "summary": "Precise work pays better. All swords are worth 10% more.",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/steady-hand-1",
+    "keywords": "steady hand i steady hand 1 normal skill tree precise work pays better. all swords are worth 10% more. cost 40000 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/goldsmithing",
+    "title": "Goldsmithing",
+    "summary": "Gold swords will now appear!",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/goldsmithing",
+    "keywords": "goldsmithing goldsmithing normal skill tree gold swords will now appear! cost 6000 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/glittering-gold",
+    "title": "Glittering Gold",
+    "summary": "Gold swords are worth a lot more (+30%)",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/glittering-gold",
+    "keywords": "glittering gold glittering gold normal skill tree gold swords are worth a lot more (+30%) cost 10000 maximum points 3 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/gold-orders",
+    "title": "Gold Orders",
+    "summary": "Gold swords appear twice as often.",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/gold-orders",
+    "keywords": "gold orders gold orders normal skill tree gold swords appear twice as often. cost 10000 maximum points 3 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/wildfire",
+    "title": "Wildfire",
+    "summary": "Keep it hot, but don't melt it!",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/wildfire",
+    "keywords": "wildfire wildfire normal skill tree keep it hot, but don't melt it! cost 30000 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/blowhard-2",
+    "title": "Blowhard II",
+    "summary": "Fan the flames! Maximum streak multiplier +2.5x.",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/blowhard-2",
+    "keywords": "blowhard ii blowhard 2 normal skill tree fan the flames! maximum streak multiplier +2.5x. cost 40000 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/hot-damn-2",
+    "title": "Hot Streak II",
+    "summary": "Build streak much faster.",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/hot-damn-2",
+    "keywords": "hot streak ii hot damn 2 normal skill tree build streak much faster. cost 40000 maximum points 3 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/longer-days-2",
+    "title": "Longer Days II",
+    "summary": "The sun sets a little later. More time to work!",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/longer-days-2",
+    "keywords": "longer days ii longer days 2 normal skill tree the sun sets a little later. more time to work! cost 50000 maximum points 3 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/banesmithing",
+    "title": "Banesmithing",
+    "summary": "Kingsbane swords appear.",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/banesmithing",
+    "keywords": "banesmithing banesmithing normal skill tree kingsbane swords appear. cost 120000 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/kingsbane-orders",
+    "title": "Kingsbane Orders",
+    "summary": "Kingsbane orders appear more often.",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/kingsbane-orders",
+    "keywords": "kingsbane orders kingsbane orders normal skill tree kingsbane orders appear more often. cost 75000 maximum points 3 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/kingsbane-value",
+    "title": "A Royal Price",
+    "summary": "Kingsbane swords ×1.5 per rank.",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/kingsbane-value",
+    "keywords": "a royal price kingsbane value normal skill tree kingsbane swords ×1.5 per rank. cost 150000 maximum points 3 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/blowhard-3",
+    "title": "Blowhard III",
+    "summary": "A roaring forge raises your maximum streak multiplier by 5x.",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/blowhard-3",
+    "keywords": "blowhard iii blowhard 3 normal skill tree a roaring forge raises your maximum streak multiplier by 5x. cost 375000 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/coup-de-grace",
+    "title": "Coup de Grâce",
+    "summary": "Unlocks the glass-cannon hammer.",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/coup-de-grace",
+    "keywords": "coup de grace coup de grace normal skill tree unlocks the glass-cannon hammer. cost 1125000 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/royal-seal",
+    "title": "Royal Seal",
+    "summary": "The royal stamp of quality. All orders are worth 50% more.",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/royal-seal",
+    "keywords": "royal seal royal seal normal skill tree the royal stamp of quality. all orders are worth 50% more. cost 1500000 maximum points 3 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/steady-hand-3",
+    "title": "Steady Hand III",
+    "summary": "Masterwork doesn't come cheap. All swords are worth 20% more.",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/steady-hand-3",
+    "keywords": "steady hand iii steady hand 3 normal skill tree masterwork doesn't come cheap. all swords are worth 20% more. cost 1500000 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/mithrilsmithing",
+    "title": "Mithrilsmithing",
+    "summary": "The ancient art of mithril forging.",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/mithrilsmithing",
+    "keywords": "mithrilsmithing mithrilsmithing normal skill tree the ancient art of mithril forging. cost 80000 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/mithril-orders",
+    "title": "Mithril Orders",
+    "summary": "Mithril blades appear in your queue.",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/mithril-orders",
+    "keywords": "mithril orders mithril orders normal skill tree mithril blades appear in your queue. cost 50000 maximum points 3 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/handshake-deal",
+    "title": "Handshake Deal",
+    "summary": "A firm handshake goes a long way. All swords are worth 50% more.",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/handshake-deal",
+    "keywords": "handshake deal handshake deal normal skill tree a firm handshake goes a long way. all swords are worth 50% more. cost 1000000 maximum points 3 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/lustrous-mithril",
+    "title": "Lustrous Mithril",
+    "summary": "Mithril swords are worth a lot more (+50%)",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/lustrous-mithril",
+    "keywords": "lustrous mithril lustrous mithril normal skill tree mithril swords are worth a lot more (+50%) cost 100000 maximum points 3 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/hot-damn-3",
+    "title": "Hot Streak III",
+    "summary": "Build streak super fast.",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/hot-damn-3",
+    "keywords": "hot streak iii hot damn 3 normal skill tree build streak super fast. cost 250000 maximum points 3 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/steady-hand-2",
+    "title": "Steady Hand II",
+    "summary": "Your handiwork commands a premium. All swords are worth 15% more.",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/steady-hand-2",
+    "keywords": "steady hand ii steady hand 2 normal skill tree your handiwork commands a premium. all swords are worth 15% more. cost 1000000 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/hex",
+    "title": "Hex",
+    "summary": "Build magic, then spend it in one big blow.",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/hex",
+    "keywords": "hex hex normal skill tree build magic, then spend it in one big blow. cost 750000 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "skills/prestige",
+    "title": "Prestige!",
+    "summary": "Transcend into the void.",
+    "section": "Normal skill tree",
+    "href": "/wiki/hammerbound/skills/prestige",
+    "keywords": "prestige! prestige normal skill tree transcend into the void. cost 8000000 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/cross-metal-properties",
+    "title": "Unnatural Alloys",
+    "summary": "Any sword can carry another metal's twist, e.g. Gold with Steel armor.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/cross-metal-properties",
+    "keywords": "unnatural alloys cross metal properties void skill tree any sword can carry another metal's twist, e.g. gold with steel armor. cost 1 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/remembered-wealth",
+    "title": "Remembered Wealth",
+    "summary": "All earnings ×2: swords, cooking, smashing, apprentices.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/remembered-wealth",
+    "keywords": "remembered wealth remembered wealth void skill tree all earnings ×2: swords, cooking, smashing, apprentices. cost 3 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/void-earnings-2",
+    "title": "The Market Kneels",
+    "summary": "Round bonuses (Perfect Round, Full House, Five of a Kind, Mass Production) pay double.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/void-earnings-2",
+    "keywords": "the market kneels void earnings 2 void skill tree round bonuses (perfect round, full house, five of a kind, mass production) pay double. cost 3 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/warped-stock",
+    "title": "Mongrel Metals",
+    "summary": "Hybrid swords turn up far more often.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/warped-stock",
+    "keywords": "mongrel metals warped stock void skill tree hybrid swords turn up far more often. cost 4 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/void-crescendo",
+    "title": "Crescendo da Capo",
+    "summary": "From the top: Crescendo stays in your hands through every prestige.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/void-crescendo",
+    "keywords": "crescendo da capo void crescendo void skill tree from the top: crescendo stays in your hands through every prestige. cost 2 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/void-wildfire",
+    "title": "Wildfire Rekindled",
+    "summary": "The fire never quite goes out: Wildfire stays through every prestige.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/void-wildfire",
+    "keywords": "wildfire rekindled void wildfire void skill tree the fire never quite goes out: wildfire stays through every prestige. cost 3 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/void-hex",
+    "title": "Stubborn Hex",
+    "summary": "Some curses refuse to lift: Hex stays through every prestige.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/void-hex",
+    "keywords": "stubborn hex void hex void skill tree some curses refuse to lift: hex stays through every prestige. cost 4 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/void-coup-de-grace",
+    "title": "Revolution",
+    "summary": "After the coup, the new order: Coup de Grâce stays through every prestige.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/void-coup-de-grace",
+    "keywords": "revolution void coup de grace void skill tree after the coup, the new order: coup de grace stays through every prestige. cost 5 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/void-sparks",
+    "title": "The Void Beckons",
+    "summary": "The sparks have started falling the wrong way.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/void-sparks",
+    "keywords": "the void beckons void sparks void skill tree the sparks have started falling the wrong way. cost 2 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/singing-metals",
+    "title": "Something Hums Along",
+    "summary": "The song in the forge is no longer only yours.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/singing-metals",
+    "keywords": "something hums along singing metals void skill tree the song in the forge is no longer only yours. cost 3 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/it-spirals",
+    "title": "It Turns Inward",
+    "summary": "The floor has grown impatient.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/it-spirals",
+    "keywords": "it turns inward it spirals void skill tree the floor has grown impatient. cost 4 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/anvil-cracks",
+    "title": "Something Wants Out",
+    "summary": "There is light where there should be iron.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/anvil-cracks",
+    "keywords": "something wants out anvil cracks void skill tree there is light where there should be iron. cost 5 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/whispers",
+    "title": "It Speaks Your Name",
+    "summary": "Every blow is answered, very quietly.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/whispers",
+    "keywords": "it speaks your name whispers void skill tree every blow is answered, very quietly. cost 6 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/hero-commissions",
+    "title": "A Hero Calls",
+    "summary": "Legendary blades arrive, glowing, with a name and a fortune attached.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/hero-commissions",
+    "keywords": "a hero calls hero commissions void skill tree legendary blades arrive, glowing, with a name and a fortune attached. cost 30 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/forge-ghostly-eye",
+    "title": "The Walls Have Learned My Name",
+    "summary": "The walls are thinner than they were.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/forge-ghostly-eye",
+    "keywords": "the walls have learned my name forge ghostly eye void skill tree the walls are thinner than they were. cost 40 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/legends-are-forged",
+    "title": "Legends Are Forged",
+    "summary": "Hero commissions arrive more often and are worth more.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/legends-are-forged",
+    "keywords": "legends are forged legends are forged void skill tree hero commissions arrive more often and are worth more. cost 45 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/forge-tentacles",
+    "title": "Something Is Counting My Bones",
+    "summary": "It's in the corner. It has always been in the corner.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/forge-tentacles",
+    "keywords": "something is counting my bones forge tentacles void skill tree it's in the corner. it has always been in the corner. cost 60 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/final-commission",
+    "title": "The Final Commission",
+    "summary": "Every forge round becomes the final boss: one sword, 60 s, three stages of three twists.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/final-commission",
+    "keywords": "the final commission final commission void skill tree every forge round becomes the final boss: one sword, 60 s, three stages of three twists. cost 80 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/the-tiniest-doom",
+    "title": "The Tiniest Doom",
+    "summary": "Glows eerie purple; buying it rolls the credits. Unlocks when the boss is beaten.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/the-tiniest-doom",
+    "keywords": "the tiniest doom the tiniest doom void skill tree glows eerie purple; buying it rolls the credits. unlocks when the boss is beaten. cost 0 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/nightsilversmithing",
+    "title": "Nightsilver",
+    "summary": "Nightsilver swords join the order pool.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/nightsilversmithing",
+    "keywords": "nightsilver nightsilversmithing void skill tree nightsilver swords join the order pool. cost 10 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/nightsilver-orders",
+    "title": "Nightsilver Deliveries",
+    "summary": "Nightsilver orders appear more often.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/nightsilver-orders",
+    "keywords": "nightsilver deliveries nightsilver orders void skill tree nightsilver orders appear more often. cost 5 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/nightsilver-value",
+    "title": "Moonlit Profits",
+    "summary": "Nightsilver swords sell for ×2.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/nightsilver-value",
+    "keywords": "moonlit profits nightsilver value void skill tree nightsilver swords sell for ×2. cost 6 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/nightsilver-streak-cap",
+    "title": "Sixtyfold",
+    "summary": "Streak ceiling rises to 60×.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/nightsilver-streak-cap",
+    "keywords": "sixtyfold nightsilver streak cap void skill tree streak ceiling rises to 60×. cost 8 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/singularity",
+    "title": "Singularity",
+    "summary": "Unlocks the Singularity hammer: charge meter, 2× to 100× combo ladder.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/singularity",
+    "keywords": "singularity singularity void skill tree unlocks the singularity hammer: charge meter, 2× to 100× combo ladder. cost 15 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/nightsilver-general-value",
+    "title": "Everything Is Precious",
+    "summary": "Every sword metal sells for ×1.5.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/nightsilver-general-value",
+    "keywords": "everything is precious nightsilver general value void skill tree every sword metal sells for ×1.5. cost 8 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/nightsilver-bargain",
+    "title": "The Nightsilver Bargain",
+    "summary": "Nightsilver pays 10× and pops up twice as often.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/nightsilver-bargain",
+    "keywords": "the nightsilver bargain nightsilver bargain void skill tree nightsilver pays 10× and pops up twice as often. cost 10 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/voidstonesmithing",
+    "title": "Voidstone",
+    "summary": "Voidstone swords join the order pool; the forge's ingot pile becomes void ingots.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/voidstonesmithing",
+    "keywords": "voidstone voidstonesmithing void skill tree voidstone swords join the order pool; the forge's ingot pile becomes void ingots. cost 20 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/voidstone-orders",
+    "title": "Voidstone Deliveries",
+    "summary": "Voidstone orders appear more often.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/voidstone-orders",
+    "keywords": "voidstone deliveries voidstone orders void skill tree voidstone orders appear more often. cost 10 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/voidstone-value",
+    "title": "The Price of Nothing",
+    "summary": "Voidstone swords sell for ×2.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/voidstone-value",
+    "keywords": "the price of nothing voidstone value void skill tree voidstone swords sell for ×2. cost 12 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/voidstone-streak-cap",
+    "title": "Hundredfold",
+    "summary": "Streak ceiling rises to 100×.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/voidstone-streak-cap",
+    "keywords": "hundredfold voidstone streak cap void skill tree streak ceiling rises to 100×. cost 15 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/master-of-none",
+    "title": "Master of None",
+    "summary": "Morphs into a random unlocked hammer for every sword, rainbow sparks, slightly higher multiplier.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/master-of-none",
+    "keywords": "master of none master of none void skill tree morphs into a random unlocked hammer for every sword, rainbow sparks, slightly higher multiplier. cost 30 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/blue-apprentice",
+    "title": "Blue Apprentice",
+    "summary": "Hires an apprentice who earns marbles in the background.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/blue-apprentice",
+    "keywords": "blue apprentice blue apprentice void skill tree hires an apprentice who earns marbles in the background. cost 3 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/apprentice-offline-earnings",
+    "title": "While You Sleep",
+    "summary": "Apprentices keep earning while the game is closed.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/apprentice-offline-earnings",
+    "keywords": "while you sleep apprentice offline earnings void skill tree apprentices keep earning while the game is closed. cost 8 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/grey-apprentice",
+    "title": "Grey Apprentice",
+    "summary": "Hires a second apprentice.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/grey-apprentice",
+    "keywords": "grey apprentice grey apprentice void skill tree hires a second apprentice. cost 6 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/anvils-sing",
+    "title": "They Hum When You Sleep",
+    "summary": "The apprentices' anvils keep time with something.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/anvils-sing",
+    "keywords": "they hum when you sleep anvils sing void skill tree the apprentices' anvils keep time with something. cost 3 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/gold-apprentice",
+    "title": "Gold Apprentice",
+    "summary": "Hires a third apprentice.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/gold-apprentice",
+    "keywords": "gold apprentice gold apprentice void skill tree hires a third apprentice. cost 10 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/anvils-watch",
+    "title": "Don't Look at the Anvils",
+    "summary": "They were always looking back.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/anvils-watch",
+    "keywords": "don't look at the anvils anvils watch void skill tree they were always looking back. cost 5 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/green-apprentice",
+    "title": "Green Apprentice",
+    "summary": "Hires a fourth apprentice.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/green-apprentice",
+    "keywords": "green apprentice green apprentice void skill tree hires a fourth apprentice. cost 15 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "void-skills/workshop-capstone",
+    "title": "The Workshop Never Sleeps",
+    "summary": "The whole workshop's passive income ×2.",
+    "section": "Void skill tree",
+    "href": "/wiki/hammerbound/void-skills/workshop-capstone",
+    "keywords": "the workshop never sleeps workshop capstone void skill tree the whole workshop's passive income ×2. cost 40 maximum points 1 starts unlocked false demo locked false"
+  },
+  {
+    "id": "hammers/pennyroyal",
+    "title": "Pennyroyal",
+    "summary": "Your trusty companion.",
+    "section": "Hammers",
+    "href": "/wiki/hammerbound/hammers/pennyroyal",
+    "keywords": "pennyroyal pennyroyal hammers your trusty companion. base damage 13 playstyle \"plain stamina (forgiving)\" good heat [30,85] amplified good heat [25,90] stamina multiplier 1.1 maximum tap charge 0.5 half-charge stamina 0.08"
+  },
+  {
+    "id": "hammers/crescendo",
+    "title": "Crescendo",
+    "summary": "Every fourth hit sings.",
+    "section": "Hammers",
+    "href": "/wiki/hammerbound/hammers/crescendo",
+    "keywords": "crescendo crescendo hammers every fourth hit sings. base damage 15 playstyle \"beat / rhythm meter\" notes per sequence 4 normal note damage 1 signature damage 5 bonus per crescendo 1 mithril damage scale 0.6 mithril mercy notes 12 on-beat window 8 rhythm lapse 4"
+  },
+  {
+    "id": "hammers/wildfire",
+    "title": "Wildfire",
+    "summary": "Keep it hot, but don't melt it!",
+    "section": "Hammers",
+    "href": "/wiki/hammerbound/hammers/wildfire",
+    "keywords": "wildfire wildfire hammers keep it hot, but don't melt it! base damage 22 playstyle \"heat meter (4 zones)\" middle heat starts 22 hot pocket starts 64 meltdown heat 92 heat per strike 9 passive heat gain 2.5 bellows cooling 26 middle damage 1.2 hot pocket damage 1.7 amplified hot pocket damage 2.1"
+  },
+  {
+    "id": "hammers/hex",
+    "title": "Hex",
+    "summary": "Build magic, then spend it in one big blow.",
+    "section": "Hammers",
+    "href": "/wiki/hammerbound/hammers/hex",
+    "keywords": "hex hex hammers build magic, then spend it in one big blow. base damage 13 playstyle \"elemental charge zones\" cursor travel time 1.2 minimum zone width 0.18 first magic offer chance 0.35 second magic offer chance 0.65 double magic chance 0.2 cast time 1.5 normal tap damage 0.4"
+  },
+  {
+    "id": "hammers/coup-de-grace",
+    "title": "Coup de Grâce",
+    "summary": "Unlocks the glass-cannon hammer.",
+    "section": "Hammers",
+    "href": "/wiki/hammerbound/hammers/coup-de-grace",
+    "keywords": "coup de grace coup de grace hammers unlocks the glass-cannon hammer. base damage 30 playstyle \"plain stamina (glass cannon)\" damage multiplier 1.3 amplified damage multiplier 1.6"
+  },
+  {
+    "id": "hammers/singularity",
+    "title": "Singularity",
+    "summary": "Unlocks the Singularity hammer: charge meter, 2× to 100× combo ladder.",
+    "section": "Hammers",
+    "href": "/wiki/hammerbound/hammers/singularity",
+    "keywords": "singularity singularity hammers unlocks the singularity hammer: charge meter, 2× to 100× combo ladder. base damage 38 playstyle \"charge meter (combo ladder)\" purple window starts 0.5 overcharge starts 0.95 tightest purple start 0.78 tightest purple end 0.86 window stops shrinking at 12 superhit damage 6 charge time 1.1"
+  },
+  {
+    "id": "metals/copper",
+    "title": "Copper",
+    "summary": "Vanilla, no twist, the reference.",
+    "section": "Sword metals",
+    "href": "/wiki/hammerbound/metals/copper",
+    "keywords": "copper copper sword metals vanilla, no twist, the reference. base hp 30 base value 35"
+  },
+  {
+    "id": "metals/steel",
+    "title": "Steel",
+    "summary": "Armored, armor takes setup hits to crack before the real bump is exposed.",
+    "section": "Sword metals",
+    "href": "/wiki/hammerbound/metals/steel",
+    "keywords": "steel steel sword metals armored, armor takes setup hits to crack before the real bump is exposed. base hp 50 base value 120 armor chips 5"
+  },
+  {
+    "id": "metals/gold",
+    "title": "Gold",
+    "summary": "Spring-back",
+    "section": "Sword metals",
+    "href": "/wiki/hammerbound/metals/gold",
+    "keywords": "gold gold sword metals spring-back base hp 80 base value 500 successive spring-back chances [0.4,0.1] spring-back pause 0.4"
+  },
+  {
+    "id": "metals/mithril",
+    "title": "Mithril",
+    "summary": "Seesaw, two linked bumps; hitting one raises the other.",
+    "section": "Sword metals",
+    "href": "/wiki/hammerbound/metals/mithril",
+    "keywords": "mithril mithril sword metals seesaw, two linked bumps; hitting one raises the other. base hp 100 base value 1500 partner raise ratio 0.5 partner finish fraction 0.25"
+  },
+  {
+    "id": "metals/kingsbane",
+    "title": "Kingsbane",
+    "summary": "Kingsbane",
+    "section": "Sword metals",
+    "href": "/wiki/hammerbound/metals/kingsbane",
+    "keywords": "kingsbane kingsbane sword metals kingsbane base hp 100 base value 3000"
+  },
+  {
+    "id": "metals/nightsilver",
+    "title": "Nightsilver",
+    "summary": "Nightsilver",
+    "section": "Sword metals",
+    "href": "/wiki/hammerbound/metals/nightsilver",
+    "keywords": "nightsilver nightsilver sword metals nightsilver base hp 90 base value 6000"
+  },
+  {
+    "id": "metals/voidstone",
+    "title": "Voidstone",
+    "summary": "Voidstone",
+    "section": "Sword metals",
+    "href": "/wiki/hammerbound/metals/voidstone",
+    "keywords": "voidstone voidstone sword metals voidstone base hp 120 base value 12000"
+  },
+  {
+    "id": "swords/shapes",
+    "title": "Sword shapes",
+    "summary": "",
+    "section": "Sword system",
+    "href": "/wiki/hammerbound/swords/shapes",
+    "keywords": "sword shapes shapes sword system  shapes [\"basic\",\"spiky\",\"wavy\"]"
+  },
+  {
+    "id": "swords/repair",
+    "title": "Sword repair",
+    "summary": "",
+    "section": "Sword system",
+    "href": "/wiki/hammerbound/swords/repair",
+    "keywords": "sword repair repair sword system  default good heat minimum 40 default good heat maximum 80 default bad-hit tolerance 0"
+  },
+  {
+    "id": "cooking/steak",
+    "title": "Steak",
+    "summary": "FLIP · HOLD TO SERVE",
+    "section": "Cooking",
+    "href": "/wiki/hammerbound/cooking/steak",
+    "keywords": "steak steak cooking flip · hold to serve tool \"pan\" verb \"flip\" base value 200 perfect bonus 2.5 charge time 1 flip charge 0.6 serve hold 0.5 even tolerance 0.5 perfect gap 0.12"
+  },
+  {
+    "id": "cooking/pancake",
+    "title": "Pancake",
+    "summary": "FLIP · HOLD TO SERVE",
+    "section": "Cooking",
+    "href": "/wiki/hammerbound/cooking/pancake",
+    "keywords": "pancake pancake cooking flip · hold to serve tool \"pan\" verb \"flip\" base value 150 perfect bonus 2.5 seconds to done 2.5"
+  },
+  {
+    "id": "cooking/banana",
+    "title": "Banana",
+    "summary": "TAP, don't smash",
+    "section": "Cooking",
+    "href": "/wiki/hammerbound/cooking/banana",
+    "keywords": "banana banana cooking tap, don't smash tool \"hammer\" verb \"straighten\" base value 120 perfect bonus 2.5 squish power 0.7 knock 16 away bias 0.75"
+  },
+  {
+    "id": "cooking/wine",
+    "title": "Wine",
+    "summary": "POUR to the line",
+    "section": "Cooking",
+    "href": "/wiki/hammerbound/cooking/wine",
+    "keywords": "wine wine cooking pour to the line tool \"jug\" verb \"fill\" base value 180 perfect bonus 2.5 perfect band 1.5 short band 12 settle time 1.2"
+  },
+  {
+    "id": "cooking/popcorn",
+    "title": "Popcorn",
+    "summary": "Catch them with the mouse",
+    "section": "Cooking",
+    "href": "/wiki/hammerbound/cooking/popcorn",
+    "keywords": "popcorn popcorn cooking catch them with the mouse tool \"crucible\" verb \"catch\" base value 220 perfect bonus 2.5 kernels 16 pop interval [1.1,0.2] mouth half 15"
+  },
+  {
+    "id": "cooking/roast",
+    "title": "Roast",
+    "summary": "Shake the mouse back and forth",
+    "section": "Cooking",
+    "href": "/wiki/hammerbound/cooking/roast",
+    "keywords": "roast roast cooking shake the mouse back and forth tool \"salt\" verb \"shake\" base value 160 perfect bonus 2.5 pinches needed 22 time limit 11 grains per pinch 6"
+  },
+  {
+    "id": "smashing/piggy-bank",
+    "title": "Piggy Bank",
+    "summary": "",
+    "section": "Blacksmashing",
+    "href": "/wiki/hammerbound/smashing/piggy-bank",
+    "keywords": "piggy bank piggy bank blacksmashing  hp 60 weight 1 payout scale 1 tier 1 base payout versus best metal 2 contains loot true"
+  },
+  {
+    "id": "smashing/hourglass",
+    "title": "Hourglass",
+    "summary": "",
+    "section": "Blacksmashing",
+    "href": "/wiki/hammerbound/smashing/hourglass",
+    "keywords": "hourglass hourglass blacksmashing  hp 40 weight 1 payout scale 0.7 tier 0 base payout versus best metal 2 contains loot false"
+  },
+  {
+    "id": "smashing/vase",
+    "title": "Vase",
+    "summary": "",
+    "section": "Blacksmashing",
+    "href": "/wiki/hammerbound/smashing/vase",
+    "keywords": "vase vase blacksmashing  hp 50 weight 1 payout scale 0.8 tier 0 base payout versus best metal 2 contains loot false"
+  },
+  {
+    "id": "smashing/snow-globe",
+    "title": "Snow Globe",
+    "summary": "",
+    "section": "Blacksmashing",
+    "href": "/wiki/hammerbound/smashing/snow-globe",
+    "keywords": "snow globe snow globe blacksmashing  hp 50 weight 1.1 payout scale 0.9 tier 0 base payout versus best metal 2 contains loot false"
+  },
+  {
+    "id": "smashing/teapot",
+    "title": "Teapot",
+    "summary": "",
+    "section": "Blacksmashing",
+    "href": "/wiki/hammerbound/smashing/teapot",
+    "keywords": "teapot teapot blacksmashing  hp 55 weight 1 payout scale 0.9 tier 0 base payout versus best metal 2 contains loot false"
+  },
+  {
+    "id": "smashing/watermelon",
+    "title": "Watermelon",
+    "summary": "",
+    "section": "Blacksmashing",
+    "href": "/wiki/hammerbound/smashing/watermelon",
+    "keywords": "watermelon watermelon blacksmashing  hp 45 weight 1.2 payout scale 0.5 tier 0 base payout versus best metal 2 contains loot false"
+  },
+  {
+    "id": "smashing/rubber-duck",
+    "title": "Rubber Duck",
+    "summary": "",
+    "section": "Blacksmashing",
+    "href": "/wiki/hammerbound/smashing/rubber-duck",
+    "keywords": "rubber duck rubber duck blacksmashing  hits to break 4 weight 1 payout scale 0.6 tier 0 base payout versus best metal 2 contains loot false"
+  },
+  {
+    "id": "smashing/jewelry-box",
+    "title": "Jewelry Box",
+    "summary": "",
+    "section": "Blacksmashing",
+    "href": "/wiki/hammerbound/smashing/jewelry-box",
+    "keywords": "jewelry box jewelry box blacksmashing  hp 90 weight 1.3 payout scale 2 tier 1 base payout versus best metal 2 contains loot true"
+  },
+  {
+    "id": "smashing/lute",
+    "title": "Lute",
+    "summary": "",
+    "section": "Blacksmashing",
+    "href": "/wiki/hammerbound/smashing/lute",
+    "keywords": "lute lute blacksmashing  hp 70 weight 0.9 payout scale 1.5 tier 1 base payout versus best metal 2 contains loot false"
+  },
+  {
+    "id": "smashing/beehive",
+    "title": "Beehive",
+    "summary": "",
+    "section": "Blacksmashing",
+    "href": "/wiki/hammerbound/smashing/beehive",
+    "keywords": "beehive beehive blacksmashing  hp 80 weight 1.1 payout scale 1.5 tier 1 base payout versus best metal 2 contains loot false"
+  },
+  {
+    "id": "smashing/marble-bust",
+    "title": "Marble Bust",
+    "summary": "",
+    "section": "Blacksmashing",
+    "href": "/wiki/hammerbound/smashing/marble-bust",
+    "keywords": "marble bust marble bust blacksmashing  hp 150 weight 1.5 payout scale 2.5 tier 1 base payout versus best metal 2 contains loot false"
+  },
+  {
+    "id": "smashing/church-bell",
+    "title": "Church Bell",
+    "summary": "",
+    "section": "Blacksmashing",
+    "href": "/wiki/hammerbound/smashing/church-bell",
+    "keywords": "church bell church bell blacksmashing  hp 220 weight 1.7 payout scale 3.5 tier 1 base payout versus best metal 2 contains loot false"
+  },
+  {
+    "id": "smashing/safe",
+    "title": "Safe",
+    "summary": "",
+    "section": "Blacksmashing",
+    "href": "/wiki/hammerbound/smashing/safe",
+    "keywords": "safe safe blacksmashing  hp 200 weight 1.6 payout scale 5 tier 1 base payout versus best metal 2 contains loot true"
+  },
+  {
+    "id": "streak-and-stamina/streak",
+    "title": "Streak",
+    "summary": "",
+    "section": "Streak & stamina",
+    "href": "/wiki/hammerbound/streak-and-stamina/streak",
+    "keywords": "streak streak streak & stamina  hits per level 5 base streak progress 0.67 hot streak increment 0.03 default streak ceiling 10"
+  },
+  {
+    "id": "streak-and-stamina/stamina",
+    "title": "Stamina",
+    "summary": "",
+    "section": "Streak & stamina",
+    "href": "/wiki/hammerbound/streak-and-stamina/stamina",
+    "keywords": "stamina stamina streak & stamina  starting stamina 60 stamina per strike 30 stamina refill 15"
+  },
+  {
+    "id": "streak-and-stamina/exhaustion",
+    "title": "Exhaustion",
+    "summary": "",
+    "section": "Streak & stamina",
+    "href": "/wiki/hammerbound/streak-and-stamina/exhaustion",
+    "keywords": "exhaustion exhaustion streak & stamina  game speed 0.75 fade in 1 recovery fade 0.5"
+  },
+  {
+    "id": "currency/marbles",
+    "title": "Marbles",
+    "summary": "",
+    "section": "Currency",
+    "href": "/wiki/hammerbound/currency/marbles",
+    "keywords": "marbles marbles currency  starting balance 0"
+  },
+  {
+    "id": "currency/voidstars",
+    "title": "Voidstars",
+    "summary": "",
+    "section": "Currency",
+    "href": "/wiki/hammerbound/currency/voidstars",
+    "keywords": "voidstars voidstars currency  prestige earnings divisor 100000"
+  },
+  {
+    "id": "achievements/photo-finish",
+    "title": "Photo Finish",
+    "summary": "Fix a sword with under half a second left.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/photo-finish",
+    "keywords": "photo finish photo finish achievements fix a sword with under half a second left. progress target 1 hidden on steam false"
+  },
+  {
+    "id": "achievements/one-hit-wonder",
+    "title": "One Hit Wonder",
+    "summary": "Fix a sword in a single strike.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/one-hit-wonder",
+    "keywords": "one hit wonder one hit wonder achievements fix a sword in a single strike. progress target 1 hidden on steam false"
+  },
+  {
+    "id": "achievements/flawless",
+    "title": "Can't Touch This",
+    "summary": "Finish a full run without a bad hit.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/flawless",
+    "keywords": "can't touch this flawless achievements finish a full run without a bad hit. progress target 1 hidden on steam false"
+  },
+  {
+    "id": "achievements/in-the-pocket",
+    "title": "In The Pocket",
+    "summary": "Reach the top streak tier.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/in-the-pocket",
+    "keywords": "in the pocket in the pocket achievements reach the top streak tier. progress target 1 hidden on steam false"
+  },
+  {
+    "id": "achievements/first-break",
+    "title": "And Don't F* It Up",
+    "summary": "Break your first blade.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/first-break",
+    "keywords": "and don't f* it up first break achievements break your first blade. progress target 1 hidden on steam false"
+  },
+  {
+    "id": "achievements/scrap-metal-dealer",
+    "title": "Scrap Metal Dealer",
+    "summary": "Break 50 swords.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/scrap-metal-dealer",
+    "keywords": "scrap metal dealer scrap metal dealer achievements break 50 swords. progress target 50 hidden on steam false"
+  },
+  {
+    "id": "achievements/meltdown",
+    "title": "Meltdown",
+    "summary": "Melt a sword into a puddle.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/meltdown",
+    "keywords": "meltdown meltdown achievements melt a sword into a puddle. progress target 1 hidden on steam true"
+  },
+  {
+    "id": "achievements/overcharged",
+    "title": "Magsimum",
+    "summary": "Overload Hex with five matching elements.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/overcharged",
+    "keywords": "magsimum overcharged achievements overload hex with five matching elements. progress target 1 hidden on steam true"
+  },
+  {
+    "id": "achievements/have-an-ice-day",
+    "title": "Have An Ice Day",
+    "summary": "Shatter a sword by collecting two frost elements.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/have-an-ice-day",
+    "keywords": "have an ice day have an ice day achievements shatter a sword by collecting two frost elements. progress target 1 hidden on steam true"
+  },
+  {
+    "id": "achievements/instant-regret",
+    "title": "You Basically Suck",
+    "summary": "Break a sword with the first strike of a run.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/instant-regret",
+    "keywords": "you basically suck instant regret achievements break a sword with the first strike of a run. progress target 1 hidden on steam true"
+  },
+  {
+    "id": "achievements/rock-bottom",
+    "title": "Rock Bottom",
+    "summary": "Break a sword while holding no marbles.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/rock-bottom",
+    "keywords": "rock bottom rock bottom achievements break a sword while holding no marbles. progress target 1 hidden on steam true"
+  },
+  {
+    "id": "achievements/hit-the-ground-running",
+    "title": "Hit the Ground Running",
+    "summary": "Fix the first sword within five seconds.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/hit-the-ground-running",
+    "keywords": "hit the ground running hit the ground running achievements fix the first sword within five seconds. progress target 1 hidden on steam false"
+  },
+  {
+    "id": "achievements/icarus",
+    "title": "Icarus",
+    "summary": "Ride Wildfire's hot pocket for five seconds without melting.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/icarus",
+    "keywords": "icarus icarus achievements ride wildfire's hot pocket for five seconds without melting. progress target 1 hidden on steam false"
+  },
+  {
+    "id": "achievements/running-on-fumes",
+    "title": "Running on Fumes",
+    "summary": "Fix a sword while exhausted.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/running-on-fumes",
+    "keywords": "running on fumes running on fumes achievements fix a sword while exhausted. progress target 1 hidden on steam false"
+  },
+  {
+    "id": "achievements/lucky-thirteen",
+    "title": "Tryhard",
+    "summary": "Fix 13 swords in one run.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/lucky-thirteen",
+    "keywords": "tryhard lucky thirteen achievements fix 13 swords in one run. progress target 13 hidden on steam false"
+  },
+  {
+    "id": "achievements/deja-vu",
+    "title": "Déjà Vú",
+    "summary": "Get the same sword shape and hilt twice in a row.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/deja-vu",
+    "keywords": "deja vu deja vu achievements get the same sword shape and hilt twice in a row. progress target 1 hidden on steam true"
+  },
+  {
+    "id": "achievements/marble-rain",
+    "title": "Overpriced",
+    "summary": "Earn at least 10,000 marbles from one sword.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/marble-rain",
+    "keywords": "overpriced marble rain achievements earn at least 10,000 marbles from one sword. progress target 10000 hidden on steam false"
+  },
+  {
+    "id": "achievements/human-metronome",
+    "title": "Human Metronome",
+    "summary": "Land 32 consecutive on-beat Crescendo hits.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/human-metronome",
+    "keywords": "human metronome human metronome achievements land 32 consecutive on-beat crescendo hits. progress target 32 hidden on steam false"
+  },
+  {
+    "id": "achievements/can-opener",
+    "title": "Can Opener",
+    "summary": "Crack Steel armor with one hit.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/can-opener",
+    "keywords": "can opener can opener achievements crack steel armor with one hit. progress target 1 hidden on steam false"
+  },
+  {
+    "id": "achievements/boing",
+    "title": "Boi-oi-oing!",
+    "summary": "Get 3 Gold bouncebacks in a row.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/boing",
+    "keywords": "boi-oi-oing! boing achievements get 3 gold bouncebacks in a row. progress target 3 hidden on steam true"
+  },
+  {
+    "id": "achievements/first-fix",
+    "title": "Look, Ma!",
+    "summary": "Fix your first sword.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/first-fix",
+    "keywords": "look, ma! first fix achievements fix your first sword. progress target 1 hidden on steam false"
+  },
+  {
+    "id": "achievements/lifetime-service",
+    "title": "Lifetime Service Award",
+    "summary": "Fix 1,000 swords.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/lifetime-service",
+    "keywords": "lifetime service award lifetime service achievements fix 1,000 swords. progress target 1000 hidden on steam false"
+  },
+  {
+    "id": "achievements/marble-pile",
+    "title": "Can't Hold All These Marbles",
+    "summary": "Hold 100,000 marbles.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/marble-pile",
+    "keywords": "can't hold all these marbles marble pile achievements hold 100,000 marbles. progress target 100000 hidden on steam false"
+  },
+  {
+    "id": "achievements/marble-millionaire",
+    "title": "Schoolyard Superstar",
+    "summary": "Hold 1,000,000 marbles.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/marble-millionaire",
+    "keywords": "schoolyard superstar marble millionaire achievements hold 1,000,000 marbles. progress target 1000000 hidden on steam false"
+  },
+  {
+    "id": "achievements/all-in",
+    "title": "All In",
+    "summary": "Spend your entire balance in the upgrade tree.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/all-in",
+    "keywords": "all in all in achievements spend your entire balance in the upgrade tree. progress target 1 hidden on steam false"
+  },
+  {
+    "id": "achievements/climbing-the-tree",
+    "title": "Stamp Collector",
+    "summary": "Buy every normal-tree upgrade.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/climbing-the-tree",
+    "keywords": "stamp collector climbing the tree achievements buy every normal-tree upgrade. progress target 1 hidden on steam false"
+  },
+  {
+    "id": "achievements/lost-in-the-void",
+    "title": "Lost in the Void",
+    "summary": "Touch the Void Forge.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/lost-in-the-void",
+    "keywords": "lost in the void lost in the void achievements touch the void forge. progress target 1 hidden on steam true"
+  },
+  {
+    "id": "achievements/union-break",
+    "title": "Union Break",
+    "summary": "Let a full run pass without swinging.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/union-break",
+    "keywords": "union break union break achievements let a full run pass without swinging. progress target 1 hidden on steam true"
+  },
+  {
+    "id": "achievements/bookworm",
+    "title": "Bookworm",
+    "summary": "Read every upgrade tooltip.",
+    "section": "Achievements",
+    "href": "/wiki/hammerbound/achievements/bookworm",
+    "keywords": "bookworm bookworm achievements read every upgrade tooltip. progress target 1 hidden on steam false"
+  },
+  {
+    "id": "swords/orders",
+    "title": "Sword orders",
+    "summary": "",
+    "section": "Sword system",
+    "href": "/wiki/hammerbound/swords/orders",
+    "keywords": "sword orders orders sword system  "
+  }
+]
