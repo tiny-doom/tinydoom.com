@@ -746,18 +746,18 @@
   {
     "id": "metals/nightsilver",
     "title": "Nightsilver",
-    "summary": "The Living Bump: it ducks under the blade and pops up somewhere else.",
+    "summary": "The Living Bump: hit it and it runs.",
     "section": "Metals",
     "href": "/wiki/hammerbound/metals/nightsilver",
-    "keywords": "nightsilver nightsilver metals the living bump: it ducks under the blade and pops up somewhere else. toughness 90 worth 6000  a little health bar shows how much the bump has left. when it's idle, it breathes gently up and down. now and then it ducks under the blade and pops back up at a new spot with the same health. follow it and keep hitting until the bar is empty.  "
+    "keywords": "nightsilver nightsilver metals the living bump: hit it and it runs. toughness 90 worth 6000  every hit that does damage shows a little health bar over the bump. then it sinks into the blade, hides for a moment and pops back up somewhere else, with the health it had left. when you leave it alone, it breathes and blinks. chase it down and keep hitting until the bar is empty.  "
   },
   {
     "id": "metals/voidstone",
     "title": "Voidstone",
-    "summary": "Bumpocalypse: five to ten little bumps, one after another. The most valuable metal there is.",
+    "summary": "Bumpocalypse: a long blade full of hidden bumps. The most valuable metal there is.",
     "section": "Metals",
     "href": "/wiki/hammerbound/metals/voidstone",
-    "keywords": "voidstone voidstone metals bumpocalypse: five to ten little bumps, one after another. the most valuable metal there is. toughness 120 worth 12000  one or two small bumps show up at a time, in random spots, and one hit flattens each one. another pops up somewhere else until they're all gone.  "
+    "keywords": "voidstone voidstone metals bumpocalypse: a long blade full of hidden bumps. the most valuable metal there is. toughness 120 worth 12000  five to eight bumps hide in the blade, and you never know how many are left. one to three stand up at a time, in random spots and at random heights. the taller a bump, the more hits it takes. flatten one and more rise somewhere else, until they're all gone.  "
   },
   {
     "id": "cooksmithing/steak",

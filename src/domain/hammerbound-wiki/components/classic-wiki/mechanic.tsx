@@ -45,7 +45,7 @@ function hudBar(page: WikiPage) {
 function StaticVisual({ page }: { page: WikiPage }) {
 	if (page.visual === "sheet") return <CrescendoSheet />;
 	if (page.hammer || page.section === "smashing" || (page.capture && getCapture(page.capture))) return null;
-	const animation = page.animation ?? sheetAnimation(page.icon);
+	const animation = sheetAnimation(page.icon);
 	if (animation) return <figure className="classic-capture"><span className="classic-capture-frame classic-capture-sprite"><SpriteAnimation animation={animation} scale={Math.max(1, Math.min(4, Math.floor(520 / animation.frameWidth)))} /></span></figure>;
 	if (page.icon && !page.hammer) return <figure className="classic-capture"><span className="classic-capture-frame classic-capture-sprite"><FittedSprite asset={page.icon} box={160} maxScale={4} /></span></figure>;
 	return null;

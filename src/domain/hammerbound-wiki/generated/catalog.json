@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "sourceRevision": "0f5a3ff331a283ee8ae3b86dd8ac7eb4aef44969",
+  "sourceRevision": "0a799dd71badeee0de0f21860a8317993ac81076",
   "trees": {
     "skills": {
       "width": 1316,
@@ -21662,7 +21662,7 @@
       "slug": "nightsilver",
       "href": "/wiki/hammerbound/metals/nightsilver",
       "title": "Nightsilver",
-      "summary": "The Living Bump: it ducks under the blade and pops up somewhere else.",
+      "summary": "The Living Bump: hit it and it runs.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/game/skill_icons/void/large/ingots/ingot_nightsilver.png",
@@ -21811,16 +21811,9 @@
           }
         ]
       },
-      "animation": {
-        "src": "/wiki/hammerbound/assets/metals/nightsilver-living-bump.png",
-        "frameWidth": 150,
-        "frameHeight": 40,
-        "frames": 22,
-        "fps": 6
-      },
       "paragraphs": [
-        "A little health bar shows how much the bump has left. When it's idle, it breathes gently up and down.",
-        "Now and then it ducks under the blade and pops back up at a new spot with the same health. Follow it and keep hitting until the bar is empty."
+        "Every hit that does damage shows a little health bar over the bump. Then it sinks into the blade, hides for a moment and pops back up somewhere else, with the health it had left.",
+        "When you leave it alone, it breathes and blinks. Chase it down and keep hitting until the bar is empty."
       ],
       "capture": "metal-nightsilver",
       "hatnote": {
@@ -21841,7 +21834,7 @@
       "slug": "voidstone",
       "href": "/wiki/hammerbound/metals/voidstone",
       "title": "Voidstone",
-      "summary": "Bumpocalypse: five to ten little bumps, one after another. The most valuable metal there is.",
+      "summary": "Bumpocalypse: a long blade full of hidden bumps. The most valuable metal there is.",
       "status": "available",
       "icon": {
         "src": "/wiki/hammerbound/assets/game/skill_icons/void/large/ingots/ingot_void.png",
@@ -21990,16 +21983,9 @@
           }
         ]
       },
-      "animation": {
-        "src": "/wiki/hammerbound/assets/metals/voidstone-bumpocalypse.png",
-        "frameWidth": 150,
-        "frameHeight": 40,
-        "frames": 42,
-        "fps": 6
-      },
       "paragraphs": [
-        "One or two small bumps show up at a time, in random spots, and one hit flattens each one.",
-        "Another pops up somewhere else until they're all gone."
+        "Five to eight bumps hide in the blade, and you never know how many are left. One to three stand up at a time, in random spots and at random heights. The taller a bump, the more hits it takes.",
+        "Flatten one and more rise somewhere else, until they're all gone."
       ],
       "capture": "metal-voidstone",
       "hatnote": {
@@ -26300,7 +26286,7 @@
     "assets/visual/skill_icons/void/small/game_changer/anvil_creepy.png": "e4846121e5182742a8308355285f4b6b58b9e0fb7e73dbdc790ac51e0ae74055",
     "assets/visual/skill_icons/void/large/apprentice/anvil_big_green.png": "765509b066e94225ca649601b774b2df2cb66ad96fa53a31e68d28a707e33a7d",
     "assets/visual/skill_icons/void/large/apprentice/anvils.png": "2d3d378f8507bc01e3634b2da7b9e844d1038f132d7802f61728e73dbbd90842",
-    "docs/hammers.md": "20c12e12c7e84a265fa72a57ad21702ed4d6a29ea461df9fc9edb05a701907d3",
+    "docs/hammers.md": "5d38b0a1a3788589d398f78e8a198fac746b91f92aa1ad2861e5ab09f0469930",
     "mechanics/forge/hammers/hammer.gd": "d6b8185f4a88bbd749e68a1b18b94738af902f2e98e80717281cf32225498de8",
     "mechanics/forge/hammers/pennyroyal/pennyroyal.gd": "40e760de3592ab474fb3a88f0a4324ed9c263770d3d531ce457c1fd566eaf3b6",
     "mechanics/forge/hammers/wildfire/wildfire.gd": "82c4049e4f2d11b0b5c8b19252d72f6c10d2a462229a053267b195a96c1d4d90",
@@ -26309,9 +26295,9 @@
     "mechanics/forge/hammers/coup_de_grace/coup_de_grace.gd": "b417b146e1e8a4a56015f694f49159175557376cbb2a41a33dafadc765a38d68",
     "mechanics/forge/hammers/singularity/singularity.gd": "38cd3004d50460e897b18f6a7f6718b86b3d83492a5359f52ec6f015c07b926e",
     "mechanics/forge/sword/sword.gd": "22dd898bab29840a08fc31d4e20af3cc03e94d08f40d764f51a1658f6144545d",
-    "utils/global/game_state_manager.gd": "9b3a18a99d78f60c914331b82daf10d4278361bf30cc845b5179a389f0b23078",
-    "docs/metals.md": "e885994426b7bed2e4f81a21d3a4f71b84e1d706b3e31b350ec136e53b81efb0",
-    "levels/forge.gd": "b572392cfc3ba2c4a28075f84feccec686161c653e1b60aeba14ba35b6612d83",
+    "utils/global/game_state_manager.gd": "bdf4d8096ebed0474ed1f5f97e0727f52e4d6c35d9f45e613126b9e307ab82ea",
+    "docs/metals.md": "dd8ec9f1ee6c1b0928801e579eca1e7587b4837f8c035f2906ffff76c19b6772",
+    "levels/forge.gd": "83e27a087703896e2b5e77458b1456e968c795393a988d85e6d00bef5929b90c",
     "mechanics/forge/sword/steel_sword.tscn": "c3af810ee4cbc3fa6291ccc3c4ce291b7b08dd9fa3d5f63cdbe5522d525e2e55",
     "mechanics/forge/sword/steel_sword.gd": "c921d0d93938ba749df92bef9cf8d31e853c7fba7dd38e1a3667948a1ba57f67",
     "mechanics/forge/sword/gold_sword.tscn": "51df8647c99524c5b22fb07b5bea21a5108f1d80e1dbe28de30f718a6712df48",
@@ -26340,8 +26326,6 @@
     "assets/visual/swords/sword_voidstone_basic.png": "c408645bd2bf9546aa2dbd55495257dd50696a212c1b7200bd1a0ac1408f91f8",
     "assets/visual/swords/sword_voidstone_spiky.png": "0c0510d5913d59ff84c858ac065cced6d4bb5f9a0ebc647ef96d16a8885b48b8",
     "assets/visual/swords/sword_voidstone_wavy.png": "c8bd0cbba3f34fa5023f658f7136514c75afb129a73066b7c2fc7113c4a62ce9",
-    "mechanics/forge/sword/blade_part.tscn": "4f34a018d1a964dd0dbbb1fe9b25bfe1e428d8e681aa38b642bfdd1629812c08",
-    "assets/visual/swords/hilts.png": "8ed7d56bbffeaac61771dcd51b1d31cc1087cd4aa12af7cb6582a44856b88972",
     "mechanics/forge/cooking/food_order.gd": "7f10b18b4b59104c700a719c19cfccde72f5b78e4e5308281b5346ffb81607d3",
     "mechanics/forge/cooking/steak.gd": "d41725232a5e60df32535d98c52ae591498ae0ad3bfda7ea9fc2f69333579a77",
     "mechanics/forge/cooking/steak.tscn": "c5c9304d2bfe9f5fe6430c4a36ea372128627914f856e784346f7e71c42cf818",

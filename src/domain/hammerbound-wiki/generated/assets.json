@@ -1651,21 +1651,6 @@
       "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
     },
     {
-      "src": "/wiki/hammerbound/assets/game/swords/hilts.png",
-      "source": "assets/visual/swords/hilts.png",
-      "width": 128,
-      "height": 96,
-      "sha256": "8ed7d56bbffeaac61771dcd51b1d31cc1087cd4aa12af7cb6582a44856b88972",
-      "provenance": "game-original",
-      "commit": {
-        "revision": "f6217d5ebfb667d7018183026b9a65d5c3688657",
-        "author": "Lemonsaurus",
-        "message": "🎨 Add metal and shape sword spritesheets\nAdded sword textures for all metal/shape combinations:\n- Metals: Copper, Steel, Gold, Mithril, Kingsbane, Nightsilver, Voidstone\n- Shapes: Basic, Spiky\n- Also added hilts.png (4x3 grid of hilt variations)\n\nMissing combinations (to be added later):\n- sword_kingsbane_basic.png\n- sword_voidstone_spiky.png\n\nRemoved old placeholder textures (sword_purple_wavy, sword_silver_basic).",
-        "order": 140
-      },
-      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
-    },
-    {
       "src": "/wiki/hammerbound/assets/game/forge/food/steak.png",
       "source": "assets/visual/forge/food/steak.png",
       "width": 426,

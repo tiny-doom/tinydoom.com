@@ -1,4 +1,54 @@
 {
+  "metal-nightsilver": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/metal-nightsilver.png",
+      "width": 520,
+      "height": 360
+    },
+    "animation": {
+      "src": "/wiki/hammerbound/captures/metal-nightsilver.webp",
+      "width": 520,
+      "height": 360
+    },
+    "caption": "Nightsilver’s living bump loses health, ducks under the blade and reappears elsewhere.",
+    "callouts": [
+      {
+        "x": 264,
+        "y": 168,
+        "label": "bump health"
+      },
+      {
+        "x": 263,
+        "y": 196,
+        "label": "living bump"
+      }
+    ]
+  },
+  "metal-voidstone": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/metal-voidstone.png",
+      "width": 520,
+      "height": 360
+    },
+    "animation": {
+      "src": "/wiki/hammerbound/captures/metal-voidstone.webp",
+      "width": 520,
+      "height": 360
+    },
+    "caption": "Voidstone raises several bumps at different heights; flatten them one after another.",
+    "callouts": [
+      {
+        "x": 188,
+        "y": 194,
+        "label": "low bump"
+      },
+      {
+        "x": 382,
+        "y": 185,
+        "label": "taller bump"
+      }
+    ]
+  },
   "metal-kingsbane-a": {
     "still": {
       "src": "/wiki/hammerbound/captures/metal-kingsbane-a.png",
@@ -38,12 +88,12 @@
     "caption": "Avoid Kingsbane’s cursed bump and strike the surrounding blade to break and complete the sword. Curse look B.",
     "callouts": [
       {
-        "x": 170,
+        "x": 198,
         "y": 196,
         "label": "cursed bump"
       },
       {
-        "x": 228,
+        "x": 124,
         "y": 208,
         "label": "safe blade target"
       }
@@ -63,12 +113,12 @@
     "caption": "Avoid Kingsbane’s cursed bump and strike the surrounding blade to break and complete the sword. Curse look C.",
     "callouts": [
       {
-        "x": 170,
+        "x": 198,
         "y": 196,
         "label": "cursed bump"
       },
       {
-        "x": 228,
+        "x": 124,
         "y": 208,
         "label": "safe blade target"
       }
@@ -613,12 +663,12 @@
     "caption": "Touching Kingsbane’s cursed bump shatters the hammer and ends the run. Curse look C.",
     "callouts": [
       {
-        "x": 170,
+        "x": 198,
         "y": 196,
         "label": "cursed contact"
       },
       {
-        "x": 170,
+        "x": 198,
         "y": 168,
         "label": "hammer fragments"
       }
