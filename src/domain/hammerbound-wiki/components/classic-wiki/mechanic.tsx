@@ -7,12 +7,12 @@ import { FittedSprite, SpriteAnimation, WikiSprite, sheetAnimation } from "./cat
 const SHEET_BUTTONS = ["Left", "Left", "Right", "Left"];
 
 function WikiText({ text, page }: { text: string; page?: WikiPage }) {
-	return text.split(/(\[\[[^\]]+\]\])/).map((part, index) => {
-		const element = part.match(/^\[\[element:(\w+)\]\]$/);
+	return text.split(/(\[\[[^\]]+\]\](?:×\d+)?)/).map((part, index) => {
+		const element = part.match(/^\[\[element:(\w+)\]\](?:×(\d+))?$/);
 		if (element) {
 			const asset = page?.elements?.[element[1]];
 			if (!asset) throw new Error(`Wiki copy uses a missing element glyph: ${element[1]}`);
-			return <span className="classic-glyph" key={index} role="img" aria-label={element[1]}><WikiSprite asset={asset} scale={1} /></span>;
+			return <span className="classic-glyph" key={index} aria-label={element[2] ? `${element[2]} ${element[1]}` : element[1]}><span className="classic-glyph-chip"><WikiSprite asset={asset} scale={1} /></span>{element[2] && <b>×{element[2]}</b>}</span>;
 		}
 		const link = part.match(/^\[\[([^|\]]+)\|([^\]]+)\]\]$/);
 		if (!link) return part;

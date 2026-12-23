@@ -199,7 +199,9 @@
 .classic-callout { position: absolute; transform: translate(-50%, -100%); padding: 1px 6px; font: 13px/1.3 var(--font-game); color: var(--hb-p21); background: var(--hb-p10); border: 1px solid var(--hb-p21); white-space: nowrap; pointer-events: none; }
 .classic-hex-bar { margin: 4px 0 10px; }
 .classic-hex-bar img { display: block; max-width: 100%; height: auto; image-rendering: pixelated; }
-.classic-glyph { display: inline-block; vertical-align: -2px; margin: 0 1px; line-height: 0; }
+.classic-glyph { display: inline-flex; align-items: center; gap: 2px; vertical-align: middle; white-space: nowrap; margin: 0 1px; }
+.classic-glyph-chip { display: inline-flex; align-items: center; justify-content: center; width: 1.35em; height: 1.3em; border-radius: 4px; background: var(--hb-p10); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--hb-p39) 60%, var(--hb-p10)); }
+.classic-glyph b { font-weight: 700; }
 .classic-sprite-animation { display: inline-block; vertical-align: middle; background-repeat: no-repeat; image-rendering: pixelated; }
 @keyframes classic-sprite-play { to { background-position: var(--strip-x) var(--strip-y); } }
 
