@@ -1,0 +1,3036 @@
+{
+  "included": [
+    {
+      "src": "/wiki/hammerbound/assets/hammerbound_logo.png",
+      "source": "assets/visual/branding/hammerbound_logo.png",
+      "width": 155,
+      "height": 100,
+      "sha256": "42775d175fed9142c069cc5b3f92a47fcbbb638f187a1ba909e5d44bec28f120",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "42d839b95071ca2b8cacdd65638661f14a49467f",
+        "author": "Lemonsaurus",
+        "message": "Animate Hammerbound main menu",
+        "order": 63
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/skilltree_tooltip_frame.png",
+      "source": "assets/visual/ui/skilltree_tooltip_frame.png",
+      "width": 46,
+      "height": 46,
+      "sha256": "3c3b7b0b8f26b9add95f37977ac2e6fa730d61b93e10f95d83210c91b94a0b30",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "39a5818b86013dbf0f7fb8f83e7c81660620438f",
+        "author": "Lemonsaurus",
+        "message": "✨ Add reusable skill infobox component with dynamic sizing\nExtract info panel from upgrade_node into standalone skill_infobox scene\nusing NinePatchRect for scalable backgrounds. Panel now auto-sizes based\non MarginContainer content instead of hardcoded calculations.\n\nAlso adds multi-point upgrade tracking via upgrade_points dictionary in\nGameStateManager, with points displayed as \"X / Y\" format for multi-level\nskills.",
+        "order": 110
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/Pixellari.ttf",
+      "source": "assets/visual/fonts/Pixellari.ttf",
+      "width": null,
+      "height": null,
+      "sha256": "fd608a2691efddc987dc8040b45d08f6ea2e9e7637d28a9bbc9703ce89d9a9d3",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "64d9bb9bc050ce7107b2f3c416019b0cc35b8e16",
+        "author": "Lemonsaurus",
+        "message": "Consolidate all text to two fonts: Retrobit and Pixellari\nRetrobit for headers and impactful text (incl. the clock seconds,\npreviously a system font). Pixellari for all body copy. Deletes\nAskeyPixel, Easy Pixel, Spacepix; tracks the previously-untracked\nPixellari.ttf.",
+        "order": 57
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/Retrobit.ttf",
+      "source": "assets/visual/fonts/Retrobit.ttf",
+      "width": null,
+      "height": null,
+      "sha256": "edec546ec5f3042e866a51be826d10eed846dea41e421732c815094f8c0561fd",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "771fe04b3fbd05d4e6c765cbb2139aee371cd035",
+        "author": "Lemonsaurus",
+        "message": "📝 Add strong typing convention and UI fonts\nDocument mandatory explicit type annotations in CLAUDE.md.\nAdd AskeyPixel and Easy Pixel fonts for info panels.",
+        "order": 118
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/hammer_steel.png",
+      "source": "assets/visual/skill_icons/normal/small/hammer/hammer_steel.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "195b48b654aae7234e3dd63af911b144b3240a58372a51c7d02449d0bd00e04f",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
+        "author": "Lemonsaurus",
+        "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
+        "order": 52
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/ingot_mithril.png",
+      "source": "assets/visual/skill_icons/normal/large/ingots/ingot_mithril.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "fb70477089d9d2f8864c65f6afb0d4f96045317f2422ae91da6859c8e53492c2",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/ingots_copper.png",
+      "source": "assets/visual/skill_icons/normal/small/ingots/ingots_copper.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "be34a2c673efc0a1f6264e665427e528e87c46b271e9f2b1ca8e2103cd8fc3a0",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
+        "author": "Lemonsaurus",
+        "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
+        "order": 52
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/ingot_steel.png",
+      "source": "assets/visual/skill_icons/normal/large/ingots/ingot_steel.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "98211159ac7c96f4fba0e539f427cccb45a993d4f2170f6fe15df73a2f57eae2",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
+        "author": "Lemonsaurus",
+        "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
+        "order": 52
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/ingot_gold.png",
+      "source": "assets/visual/skill_icons/normal/large/ingots/ingot_gold.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "7de06a613d99d28598376b5e14a00918e92b7dc9d7252b46d8169bc08221a82e",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
+        "author": "Lemonsaurus",
+        "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
+        "order": 52
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/hammer_nightsilver.png",
+      "source": "assets/visual/skill_icons/void/small/hammer/hammer_nightsilver.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "5c13e6197caa4fd9ef07270299cfd8f6d506e9230d7c75013ba9a59b2f37c7a0",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/hammer_kingsbane.png",
+      "source": "assets/visual/skill_icons/void/small/hammer/hammer_kingsbane.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "20b5c2cc154fc7bbe9d1832bad3580afedc8360792a13f1bcc9645f09deefe9d",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
+        "author": "Lemonsaurus",
+        "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
+        "order": 14
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/hammer_void.png",
+      "source": "assets/visual/skill_icons/void/small/hammer/hammer_void.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "189575853599fa11ff1f3d7454f40fe99c8c7f1a8f28221271b3513453734534",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/hammer_copper.png",
+      "source": "assets/visual/skill_icons/normal/small/hammer/hammer_copper.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "c97c55d27d191ebd6c393184ddefc932316813a68c60ad76c0ef955e7597837a",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/hammer_mithril.png",
+      "source": "assets/visual/skill_icons/normal/small/hammer/hammer_mithril.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "56140ea2ac0097c7ace08c44a596c5be4c98e16d290f6d537c8b4f96331ac44d",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/hammer_crescendo_remembered.png",
+      "source": "assets/visual/skill_icons/void/small/hammer/hammer_crescendo_remembered.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "5f4033adc30a342c3b2fdf337af05f02cc1286af705b38dfc9c61d3e6039f39b",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
+        "author": "Lemonsaurus",
+        "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
+        "order": 14
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/notes_charcoal.png",
+      "source": "assets/visual/ui/notes_charcoal.png",
+      "width": 32,
+      "height": 12,
+      "sha256": "29680ade28c75ce8f40ea1dbdbc6150d54578ad43334dbba9332190c77dc95b2",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "7f6ba78cbff310b5e3e76119c8e30bf2e796381c",
+        "author": "Lemonsaurus",
+        "message": "🗂️ Save session: Crescendo sheet-music UI (scrolling staff, write-on-hit notes, beamed eighths, miss-scatter)",
+        "order": 82
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/hammer_heads.png",
+      "source": "assets/visual/hammer/hammer_heads.png",
+      "width": 175,
+      "height": 46,
+      "sha256": "125d0d2f25b3a620ba9fd024b2b0a0f0960c15fd863997d395027d451d4d714a",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "f275efea6f977e7322e971daf98bab10170a1d35",
+        "author": "Lemonsaurus",
+        "message": "feat(crescendo): pulse the hammer's clef mark with the beat\nRefs #113",
+        "order": 48
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/hammer_handle.png",
+      "source": "assets/visual/hammer/hammer_handle.png",
+      "width": 89,
+      "height": 24,
+      "sha256": "a45785d0f239e03e6ccba7ba6ff8791e333b33236abf803ace062890697bf9f7",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "147b9d74685b2c036ec26faaddee7c34e506e50c",
+        "author": "Lemonsaurus",
+        "message": "🌌 Singularity: charge-and-time rework (Phase 1)\nReplace Singularity's stamina mechanic with a hold-to-charge meter. The\nbar fills while you hold, empties after every hit, and has two zones that\nmatter — purple or red. Release in the fat purple window (50–95%) for a\ndevastating superhit; release under-charged and the hammer fumbles onto\nthe blade and breaks it; release overcharged (≥95%) and any hit shatters\nthe sword. No weak fallback tap.\n\nsingularity.gd::charge_zones() is the single source of truth for the\nboundaries — the hammer's hit classification, the bar fill colour, and\nthe new ghost bands all read it, so Phase 2 can shrink the window in one\nplace. New HammerStyle hooks (uses_charge_meter / charge_fill_time /\ndrops_on_release / breaks_on_hit / streak_boosts_fix_damage) keep the\nshared hammer/forge code generic.\n\nDressing: a broken-handle rig on the base hammer (intact handle swaps to\na head-side stub + a flung-off piece), a deterministic fumble arc-and-\nbounce (lift, swing flat, arc onto the bump, rebound off the shattering\nblade), faint ghost-band zone map, and a glitching \"void bar\" overlay\nthat takes over the fill inside the purple window. Sword-interaction is\nnow gated by hammer.sword_interactive (charges/swings freely mid-load,\nonly strike resolution waits for the blade to land).",
+        "order": 86
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/crescendo_clef.png",
+      "source": "assets/visual/hammer/crescendo_clef.png",
+      "width": 25,
+      "height": 46,
+      "sha256": "99c65afb2fb9648b545ee4c54541bffcec8fa56af52a4615151ff6b136fe9ff1",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "f275efea6f977e7322e971daf98bab10170a1d35",
+        "author": "Lemonsaurus",
+        "message": "feat(crescendo): pulse the hammer's clef mark with the beat\nRefs #113",
+        "order": 48
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/ingots/ingots_gold.png",
+      "source": "assets/visual/skill_icons/normal/small/ingots/ingots_gold.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "44c8edf015579308f8e5e63bcddda16a73a7d7cd8c0faec5eda519d3d87da506",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
+        "author": "Lemonsaurus",
+        "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
+        "order": 52
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/cooksmithing/chef_hat.png",
+      "source": "assets/visual/skill_icons/normal/small/cooksmithing/chef_hat.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "d6de5cf3e5493ba7f53cfc54df9059d06fe222658184a2dd97fb7e86a872d5d6",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
+        "author": "Lemonsaurus",
+        "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
+        "order": 52
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/hammer/hammer_impact.png",
+      "source": "assets/visual/skill_icons/normal/small/hammer/hammer_impact.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "60ad284daaf96b02a4f612736c4dba6056daf2d8fb4f52c65398c73f41ed9134",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
+        "author": "Lemonsaurus",
+        "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
+        "order": 52
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/earnings/crown.png",
+      "source": "assets/visual/skill_icons/void/small/earnings/crown.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "c70849cace23562d64f9d41fa5ad038636e69f40f108122aec3c474590e21461",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/earnings/coin_gold.png",
+      "source": "assets/visual/skill_icons/normal/small/earnings/coin_gold.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "80670ddb032ed53da9172ebd4d155b13e7a7c4ac520364a5317aa4f4ea41aebc",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/epilogue/spiral.png",
+      "source": "assets/visual/skill_icons/void/small/epilogue/spiral.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "b9b65aebe7a2fb5fa778f33af4229764a903843547edfadbd6877d49b39f8ce3",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/furnace/flame_small.png",
+      "source": "assets/visual/skill_icons/normal/small/furnace/flame_small.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "d5b2813533b8311880be07823b11f4956d812ae4abaedb9e291b7d82b0a23896",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/earnings/coin_copper.png",
+      "source": "assets/visual/skill_icons/normal/small/earnings/coin_copper.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "f1ee44d1128c3dc1e7aa01acf226c5a79d82cafae7ecc7e57d831d34e96b89b0",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/mercy/hand_gripping_hammer.png",
+      "source": "assets/visual/skill_icons/normal/small/mercy/hand_gripping_hammer.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "99c0272150804a256c6bec860a54091fb174404f46b00335a2ff5f76d630d5c7",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/furnace/sun.png",
+      "source": "assets/visual/skill_icons/normal/small/furnace/sun.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "2b2ae1ce60542b2e193f8325dc0169b6dc678977678a4cbb64de05ae1a703d29",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/ingots/ingots_steel.png",
+      "source": "assets/visual/skill_icons/normal/small/ingots/ingots_steel.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "6bd2f270fad32316abc651da736b5ba5860595c8ed79f4ccfe82ced2eb625370",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
+        "author": "Lemonsaurus",
+        "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
+        "order": 52
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/earnings/coin_steel.png",
+      "source": "assets/visual/skill_icons/normal/small/earnings/coin_steel.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "96ec6d42c110c4894402dd12a6bde0c5abcd32fec45bd80e5af133a8eed7964f",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
+        "author": "Lemonsaurus",
+        "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
+        "order": 52
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/mercy/sword_kind.png",
+      "source": "assets/visual/skill_icons/normal/small/mercy/sword_kind.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "82c6978b9bd9f4f4b4f3ddad1183d78a0e238cf01769733fa62815e951097e0b",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/bellows/bellows_1.png",
+      "source": "assets/visual/skill_icons/normal/small/bellows/bellows_1.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "08ca35a8533bae97fadf63457c7a195aaed7d08ef68263f4d24622d2921222c5",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
+        "author": "Lemonsaurus",
+        "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
+        "order": 52
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/earnings/speech_bubble.png",
+      "source": "assets/visual/skill_icons/normal/small/earnings/speech_bubble.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "60701a8033ece7fbe162fc3e0f2770022b854c0fd63b951387c28ccdbbd0d56f",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
+        "author": "Lemonsaurus",
+        "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
+        "order": 52
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/large/blacksmashing/bomb.png",
+      "source": "assets/visual/skill_icons/normal/large/blacksmashing/bomb.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "ec43b8cff8b5606fadb3c381078b99e4ff4317560bb54e6dc3e9d18ae1af568c",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
+        "author": "Lemonsaurus",
+        "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
+        "order": 52
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/blacksmashing/broken_glass.png",
+      "source": "assets/visual/skill_icons/normal/small/blacksmashing/broken_glass.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "4bb6f8626d7a34cc4d52a837194d4d6fb4cf29cdabc1bd7b7b2dd63e3f53df74",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
+        "author": "Lemonsaurus",
+        "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
+        "order": 14
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/cooksmithing/spatula.png",
+      "source": "assets/visual/skill_icons/normal/small/cooksmithing/spatula.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "16516d1f8f546bde9731ec04a42e83d4266fed9c5cf0989efc437aaae549560f",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
+        "author": "Lemonsaurus",
+        "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
+        "order": 52
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/blacksmashing/fist.png",
+      "source": "assets/visual/skill_icons/normal/small/blacksmashing/fist.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "bcc23f3bb47a2c483e3aca15f749be175a025dda9fa7ac21b03d5e095cc00553",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
+        "author": "Lemonsaurus",
+        "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
+        "order": 14
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/cooksmithing/crossed_utensils.png",
+      "source": "assets/visual/skill_icons/normal/small/cooksmithing/crossed_utensils.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "149f01d4664dc71c478072a09d243c5c8d37b5d76b6d7b6b17e086225a428713",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
+        "author": "Lemonsaurus",
+        "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
+        "order": 52
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/hammer/hammer_iron.png",
+      "source": "assets/visual/skill_icons/normal/small/hammer/hammer_iron.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "6da847506053b3fc2d366744a4f900ef87ee8a657a4696e0387c5bc721a91bed",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
+        "author": "Lemonsaurus",
+        "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
+        "order": 52
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/bellows/bellows_3.png",
+      "source": "assets/visual/skill_icons/normal/small/bellows/bellows_3.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "aef2e5179d56f57e766371604f1c1d30c31990274c8fb307250b46d694ec9383",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
+        "author": "Lemonsaurus",
+        "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
+        "order": 52
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/furnace/flame_medium.png",
+      "source": "assets/visual/skill_icons/normal/small/furnace/flame_medium.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "94e23aa37deef51429934d539a2a72a144b2160d4282b22ef7602487b4789721",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/furnace/moon.png",
+      "source": "assets/visual/skill_icons/normal/small/furnace/moon.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "24b0e3a32b509796a9bd58905c49218cc9e0bb67bf4b76df1be7e1b1e6e809bf",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/large/ingots/ingot_kingsbane.png",
+      "source": "assets/visual/skill_icons/void/large/ingots/ingot_kingsbane.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "518e8ad5128d6ffd1a6dfd0c170c8dbf926c265d0d7c28036f2a39b3c9827676",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/ingots/ingots_kingsbane.png",
+      "source": "assets/visual/skill_icons/void/small/ingots/ingots_kingsbane.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "51e43ca2a47c3fb10fc26706d4c9fd1494a5586f5086c46532862c5f820a79f2",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/earnings/coin_kingsbane.png",
+      "source": "assets/visual/skill_icons/void/small/earnings/coin_kingsbane.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "4feba7b17c5561b65f4e9343332b095ca3319cc459e592a18061a8a1794ab9cf",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "a3d978a0845b4f6aaaad634351847d4dd87923f3",
+        "author": "Lemonsaurus",
+        "message": "feat(upgrade-tree): lay out the full 61-node void tree\nRefs #4",
+        "order": 12
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/bellows/bellows_2.png",
+      "source": "assets/visual/skill_icons/normal/small/bellows/bellows_2.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "3b1edc4036f711f14a927bb18a04fd97fb7196e7b71dbd2fb205809eebf3f136",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
+        "author": "Lemonsaurus",
+        "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
+        "order": 14
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/mercy/seal_royal.png",
+      "source": "assets/visual/skill_icons/normal/small/mercy/seal_royal.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "fc3d0a649404855ed5a363851345014a068917daf6329a76b035843eefe885b5",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
+        "author": "Lemonsaurus",
+        "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
+        "order": 14
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/hammer/hammer_thick_outline.png",
+      "source": "assets/visual/skill_icons/normal/small/hammer/hammer_thick_outline.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "03a054f6d26afbbd5c01c9783ac4d8badba5541a69648b5a6f020e6e15f497e3",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
+        "author": "Lemonsaurus",
+        "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
+        "order": 14
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/ingots/ingots_mithril.png",
+      "source": "assets/visual/skill_icons/normal/small/ingots/ingots_mithril.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "76119a502454d5ed5a5876964345f597ef8c9f5966954d6143c52df5a9314397",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
+        "author": "Lemonsaurus",
+        "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
+        "order": 52
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/earnings/handshake.png",
+      "source": "assets/visual/skill_icons/normal/small/earnings/handshake.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "962a33eac9ce4566f6da52307113f0c9ea89638ab587201a624003c21b9c7701",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
+        "author": "Lemonsaurus",
+        "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
+        "order": 52
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/earnings/coin_mithril.png",
+      "source": "assets/visual/skill_icons/normal/small/earnings/coin_mithril.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "8860b1b78e03677b6ff81d6c42ec24e809e0f27ec0683162d6b6dffa826377d9",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
+        "author": "Lemonsaurus",
+        "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
+        "order": 52
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/furnace/flame_big.png",
+      "source": "assets/visual/skill_icons/normal/small/furnace/flame_big.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "288fd041175d101ae453b4d2a61b24663d9313eee4b1e8831f8d4a621be52d8f",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/hammer/hammer_swing.png",
+      "source": "assets/visual/skill_icons/normal/small/hammer/hammer_swing.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "f4d005e969c27a5365cf15b8fb53dcec39bc8978050003f95b81b9982faf6632",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "2fc512a5d3dca18599550d5a17db6db97f615fed",
+        "author": "Lemonsaurus",
+        "message": "Refresh normal skill icons\nEntire-Checkpoint: 01KYW2FEK4XS8S2APJRT2N0YPQ",
+        "order": 52
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/large/darkness_grows/eye_ghostly.png",
+      "source": "assets/visual/skill_icons/void/large/darkness_grows/eye_ghostly.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "f5c73c7f73e5fc422b0ca98ce137e09540256b849e8452529dfb7f21dbe52e89",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/wisdom/coins_ghostly.png",
+      "source": "assets/visual/skill_icons/void/small/wisdom/coins_ghostly.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "09bbc5877262bdae15e80359895a42f955df6a9eab9e49a1928645c87ae93154",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/end/seal_void.png",
+      "source": "assets/visual/skill_icons/void/small/end/seal_void.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "28477f9af06207e012595ec1247248cf09a2377f6646a1faf5b09311ab07a5c9",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/game_changer/hammer_cloud.png",
+      "source": "assets/visual/skill_icons/void/small/game_changer/hammer_cloud.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "863106ed1175fe3201bb5c934d7a090830239224866bba32874932317e8c4699",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/hammer/hammer_wildfire_remembered.png",
+      "source": "assets/visual/skill_icons/void/small/hammer/hammer_wildfire_remembered.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "f3e60827b42956ba34db8eb00214a792d31223cacc5d86a544ac109be594e139",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
+        "author": "Lemonsaurus",
+        "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
+        "order": 14
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/hammer/hammer_revolution.png",
+      "source": "assets/visual/skill_icons/void/small/hammer/hammer_revolution.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "20b5c2cc154fc7bbe9d1832bad3580afedc8360792a13f1bcc9645f09deefe9d",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
+        "author": "Lemonsaurus",
+        "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
+        "order": 14
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/darkness_grows/sparks_purple.png",
+      "source": "assets/visual/skill_icons/void/small/darkness_grows/sparks_purple.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "6cac1f9024940309b2cad3d48b4e2cc76d7ee40e9d7bdbc4e9750f662743335b",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/darkness_grows/music_notes_ghostly.png",
+      "source": "assets/visual/skill_icons/void/small/darkness_grows/music_notes_ghostly.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "0c8ece2862885f83a74b73ee5c85ea24bc924df69c41624062e61aa4adc2c867",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/darkness_grows/crack_purple.png",
+      "source": "assets/visual/skill_icons/void/small/darkness_grows/crack_purple.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "91c9de287cc6bbde24be56a3babbb988d263e2286c0372776103c5b1dca84596",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/wisdom/hammer_ghostly.png",
+      "source": "assets/visual/skill_icons/void/small/wisdom/hammer_ghostly.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "acf914d5bc82298b55a0f00c424709828561c4fca258659cebca0fd6ae579c76",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/hero_blades/sword_shield_basic.png",
+      "source": "assets/visual/skill_icons/void/small/hero_blades/sword_shield_basic.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "e461852a863a1e6bb8197faccb45861a52a0cffa831ffe4f75ddd62fb4c9d153",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
+        "author": "Lemonsaurus",
+        "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
+        "order": 14
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/large/hero_blades/sword_gemstone.png",
+      "source": "assets/visual/skill_icons/void/large/hero_blades/sword_gemstone.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "faba7127e87e6884e80ef07798d48889d2148a4deb3a3548fd16b4bc2bbad3b0",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/hero_blades/sword_shield_gold.png",
+      "source": "assets/visual/skill_icons/void/small/hero_blades/sword_shield_gold.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "fdc67e840d0b4147def086ae603080e5bc268deb34a31d297a568ff80b2e7875",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
+        "author": "Lemonsaurus",
+        "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
+        "order": 14
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/large/darkness_grows/fuzzy_thing.png",
+      "source": "assets/visual/skill_icons/void/large/darkness_grows/fuzzy_thing.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "0543b57539dd7ef1ccc17875e9be739747f69ae21bc24dc1b6c76305cf4948aa",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/epilogue/sword_shield_void.png",
+      "source": "assets/visual/skill_icons/void/small/epilogue/sword_shield_void.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "90d57136c50a90704a6a498b75aded275c65c062dcfeef621c04a32d76dc9ad7",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/large/darkness_grows/tinydoom_logo.png",
+      "source": "assets/visual/skill_icons/void/large/darkness_grows/tinydoom_logo.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "8284780c89aa2902d1337d5eb53a61b48623920277b5bcb10860bd29bfe86302",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/large/ingots/ingot_nightsilver.png",
+      "source": "assets/visual/skill_icons/void/large/ingots/ingot_nightsilver.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "e798ca7f0332a868b5981ebb2a229facf70c305c89b9544c59b1ff530d4b3c4e",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
+        "author": "Lemonsaurus",
+        "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
+        "order": 14
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/ingots/ingots_nightsilver.png",
+      "source": "assets/visual/skill_icons/void/small/ingots/ingots_nightsilver.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "1f67b8948f6b2665b8c38e789c820493e4712927bf7484d1e4635829ea3e95fc",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/earnings/coin_nightsilver.png",
+      "source": "assets/visual/skill_icons/void/small/earnings/coin_nightsilver.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "89f8264f1f3dd07c6ddc72462ce9ce71154c410baa43f3b749e6d4962b2632b4",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
+        "author": "Lemonsaurus",
+        "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
+        "order": 14
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/darkness_grows/flame_purple.png",
+      "source": "assets/visual/skill_icons/void/small/darkness_grows/flame_purple.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "b1bc3f1d3ab717c1edf0234995c9b04fbc5980c2b41c0b03223bd12aec1053ab",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/earnings/diamond.png",
+      "source": "assets/visual/skill_icons/void/small/earnings/diamond.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "c7db6b14c4e9cdfa400a4d4a374e58bc098cb29564659bb9911612235fd0b720",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
+        "author": "Lemonsaurus",
+        "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
+        "order": 14
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/bargain/eye_nightsilver.png",
+      "source": "assets/visual/skill_icons/void/small/bargain/eye_nightsilver.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "48390eae8e62e7491b0302320c527233c5e52ef487066f90b3ce2bc08c4e1638",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/large/ingots/ingot_void.png",
+      "source": "assets/visual/skill_icons/void/large/ingots/ingot_void.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "989e30455d0f59453ffbded53fb6ddbf9db81ea633b6314495455e93ebbfbb23",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/ingots/ingots_void.png",
+      "source": "assets/visual/skill_icons/void/small/ingots/ingots_void.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "9813d8ece0780af09c4f46973e92d6ff1b4ec5993324bbc1c2dbe924077cceb2",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/earnings/coin_void.png",
+      "source": "assets/visual/skill_icons/void/small/earnings/coin_void.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "21499d7d90035c9d6983330a7de9af2a862b42d6c57d15fd58107dbf9ff50aa1",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
+        "author": "Lemonsaurus",
+        "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
+        "order": 14
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/game_changer/flame_blue.png",
+      "source": "assets/visual/skill_icons/void/small/game_changer/flame_blue.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "8764f6e2cf684e3569df9c0ad66d60c5977dfb3230bd4f2f1cbeff928f6bedb6",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/hammer/hammer_random.png",
+      "source": "assets/visual/skill_icons/void/small/hammer/hammer_random.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "2624e606086f923838fcc3dcbdd74c0950448513b6b5b5ad417b35c65e92c10b",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "a3d978a0845b4f6aaaad634351847d4dd87923f3",
+        "author": "Lemonsaurus",
+        "message": "feat(upgrade-tree): lay out the full 61-node void tree\nRefs #4",
+        "order": 12
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/large/apprentice/anvil_big_blue.png",
+      "source": "assets/visual/skill_icons/void/large/apprentice/anvil_big_blue.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "2f200248e9eb360188f8425b90946680358cf80f5ae09426ae6dfbd38e2f4dd4",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
+        "author": "Lemonsaurus",
+        "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
+        "order": 14
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/large/end/moon_purple.png",
+      "source": "assets/visual/skill_icons/void/large/end/moon_purple.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "f1ce3c806fafeeea21ddf44dee98a0abad88c2261b0e48efdd5752d21668cbea",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/large/apprentice/anvil_big_grey.png",
+      "source": "assets/visual/skill_icons/void/large/apprentice/anvil_big_grey.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "6dd16b0b855298e7829c133895a0e8af328013320b58458468e3bd0c78bdcccc",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
+        "author": "Lemonsaurus",
+        "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
+        "order": 14
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/game_changer/anvil_musical.png",
+      "source": "assets/visual/skill_icons/void/small/game_changer/anvil_musical.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "6b1a05fe4d56652b8aee9c112425d2541a217cea4b7e56b8207bf8c5870baf23",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
+        "author": "Lemonsaurus",
+        "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
+        "order": 14
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/large/apprentice/anvil_big_yellow.png",
+      "source": "assets/visual/skill_icons/void/large/apprentice/anvil_big_yellow.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "ac3ecacbbcb1246cef537637141c137b58ed9669d30051c6794e0b7519b57b34",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
+        "author": "Lemonsaurus",
+        "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
+        "order": 14
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/game_changer/anvil_creepy.png",
+      "source": "assets/visual/skill_icons/void/small/game_changer/anvil_creepy.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "e4846121e5182742a8308355285f4b6b58b9e0fb7e73dbdc790ac51e0ae74055",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/large/apprentice/anvil_big_green.png",
+      "source": "assets/visual/skill_icons/void/large/apprentice/anvil_big_green.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "765509b066e94225ca649601b774b2df2cb66ad96fa53a31e68d28a707e33a7d",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
+        "author": "Lemonsaurus",
+        "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
+        "order": 14
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/large/apprentice/anvils.png",
+      "source": "assets/visual/skill_icons/void/large/apprentice/anvils.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "2d3d378f8507bc01e3634b2da7b9e844d1038f132d7802f61728e73dbbd90842",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "4f7d411009554fcfb968a69cd2509b08b69a8208",
+        "author": "Lemonsaurus",
+        "message": "fix(upgrade-tree): redraw skill icon outlines to match their groups\nRefs #30",
+        "order": 14
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/swords/sword_copper_basic.png",
+      "source": "assets/visual/swords/sword_copper_basic.png",
+      "width": 178,
+      "height": 64,
+      "sha256": "d0b6152984c1d1b95ca5d3d88ea81e1b908b0f5d1b148afb2cef2be249f9ce5b",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "373cc07f53eb6efd4fc1e9945040b051cc3b7b6f",
+        "author": "Lemonsaurus",
+        "message": "🎨 Update sword sprites with taller bump dimensions\nExpanded all sword spritesheets to accommodate taller bump regions.\nUpdated blade part scene region rects from (0,4,8,15) to (0,0,8,23)\nto capture full sprite height including wavy sword variants.",
+        "order": 115
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/swords/sword_copper_spiky.png",
+      "source": "assets/visual/swords/sword_copper_spiky.png",
+      "width": 178,
+      "height": 64,
+      "sha256": "46dd2b8505d968aee61249c5bfd2863536efe6295d0df6d7a3a26ed2c9dcde7e",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "373cc07f53eb6efd4fc1e9945040b051cc3b7b6f",
+        "author": "Lemonsaurus",
+        "message": "🎨 Update sword sprites with taller bump dimensions\nExpanded all sword spritesheets to accommodate taller bump regions.\nUpdated blade part scene region rects from (0,4,8,15) to (0,0,8,23)\nto capture full sprite height including wavy sword variants.",
+        "order": 115
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/swords/sword_copper_wavy.png",
+      "source": "assets/visual/swords/sword_copper_wavy.png",
+      "width": 178,
+      "height": 64,
+      "sha256": "7b64e9ad88fec374c1b523ab431eb88de5a4afe5903f01d6f179bca43745aec1",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "1636af2b6c9bafe31662dcb1827a6160411ca0cb",
+        "author": "Lemonsaurus",
+        "message": "✨ Add wavy sword shape and improve bellows responsiveness\nAdd new WAVY shape variant for all sword metals with taller bump sprites.\nAdjust bump sprite region to 32px height to accommodate wavy blades.\nMake bellows cursor switch back immediately after pump completes rather\nthan waiting for wind particles to finish.",
+        "order": 116
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/swords/sword_steel_basic.png",
+      "source": "assets/visual/swords/sword_steel_basic.png",
+      "width": 178,
+      "height": 64,
+      "sha256": "4ba84abd40f068f95235f27ccda6412ef91c07309daf012217f3b4a881ae1791",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "373cc07f53eb6efd4fc1e9945040b051cc3b7b6f",
+        "author": "Lemonsaurus",
+        "message": "🎨 Update sword sprites with taller bump dimensions\nExpanded all sword spritesheets to accommodate taller bump regions.\nUpdated blade part scene region rects from (0,4,8,15) to (0,0,8,23)\nto capture full sprite height including wavy sword variants.",
+        "order": 115
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/swords/sword_steel_spiky.png",
+      "source": "assets/visual/swords/sword_steel_spiky.png",
+      "width": 178,
+      "height": 64,
+      "sha256": "a3015642a05d9c873fa54333d06a951d473c10ee971477d8fcf0bc3e07ccf937",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "373cc07f53eb6efd4fc1e9945040b051cc3b7b6f",
+        "author": "Lemonsaurus",
+        "message": "🎨 Update sword sprites with taller bump dimensions\nExpanded all sword spritesheets to accommodate taller bump regions.\nUpdated blade part scene region rects from (0,4,8,15) to (0,0,8,23)\nto capture full sprite height including wavy sword variants.",
+        "order": 115
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/swords/sword_steel_wavy.png",
+      "source": "assets/visual/swords/sword_steel_wavy.png",
+      "width": 178,
+      "height": 64,
+      "sha256": "9190c2f6facfee8bc8646f09bbb3fe237c7afc8c1e15739de22a21557eea022f",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "1636af2b6c9bafe31662dcb1827a6160411ca0cb",
+        "author": "Lemonsaurus",
+        "message": "✨ Add wavy sword shape and improve bellows responsiveness\nAdd new WAVY shape variant for all sword metals with taller bump sprites.\nAdjust bump sprite region to 32px height to accommodate wavy blades.\nMake bellows cursor switch back immediately after pump completes rather\nthan waiting for wind particles to finish.",
+        "order": 116
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/swords/sword_gold_basic.png",
+      "source": "assets/visual/swords/sword_gold_basic.png",
+      "width": 178,
+      "height": 64,
+      "sha256": "785adb8edce414dd2cc79c21cd95181380e0db5c4570b1d554d2eb83c4b676c2",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "373cc07f53eb6efd4fc1e9945040b051cc3b7b6f",
+        "author": "Lemonsaurus",
+        "message": "🎨 Update sword sprites with taller bump dimensions\nExpanded all sword spritesheets to accommodate taller bump regions.\nUpdated blade part scene region rects from (0,4,8,15) to (0,0,8,23)\nto capture full sprite height including wavy sword variants.",
+        "order": 115
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/swords/sword_gold_spiky.png",
+      "source": "assets/visual/swords/sword_gold_spiky.png",
+      "width": 178,
+      "height": 64,
+      "sha256": "27884a4b99840755bae8aa612fc1684fbd195ff9088e6b1bc758ac3e4e6dfa8a",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "373cc07f53eb6efd4fc1e9945040b051cc3b7b6f",
+        "author": "Lemonsaurus",
+        "message": "🎨 Update sword sprites with taller bump dimensions\nExpanded all sword spritesheets to accommodate taller bump regions.\nUpdated blade part scene region rects from (0,4,8,15) to (0,0,8,23)\nto capture full sprite height including wavy sword variants.",
+        "order": 115
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/swords/sword_gold_wavy.png",
+      "source": "assets/visual/swords/sword_gold_wavy.png",
+      "width": 178,
+      "height": 64,
+      "sha256": "67b22b740fc096ecb0e122876283576d11a76e87168c2b06e313404e73af0b6d",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "1636af2b6c9bafe31662dcb1827a6160411ca0cb",
+        "author": "Lemonsaurus",
+        "message": "✨ Add wavy sword shape and improve bellows responsiveness\nAdd new WAVY shape variant for all sword metals with taller bump sprites.\nAdjust bump sprite region to 32px height to accommodate wavy blades.\nMake bellows cursor switch back immediately after pump completes rather\nthan waiting for wind particles to finish.",
+        "order": 116
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/swords/sword_mithril_basic.png",
+      "source": "assets/visual/swords/sword_mithril_basic.png",
+      "width": 178,
+      "height": 64,
+      "sha256": "b42b1a678913584f3acd5256154a1dd294c1b23b2a82f3681f27eedf0e3927b3",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "373cc07f53eb6efd4fc1e9945040b051cc3b7b6f",
+        "author": "Lemonsaurus",
+        "message": "🎨 Update sword sprites with taller bump dimensions\nExpanded all sword spritesheets to accommodate taller bump regions.\nUpdated blade part scene region rects from (0,4,8,15) to (0,0,8,23)\nto capture full sprite height including wavy sword variants.",
+        "order": 115
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/swords/sword_mithril_spiky.png",
+      "source": "assets/visual/swords/sword_mithril_spiky.png",
+      "width": 178,
+      "height": 64,
+      "sha256": "e5401fe666dffdcffe317dce1ab8c88a116b7933d010604de33025a80fad64f3",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "373cc07f53eb6efd4fc1e9945040b051cc3b7b6f",
+        "author": "Lemonsaurus",
+        "message": "🎨 Update sword sprites with taller bump dimensions\nExpanded all sword spritesheets to accommodate taller bump regions.\nUpdated blade part scene region rects from (0,4,8,15) to (0,0,8,23)\nto capture full sprite height including wavy sword variants.",
+        "order": 115
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/swords/sword_mithril_wavy.png",
+      "source": "assets/visual/swords/sword_mithril_wavy.png",
+      "width": 178,
+      "height": 64,
+      "sha256": "29fada21d369dd542bbb4b63524724d7ec78be9629e15b19d23bd2ebab5205f4",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "1636af2b6c9bafe31662dcb1827a6160411ca0cb",
+        "author": "Lemonsaurus",
+        "message": "✨ Add wavy sword shape and improve bellows responsiveness\nAdd new WAVY shape variant for all sword metals with taller bump sprites.\nAdjust bump sprite region to 32px height to accommodate wavy blades.\nMake bellows cursor switch back immediately after pump completes rather\nthan waiting for wind particles to finish.",
+        "order": 116
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/swords/sword_kingsbane_basic.png",
+      "source": "assets/visual/swords/sword_kingsbane_basic.png",
+      "width": 178,
+      "height": 64,
+      "sha256": "42033ba9ac6a328aee8ec97e79c9e80e83b7552f8029c290e091a6ff4aa89fee",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "373cc07f53eb6efd4fc1e9945040b051cc3b7b6f",
+        "author": "Lemonsaurus",
+        "message": "🎨 Update sword sprites with taller bump dimensions\nExpanded all sword spritesheets to accommodate taller bump regions.\nUpdated blade part scene region rects from (0,4,8,15) to (0,0,8,23)\nto capture full sprite height including wavy sword variants.",
+        "order": 115
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/swords/sword_kingsbane_spiky.png",
+      "source": "assets/visual/swords/sword_kingsbane_spiky.png",
+      "width": 178,
+      "height": 64,
+      "sha256": "2f16fba05b27708ced448067f374af9492653071f338a278c0d79702c8419b97",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "373cc07f53eb6efd4fc1e9945040b051cc3b7b6f",
+        "author": "Lemonsaurus",
+        "message": "🎨 Update sword sprites with taller bump dimensions\nExpanded all sword spritesheets to accommodate taller bump regions.\nUpdated blade part scene region rects from (0,4,8,15) to (0,0,8,23)\nto capture full sprite height including wavy sword variants.",
+        "order": 115
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/swords/sword_kingsbane_wavy.png",
+      "source": "assets/visual/swords/sword_kingsbane_wavy.png",
+      "width": 178,
+      "height": 64,
+      "sha256": "21e20df6ef471e862c018e1606270090b1c8e11c9d546eb1683f90f9ea9974a1",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "1636af2b6c9bafe31662dcb1827a6160411ca0cb",
+        "author": "Lemonsaurus",
+        "message": "✨ Add wavy sword shape and improve bellows responsiveness\nAdd new WAVY shape variant for all sword metals with taller bump sprites.\nAdjust bump sprite region to 32px height to accommodate wavy blades.\nMake bellows cursor switch back immediately after pump completes rather\nthan waiting for wind particles to finish.",
+        "order": 116
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/swords/sword_nightsilver_basic.png",
+      "source": "assets/visual/swords/sword_nightsilver_basic.png",
+      "width": 178,
+      "height": 64,
+      "sha256": "4b038a740ee6af158d74fe1d51baae7cbf05e9d32717fbb88ab223b5fcb6029b",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "373cc07f53eb6efd4fc1e9945040b051cc3b7b6f",
+        "author": "Lemonsaurus",
+        "message": "🎨 Update sword sprites with taller bump dimensions\nExpanded all sword spritesheets to accommodate taller bump regions.\nUpdated blade part scene region rects from (0,4,8,15) to (0,0,8,23)\nto capture full sprite height including wavy sword variants.",
+        "order": 115
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/swords/sword_nightsilver_spiky.png",
+      "source": "assets/visual/swords/sword_nightsilver_spiky.png",
+      "width": 178,
+      "height": 64,
+      "sha256": "ce45791e86ea08a14ded1d294b7e3c50b7c4fc4e77feb946885512389ab79b14",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "373cc07f53eb6efd4fc1e9945040b051cc3b7b6f",
+        "author": "Lemonsaurus",
+        "message": "🎨 Update sword sprites with taller bump dimensions\nExpanded all sword spritesheets to accommodate taller bump regions.\nUpdated blade part scene region rects from (0,4,8,15) to (0,0,8,23)\nto capture full sprite height including wavy sword variants.",
+        "order": 115
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/swords/sword_nightsilver_wavy.png",
+      "source": "assets/visual/swords/sword_nightsilver_wavy.png",
+      "width": 178,
+      "height": 64,
+      "sha256": "692486bb2fce02f5891bc306c28e54d4115b9a5bd68417ff7e3ba2458b8ba7aa",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "1636af2b6c9bafe31662dcb1827a6160411ca0cb",
+        "author": "Lemonsaurus",
+        "message": "✨ Add wavy sword shape and improve bellows responsiveness\nAdd new WAVY shape variant for all sword metals with taller bump sprites.\nAdjust bump sprite region to 32px height to accommodate wavy blades.\nMake bellows cursor switch back immediately after pump completes rather\nthan waiting for wind particles to finish.",
+        "order": 116
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/swords/sword_voidstone_basic.png",
+      "source": "assets/visual/swords/sword_voidstone_basic.png",
+      "width": 178,
+      "height": 64,
+      "sha256": "c408645bd2bf9546aa2dbd55495257dd50696a212c1b7200bd1a0ac1408f91f8",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "373cc07f53eb6efd4fc1e9945040b051cc3b7b6f",
+        "author": "Lemonsaurus",
+        "message": "🎨 Update sword sprites with taller bump dimensions\nExpanded all sword spritesheets to accommodate taller bump regions.\nUpdated blade part scene region rects from (0,4,8,15) to (0,0,8,23)\nto capture full sprite height including wavy sword variants.",
+        "order": 115
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/swords/sword_voidstone_spiky.png",
+      "source": "assets/visual/swords/sword_voidstone_spiky.png",
+      "width": 178,
+      "height": 64,
+      "sha256": "0c0510d5913d59ff84c858ac065cced6d4bb5f9a0ebc647ef96d16a8885b48b8",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "373cc07f53eb6efd4fc1e9945040b051cc3b7b6f",
+        "author": "Lemonsaurus",
+        "message": "🎨 Update sword sprites with taller bump dimensions\nExpanded all sword spritesheets to accommodate taller bump regions.\nUpdated blade part scene region rects from (0,4,8,15) to (0,0,8,23)\nto capture full sprite height including wavy sword variants.",
+        "order": 115
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/swords/sword_voidstone_wavy.png",
+      "source": "assets/visual/swords/sword_voidstone_wavy.png",
+      "width": 178,
+      "height": 64,
+      "sha256": "c8bd0cbba3f34fa5023f658f7136514c75afb129a73066b7c2fc7113c4a62ce9",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "1636af2b6c9bafe31662dcb1827a6160411ca0cb",
+        "author": "Lemonsaurus",
+        "message": "✨ Add wavy sword shape and improve bellows responsiveness\nAdd new WAVY shape variant for all sword metals with taller bump sprites.\nAdjust bump sprite region to 32px height to accommodate wavy blades.\nMake bellows cursor switch back immediately after pump completes rather\nthan waiting for wind particles to finish.",
+        "order": 116
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/forge/food/steak.png",
+      "source": "assets/visual/forge/food/steak.png",
+      "width": 426,
+      "height": 24,
+      "sha256": "b09cac6ea2ec2bb9f1efb05ed54312c4fb4e8ad327a6f8d39cd6ac116fa5e179",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "f51bbc30850d1d0d1a2a6772d92f46d606094233",
+        "author": "Lemonsaurus",
+        "message": "feat(cooking): serve steak orders from a pan you toss and catch\nRefs #14",
+        "order": 42
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/forge/food/pancake.png",
+      "source": "assets/visual/forge/food/pancake.png",
+      "width": 44,
+      "height": 48,
+      "sha256": "a61603d2b9142761e9e9107139647984e8f4e806ec1fc5ff48a4e5f81cd28536",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "62e708b1eaefed1e3f6b37728797b39d182e932c",
+        "author": "Lemonsaurus",
+        "message": "feat(cooking): add banana, egg, pancake and waffle orders\nRefs #14",
+        "order": 35
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/forge/food/banana.png",
+      "source": "assets/visual/forge/food/banana.png",
+      "width": 73,
+      "height": 192,
+      "sha256": "3a3ac070d59ad072dc1ff8ddd3e99d915b3e54fae1897417e59893e10ff4d967",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "62e708b1eaefed1e3f6b37728797b39d182e932c",
+        "author": "Lemonsaurus",
+        "message": "feat(cooking): add banana, egg, pancake and waffle orders\nRefs #14",
+        "order": 35
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/smashables/piggy_bank.png",
+      "source": "assets/visual/smashables/piggy_bank.png",
+      "width": 192,
+      "height": 48,
+      "sha256": "f260f57e81b60dd639fc2ad7c5d76877ee997503cd39f66dbcd62242ee6d2e54",
+      "provenance": "lara",
+      "commit": {
+        "revision": "3e255d668ea3bf032b57d924894191979cf04932",
+        "author": "Lemonsaurus",
+        "message": "fix(smashables): use Lara's revised piggy bank, cracked when it flinches\nRefs #156",
+        "order": 4
+      },
+      "reason": "Lara's per-file replacement is newer than the AI-art evidence."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/smashables/vase.png",
+      "source": "assets/visual/smashables/vase.png",
+      "width": 192,
+      "height": 48,
+      "sha256": "c35ea82613f51e29136493a0460d52c682df5716be81438c9ad2ec4ba5d74435",
+      "provenance": "lara",
+      "commit": {
+        "revision": "527097b370e345b6e7c3da3a160e9c943b7b9aab",
+        "author": "Lemonsaurus",
+        "message": "feat(smashables): add Lara's vase art\nRefs #156",
+        "order": 10
+      },
+      "reason": "Lara's per-file replacement is newer than the AI-art evidence."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/smashables/teapot.png",
+      "source": "assets/visual/smashables/teapot.png",
+      "width": 192,
+      "height": 48,
+      "sha256": "945426fa7446dc1b3b92846f2f2d68132212abe6a46d6e2150a0858521ecb262",
+      "provenance": "lara",
+      "commit": {
+        "revision": "0c4705d42902b218518cd868d2b86abf0ebd44b8",
+        "author": "Lemonsaurus",
+        "message": "feat(smashables): add Lara's teapot art\nRefs #156",
+        "order": 9
+      },
+      "reason": "Lara's per-file replacement is newer than the AI-art evidence."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/smashables/watermelon.png",
+      "source": "assets/visual/smashables/watermelon.png",
+      "width": 192,
+      "height": 48,
+      "sha256": "3b0397ea27e0b543aa9bae5a098d992e63b1e3c546c996e0402e57a8c2d697c7",
+      "provenance": "lara",
+      "commit": {
+        "revision": "3a0807d961bf14a8b85e415897463f6fa87bb294",
+        "author": "Lemonsaurus",
+        "message": "feat(smashables): add Lara's watermelon art\nRefs #156",
+        "order": 8
+      },
+      "reason": "Lara's per-file replacement is newer than the AI-art evidence."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/smashables/rubber_duck.png",
+      "source": "assets/visual/smashables/rubber_duck.png",
+      "width": 192,
+      "height": 48,
+      "sha256": "4e501a12bb63fb11ade616935903625c063c07eae9d43a08b0831a0cf42c2aed",
+      "provenance": "lara",
+      "commit": {
+        "revision": "d6df2d45a2d5a69dfa4fde6a3d1a75f13099dc18",
+        "author": "Lemonsaurus",
+        "message": "feat(smashables): add Lara's rubber duck art\nRefs #156",
+        "order": 7
+      },
+      "reason": "Lara's per-file replacement is newer than the AI-art evidence."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/ui/marbles_round_small.png",
+      "source": "assets/visual/ui/marbles_round_small.png",
+      "width": 32,
+      "height": 4,
+      "sha256": "b3a6f8bf2665119a5943e02085154639e2e207c488d31a8ed99e73c81a0b51da",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "75867a2b051c8ad6f009c3a7b9524b172f2fb3a2",
+        "author": "Lemonsaurus",
+        "message": "💰 Extend currency ladder to 39 denominations across 6 marble tiers\nReplaces the single big_round spritesheet with six tier scenes (pebble,\ntrible, emerarble, marble, starble, sparkle), each with its own\nspritesheet, hframes, and collision radius baked in. The ladder now runs\nfrom 1 (pebble) through 100 trillion (sparkle), so the safe currency\nceiling jumps from ~10M to ~10 quadrillion.\n\nThe denomination algorithm gets MIN/MAX bookends (both at 75) so the jar\nfills up across most of the playable range and hard-caps before physics\ngets unhappy. Smallest denominations drop first when over the cap, so the\ntop tiers stay visible at extreme amounts.\n\nmarble.gd is now tier-agnostic: each tier scene pre-configures its\nsprite and shape, the script just picks the frame index per type. The\ncontainer picks the right scene by splitting the type-name prefix.\n\nCLAUDE.md gets a Working Together section: Lemon paints, Claude does\nthe laundry. Visual polish (frame alignment, collision feel, asset\npositioning) is a human task.",
+        "order": 98
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/ui/marbles_triangle.png",
+      "source": "assets/visual/ui/marbles_triangle.png",
+      "width": 90,
+      "height": 8,
+      "sha256": "ce4a6ed8f9215a8bb031fd7b59f243b8298eb338787893b3b95b5d6d7b0fe99d",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "75867a2b051c8ad6f009c3a7b9524b172f2fb3a2",
+        "author": "Lemonsaurus",
+        "message": "💰 Extend currency ladder to 39 denominations across 6 marble tiers\nReplaces the single big_round spritesheet with six tier scenes (pebble,\ntrible, emerarble, marble, starble, sparkle), each with its own\nspritesheet, hframes, and collision radius baked in. The ladder now runs\nfrom 1 (pebble) through 100 trillion (sparkle), so the safe currency\nceiling jumps from ~10M to ~10 quadrillion.\n\nThe denomination algorithm gets MIN/MAX bookends (both at 75) so the jar\nfills up across most of the playable range and hard-caps before physics\ngets unhappy. Smallest denominations drop first when over the cap, so the\ntop tiers stay visible at extreme amounts.\n\nmarble.gd is now tier-agnostic: each tier scene pre-configures its\nsprite and shape, the script just picks the frame index per type. The\ncontainer picks the right scene by splitting the type-name prefix.\n\nCLAUDE.md gets a Working Together section: Lemon paints, Claude does\nthe laundry. Visual polish (frame alignment, collision feel, asset\npositioning) is a human task.",
+        "order": 98
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/ui/marbles_emeraldcut.png",
+      "source": "assets/visual/ui/marbles_emeraldcut.png",
+      "width": 28,
+      "height": 6,
+      "sha256": "70c564e4f8b445d45555e2783f6709d1bd135b982e8f171753e7535f6566111b",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "75867a2b051c8ad6f009c3a7b9524b172f2fb3a2",
+        "author": "Lemonsaurus",
+        "message": "💰 Extend currency ladder to 39 denominations across 6 marble tiers\nReplaces the single big_round spritesheet with six tier scenes (pebble,\ntrible, emerarble, marble, starble, sparkle), each with its own\nspritesheet, hframes, and collision radius baked in. The ladder now runs\nfrom 1 (pebble) through 100 trillion (sparkle), so the safe currency\nceiling jumps from ~10M to ~10 quadrillion.\n\nThe denomination algorithm gets MIN/MAX bookends (both at 75) so the jar\nfills up across most of the playable range and hard-caps before physics\ngets unhappy. Smallest denominations drop first when over the cap, so the\ntop tiers stay visible at extreme amounts.\n\nmarble.gd is now tier-agnostic: each tier scene pre-configures its\nsprite and shape, the script just picks the frame index per type. The\ncontainer picks the right scene by splitting the type-name prefix.\n\nCLAUDE.md gets a Working Together section: Lemon paints, Claude does\nthe laundry. Visual polish (frame alignment, collision feel, asset\npositioning) is a human task.",
+        "order": 98
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/ui/marbles_big_round.png",
+      "source": "assets/visual/ui/marbles_big_round.png",
+      "width": 100,
+      "height": 10,
+      "sha256": "684cbef03789d6b18708b42b0b9f6dabfad3c0a77d4edcc77819dda4bbcc696b",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "328a4dd72158df35f08dcb1fc17886d6192bf6d6",
+        "author": "Lemonsaurus",
+        "message": "🎨 Add new skill icons, UI elements, and placeholder assets\nNew hammer icons for all metal types, menu UI components\n(scrollbars, sliders, toggles, arrows), and placeholder graphics.",
+        "order": 108
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/ui/marbles_star.png",
+      "source": "assets/visual/ui/marbles_star.png",
+      "width": 49,
+      "height": 7,
+      "sha256": "977a48c554cc9f6a3c2b504313906cee2f9e1a73c77caabb60bcb5135df6adf9",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "75867a2b051c8ad6f009c3a7b9524b172f2fb3a2",
+        "author": "Lemonsaurus",
+        "message": "💰 Extend currency ladder to 39 denominations across 6 marble tiers\nReplaces the single big_round spritesheet with six tier scenes (pebble,\ntrible, emerarble, marble, starble, sparkle), each with its own\nspritesheet, hframes, and collision radius baked in. The ladder now runs\nfrom 1 (pebble) through 100 trillion (sparkle), so the safe currency\nceiling jumps from ~10M to ~10 quadrillion.\n\nThe denomination algorithm gets MIN/MAX bookends (both at 75) so the jar\nfills up across most of the playable range and hard-caps before physics\ngets unhappy. Smallest denominations drop first when over the cap, so the\ntop tiers stay visible at extreme amounts.\n\nmarble.gd is now tier-agnostic: each tier scene pre-configures its\nsprite and shape, the script just picks the frame index per type. The\ncontainer picks the right scene by splitting the type-name prefix.\n\nCLAUDE.md gets a Working Together section: Lemon paints, Claude does\nthe laundry. Visual polish (frame alignment, collision feel, asset\npositioning) is a human task.",
+        "order": 98
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/ui/marbles_diamond.png",
+      "source": "assets/visual/ui/marbles_diamond.png",
+      "width": 35,
+      "height": 6,
+      "sha256": "9db78784336ad882bcc2f8cac2044273e6ac342e18f9992d013aa47c571e1345",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "75867a2b051c8ad6f009c3a7b9524b172f2fb3a2",
+        "author": "Lemonsaurus",
+        "message": "💰 Extend currency ladder to 39 denominations across 6 marble tiers\nReplaces the single big_round spritesheet with six tier scenes (pebble,\ntrible, emerarble, marble, starble, sparkle), each with its own\nspritesheet, hframes, and collision radius baked in. The ladder now runs\nfrom 1 (pebble) through 100 trillion (sparkle), so the safe currency\nceiling jumps from ~10M to ~10 quadrillion.\n\nThe denomination algorithm gets MIN/MAX bookends (both at 75) so the jar\nfills up across most of the playable range and hard-caps before physics\ngets unhappy. Smallest denominations drop first when over the cap, so the\ntop tiers stay visible at extreme amounts.\n\nmarble.gd is now tier-agnostic: each tier scene pre-configures its\nsprite and shape, the script just picks the frame index per type. The\ncontainer picks the right scene by splitting the type-name prefix.\n\nCLAUDE.md gets a Working Together section: Lemon paints, Claude does\nthe laundry. Visual polish (frame alignment, collision feel, asset\npositioning) is a human task.",
+        "order": 98
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/achievements/ACH_FIRST_FIX.png",
+      "source": "assets/visual/achievements/ACH_FIRST_FIX.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "4ef383338befff731fb5cd3bb6babba146610240b5a930a9d63af9e0c490dfb7",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
+        "author": "Lemonsaurus",
+        "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
+        "order": 1
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/achievements/ACH_STEEL.png",
+      "source": "assets/visual/achievements/ACH_STEEL.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "e20c6dc2bf610cd8afcc5dbc6e4e5ccf5b2da248c912b01ab6614b7e0a841b7f",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
+        "author": "Lemonsaurus",
+        "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
+        "order": 1
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/achievements/ACH_GOLD.png",
+      "source": "assets/visual/achievements/ACH_GOLD.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "482f9d4f0fc761534cfc879735915179c42ad639188768869911ea3d63e1f00d",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
+        "author": "Lemonsaurus",
+        "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
+        "order": 1
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/achievements/ACH_MITHRIL.png",
+      "source": "assets/visual/achievements/ACH_MITHRIL.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "96e179613bd761b662fa9e5e899a71413c928b044fef3128c3ecc55b65fa1539",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
+        "author": "Lemonsaurus",
+        "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
+        "order": 1
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/achievements/ACH_NEW_HAMMER.png",
+      "source": "assets/visual/achievements/ACH_NEW_HAMMER.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "a1f6b009c5ca6ca755e0103f9f638c97d6dfecb33e8921f49b132535d5c46873",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
+        "author": "Lemonsaurus",
+        "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
+        "order": 1
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/achievements/ACH_ORDER_UP.png",
+      "source": "assets/visual/achievements/ACH_ORDER_UP.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "0d5cbe69f76b11f25dd39b02ce6f5345a65e9d956906cd845e4de0e77a843735",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
+        "author": "Lemonsaurus",
+        "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
+        "order": 1
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/achievements/ACH_CHINA_SHOP.png",
+      "source": "assets/visual/achievements/ACH_CHINA_SHOP.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "8c3c4f3869e8a63ee2f147d0e3c2b9750b24b88d53990aa9aa49dd95a0f66f3a",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
+        "author": "Lemonsaurus",
+        "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
+        "order": 1
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/achievements/ACH_LOST_IN_THE_VOID.png",
+      "source": "assets/visual/achievements/ACH_LOST_IN_THE_VOID.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "17469a0f78c44a77ffcd10929724f28415e0bc44c8a3c240ba7251536af27f78",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "225e11a055a6221e49fd320fa45600706fb1911d",
+        "author": "Lemonsaurus",
+        "message": "fix(achievements): put every icon on the same beige tile\nRefs #35",
+        "order": 0
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/achievements/ACH_ABYSS.png",
+      "source": "assets/visual/achievements/ACH_ABYSS.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "6f836451ae92808c42fe048702b53b85a6f779a1227117c1c08c3d18a885d9db",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "225e11a055a6221e49fd320fa45600706fb1911d",
+        "author": "Lemonsaurus",
+        "message": "fix(achievements): put every icon on the same beige tile\nRefs #35",
+        "order": 0
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/achievements/ACH_REPEAT_CUSTOMERS.png",
+      "source": "assets/visual/achievements/ACH_REPEAT_CUSTOMERS.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "b0a88528c16ad38dd84fa4a78d0102654aef80227ca6247bd6c3ec029d99545a",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
+        "author": "Lemonsaurus",
+        "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
+        "order": 1
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/achievements/ACH_LIFETIME_SERVICE.png",
+      "source": "assets/visual/achievements/ACH_LIFETIME_SERVICE.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "180da640db2e3c1f0ed38def80306b246dcb739ef86dc345825553121291fab3",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
+        "author": "Lemonsaurus",
+        "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
+        "order": 1
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/achievements/ACH_MARBLE_PILE.png",
+      "source": "assets/visual/achievements/ACH_MARBLE_PILE.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "53dcbae30e1d1222afe4fafe92c04326a5141d8d5eb31f4a53131307e8c9f3b6",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
+        "author": "Lemonsaurus",
+        "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
+        "order": 1
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/achievements/ACH_MARBLE_MILLIONAIRE.png",
+      "source": "assets/visual/achievements/ACH_MARBLE_MILLIONAIRE.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "e76a3fc446ece3cdc2dd6759b39324f35c5e63362626a7d037f2b5c3100b619e",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
+        "author": "Lemonsaurus",
+        "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
+        "order": 1
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/achievements/ACH_MARBLE_RAIN.png",
+      "source": "assets/visual/achievements/ACH_MARBLE_RAIN.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "03360427ada2ee58eaa4244658a3e589e837988370ef0463b5b82391c3719510",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
+        "author": "Lemonsaurus",
+        "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
+        "order": 1
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/achievements/ACH_SCRAP_METAL_DEALER.png",
+      "source": "assets/visual/achievements/ACH_SCRAP_METAL_DEALER.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "67eefdb8aaeec272690c4ff8915a905d0f859055a43da101068ba367001b450d",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "225e11a055a6221e49fd320fa45600706fb1911d",
+        "author": "Lemonsaurus",
+        "message": "fix(achievements): put every icon on the same beige tile\nRefs #35",
+        "order": 0
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/achievements/ACH_PHOTO_FINISH.png",
+      "source": "assets/visual/achievements/ACH_PHOTO_FINISH.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "5f7e1620f424b235a35909727ea102a071e7ed0fb20c2a5d2abdb1bb29198fa6",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
+        "author": "Lemonsaurus",
+        "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
+        "order": 1
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/achievements/ACH_ONE_HIT_WONDER.png",
+      "source": "assets/visual/achievements/ACH_ONE_HIT_WONDER.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "ad9f1fd0f269417de151da732be82e05c57492f85946606f39d20794267711ce",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
+        "author": "Lemonsaurus",
+        "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
+        "order": 1
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/achievements/ACH_FLAWLESS.png",
+      "source": "assets/visual/achievements/ACH_FLAWLESS.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "a4932d6453a5bc59265c7382ab91b406fe93113917178e1719977b247358b224",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
+        "author": "Lemonsaurus",
+        "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
+        "order": 1
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/achievements/ACH_IN_THE_POCKET.png",
+      "source": "assets/visual/achievements/ACH_IN_THE_POCKET.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "1739ed8a781da675b688c1c30ad92bd6fe6180ea5935fd9204e12b446640a971",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
+        "author": "Lemonsaurus",
+        "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
+        "order": 1
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/achievements/ACH_HUMAN_METRONOME.png",
+      "source": "assets/visual/achievements/ACH_HUMAN_METRONOME.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "e33589e8a8dade97ff7aaf10b30f10b4f368ced9c139528d7ba51d0513b5b7af",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
+        "author": "Lemonsaurus",
+        "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
+        "order": 1
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/achievements/ACH_ICARUS.png",
+      "source": "assets/visual/achievements/ACH_ICARUS.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "885f05e952d75668d40a76ecdf3699508a9c54487609c2e56aa9e92ec442c86b",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
+        "author": "Lemonsaurus",
+        "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
+        "order": 1
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/achievements/ACH_CAN_OPENER.png",
+      "source": "assets/visual/achievements/ACH_CAN_OPENER.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "c0f29d8371878c6f3bf6191d498d64cadc80a7cc0df3a8c0f917c131f4169ad8",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
+        "author": "Lemonsaurus",
+        "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
+        "order": 1
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/achievements/ACH_LUCKY_THIRTEEN.png",
+      "source": "assets/visual/achievements/ACH_LUCKY_THIRTEEN.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "9832a4b918ad3f929cc38537682c32bb7d6c8a0f4bdbdb63ab82ea8a9eb5a918",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
+        "author": "Lemonsaurus",
+        "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
+        "order": 1
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/achievements/ACH_DEJA_VU.png",
+      "source": "assets/visual/achievements/ACH_DEJA_VU.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "92e1f31c5db0c94963fbf558a69386dd409b78c31968cf7a3b695e78df2d7ec9",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
+        "author": "Lemonsaurus",
+        "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
+        "order": 1
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/achievements/ACH_FIRST_BREAK.png",
+      "source": "assets/visual/achievements/ACH_FIRST_BREAK.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "8dfe62941404dd14134a1d5cd5416a8d15bdd6c14eb9c526d40a3266a90cefe8",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "225e11a055a6221e49fd320fa45600706fb1911d",
+        "author": "Lemonsaurus",
+        "message": "fix(achievements): put every icon on the same beige tile\nRefs #35",
+        "order": 0
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/achievements/ACH_HAVE_AN_ICE_DAY.png",
+      "source": "assets/visual/achievements/ACH_HAVE_AN_ICE_DAY.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "3bc420f50ddf466725ebec650f3bb77deae767bf933c445dc78fb050b81c4cff",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "225e11a055a6221e49fd320fa45600706fb1911d",
+        "author": "Lemonsaurus",
+        "message": "fix(achievements): put every icon on the same beige tile\nRefs #35",
+        "order": 0
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/achievements/ACH_INSTANT_REGRET.png",
+      "source": "assets/visual/achievements/ACH_INSTANT_REGRET.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "2220578f7642240e9774a4d8dde1b6c6f23d0b0fbe49391cacd053335df405b7",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "225e11a055a6221e49fd320fa45600706fb1911d",
+        "author": "Lemonsaurus",
+        "message": "fix(achievements): put every icon on the same beige tile\nRefs #35",
+        "order": 0
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/achievements/ACH_ROCK_BOTTOM.png",
+      "source": "assets/visual/achievements/ACH_ROCK_BOTTOM.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "e738397ac7c1fa6cda9668becb65052c4418a7e6c663a63c66e3f4d0ae6f64fc",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "225e11a055a6221e49fd320fa45600706fb1911d",
+        "author": "Lemonsaurus",
+        "message": "fix(achievements): put every icon on the same beige tile\nRefs #35",
+        "order": 0
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/achievements/ACH_MELTDOWN.png",
+      "source": "assets/visual/achievements/ACH_MELTDOWN.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "1ed2d1e430199c52c21d96038e2c50cdb6a1f601edaf794bd039ba2f929758df",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "225e11a055a6221e49fd320fa45600706fb1911d",
+        "author": "Lemonsaurus",
+        "message": "fix(achievements): put every icon on the same beige tile\nRefs #35",
+        "order": 0
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/achievements/ACH_CLIMBING_THE_TREE.png",
+      "source": "assets/visual/achievements/ACH_CLIMBING_THE_TREE.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "c6b792eafece2fcba4b40414499b8046d478ebd6a8df2be93f49c5d9f9c70bf2",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
+        "author": "Lemonsaurus",
+        "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
+        "order": 1
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/achievements/ACH_ALL_HAMMERS.png",
+      "source": "assets/visual/achievements/ACH_ALL_HAMMERS.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "add29741e814a37326fbd8774a2867c69287c61dbca858ac1a8e3ffba9a0760c",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "225e11a055a6221e49fd320fa45600706fb1911d",
+        "author": "Lemonsaurus",
+        "message": "fix(achievements): put every icon on the same beige tile\nRefs #35",
+        "order": 0
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/achievements/ACH_ROYAL_FLUSH.png",
+      "source": "assets/visual/achievements/ACH_ROYAL_FLUSH.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "a6e0650b891257518546d72ec30def9d6626f1f191c6c3154a437a15141c245d",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "e9f3e6c3cc86178eac76153b0b8bf435df7fd2be",
+        "author": "Lemonsaurus",
+        "message": "feat(achievements): ship 33 Steam achievements with their icons\nRefs #35",
+        "order": 1
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/achievements/ACH_VOID_COMPLETE.png",
+      "source": "assets/visual/achievements/ACH_VOID_COMPLETE.png",
+      "width": 256,
+      "height": 256,
+      "sha256": "6ba2689f1ce19d6bac03745746a276102bd6e69bf5e91e14af6c3f5078376899",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "225e11a055a6221e49fd320fa45600706fb1911d",
+        "author": "Lemonsaurus",
+        "message": "fix(achievements): put every icon on the same beige tile\nRefs #35",
+        "order": 0
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/stars/star_light_pink.png",
+      "source": "assets/visual/skill_icons/stars/star_light_pink.png",
+      "width": 21,
+      "height": 18,
+      "sha256": "c6f27f063131244cdebd254166649fde041e59c45f600399751f78add5121801",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "4e3b10679d8f100107bf8af7e92a295a7d6fdfa3",
+        "author": "Lemonsaurus",
+        "message": "Tidy star icon variants into skill_icons/stars",
+        "order": 72
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/stars/star_light_pink_small.png",
+      "source": "assets/visual/skill_icons/stars/star_light_pink_small.png",
+      "width": 11,
+      "height": 9,
+      "sha256": "a1f15c2c3ff299a37b6df42628743dbe7391695dc065cfdd72fb4e637b11e2f3",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "4e3b10679d8f100107bf8af7e92a295a7d6fdfa3",
+        "author": "Lemonsaurus",
+        "message": "Tidy star icon variants into skill_icons/stars",
+        "order": 72
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/ui/stamina_bar.png",
+      "source": "assets/visual/ui/stamina_bar.png",
+      "width": 214,
+      "height": 102,
+      "sha256": "634b366f26669c3b13cf9b63bddf73b0338f8f8d2211f3675202f62564b0a148",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "ea27ba3519af41c2c56b7009320ab9ac36c44a34",
+        "author": "Lemonsaurus",
+        "message": "🪄 Hex: the magic hammer (replaces Featherfall) + juiced detonation\nSwap Featherfall out of the roster entirely and make Hex (Nightsilver) the\nmagic hammer everywhere — picker, skill tree, unlock + save migration. Add the\nmana-bar / charged-discharge mechanic and a heavily-tuned run-ending explosion.\n\n- Roster: Pennyroyal, Crescendo, Hex, Wildfire, Coup, Singularity (only the\n  last two locked). Featherfall files deleted; old timing minigame removed.\n- Mechanic (hex.gd): LMB taps pump mana (glitter bumps/streak/finish feed it);\n  RMB winds a charged discharge — fast to 85% then a slow crawl to the edge,\n  release deep for exponential payoff, hit 100% or overfill the bar = explode.\n- Detonation: accelerating 6-frame crack sheet + squash/stretch anticipation,\n  head bursts + handle cracks & flies; the mana bar shakes then shatters in\n  sync (frame + fill + ProgressBar) into bar pieces + a glitter cloud.\n- Heat pinned for the minigame hammers (Hex/Crescendo/Singularity) so the bar\n  never frosts and the room never dims.\n- New: magic_bar, magic_burst, bar_pieces, hex_pieces, magic_sparkle, glitter.\n\nSFX slots on hex.tscn left empty for tuning. Gold-metal work left out.",
+        "order": 84
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/ui/elements_2.png",
+      "source": "assets/visual/ui/elements_2.png",
+      "width": 41,
+      "height": 26,
+      "sha256": "5420b19b479005b001d7b147a388bd2b306d4ec790335bc8d22b8af71fafda71",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "4c7b405473c77288c951e2e85a767a82bc37ce56",
+        "author": "Lemonsaurus",
+        "message": "feat(hex): repair swords with elemental spells\nRefs #131",
+        "order": 46
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_tree/chain.png",
+      "source": "assets/visual/skill_tree/chain.png",
+      "width": 11,
+      "height": 9,
+      "sha256": "36677517b97cb8eae2cdb028988022f29d4d9602319071a5e7c353866276fa59",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "397c106606d116c5cc60690f86ab4daac2ff5adf",
+        "author": "Lemonsaurus",
+        "message": "Add chain sprite for skill tree connections",
+        "order": 75
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_tree/sparkles_dark_bg.png",
+      "source": "assets/visual/skill_tree/sparkles_dark_bg.png",
+      "width": 48,
+      "height": 13,
+      "sha256": "2401c1b55014dfe7dea9406f6288442c374c70fbbe64bcad7d79ba634b0b8ac8",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "f0715b0388889d2de693598137e694df1d7a4907",
+        "author": "Lemonsaurus",
+        "message": "✨ Add animated void-star scene for the skill-tree sky\nA decorative star that reads one of six colours x three sizes from the sparkle\nsheet. Everything is slow and subtle: rotation eases between tiny random tilts,\nglow alpha and overall opacity wander randomly (stars fade in and out like a real\nsky), and TWINKLE occasionally dips through the transition frame to swap size. An\nanimation_intensity slider scales every effect's reach and frequency at once.\nColour + variant dropdowns and per-effect checkboxes; previewable in-editor.",
+        "order": 95
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/bgs/bg_brown.png",
+      "source": "assets/visual/skill_icons/normal/small/bgs/bg_brown.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "517156202e944f24179372e84dd88774ee740a96ab228563be9a4fb960c9a5fd",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/frames/frame_wood.png",
+      "source": "assets/visual/skill_icons/normal/small/frames/frame_wood.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "4892ff4cb400fe75e5a32b972605597454909e9e0b13e4573e95eef429ae52b1",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "2e54c9714add6b5774eae26a8d4c06e6bbe93eb1",
+        "author": "Leon Sandøy",
+        "message": "Replace placeholder skill-tree frames (#28)",
+        "order": 67
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/large/bgs/bg_big_dark.png",
+      "source": "assets/visual/skill_icons/void/large/bgs/bg_big_dark.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "3fc02ba1517a5f4d8cb012c1b17cdf8c54c97ef8f8fb4290df134eecda29d764",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/large/frames/frame_big_iron.png",
+      "source": "assets/visual/skill_icons/normal/large/frames/frame_big_iron.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "9b33e566e248d31489f4d2e7ce0a1c971357375cc0243aec28c97e6b3dbf37ca",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/bgs/bg_dark.png",
+      "source": "assets/visual/skill_icons/void/small/bgs/bg_dark.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "bb8d3a5a0c72ba2df4153d0cd6fac79fd2ce8f06cc7f6a62feb0159db2b83336",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/frames/frame_iron.png",
+      "source": "assets/visual/skill_icons/normal/small/frames/frame_iron.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "5906683986d8d2b2a08a32eb1f4a6a3140d573c7302e5caa7018c88fc5ea5c9c",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/large/bgs/bg_big_blue.png",
+      "source": "assets/visual/skill_icons/normal/large/bgs/bg_big_blue.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "db188354a4992f404210229567523903ce2dc97b04760fbe0ad25a3e4875def1",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/large/frames/frame_big_cooksmithing.png",
+      "source": "assets/visual/skill_icons/normal/large/frames/frame_big_cooksmithing.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "16fee55423e3f4c6fe9cb99463805780ec53c797b7610195bee568f984b79a51",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "2e54c9714add6b5774eae26a8d4c06e6bbe93eb1",
+        "author": "Leon Sandøy",
+        "message": "Replace placeholder skill-tree frames (#28)",
+        "order": 67
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/bgs/bg_blue.png",
+      "source": "assets/visual/skill_icons/normal/small/bgs/bg_blue.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "4cda596295fb8b8dfeec7d07a11d839394c79503bda468be591f8ef371911e7c",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/frames/frame17.png",
+      "source": "assets/visual/skill_icons/normal/small/frames/frame17.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "58542a3b879f9e94bf9003e71935ebe699468c8b16a7975484617ac72852fd1e",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "d81d12245b12f46d13e30f9fcc0ded6e0e2d87b3",
+        "author": "Lemonsaurus",
+        "message": "Frame the small cooksmithing skills with frame17",
+        "order": 60
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/large/frames/frame_big_blacksmashing.png",
+      "source": "assets/visual/skill_icons/normal/large/frames/frame_big_blacksmashing.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "392b84927da845ca41b370c36b48d5f1f313df6a651d9eca0a43c11259b43419",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "2e54c9714add6b5774eae26a8d4c06e6bbe93eb1",
+        "author": "Leon Sandøy",
+        "message": "Replace placeholder skill-tree frames (#28)",
+        "order": 67
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/large/bgs/bg_big_beige.png",
+      "source": "assets/visual/skill_icons/normal/large/bgs/bg_big_beige.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "71009d7d1b93bd2a53963037eeb4f7c87ba5e1e5e4e9ee9643e7f9f14bd1e6ba",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/large/frames/frame_big_gold.png",
+      "source": "assets/visual/skill_icons/normal/large/frames/frame_big_gold.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "717f879e6401981c9124a00d49408a7db00fa32c30163d496649b06c727b48f0",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/bgs/bg_beige.png",
+      "source": "assets/visual/skill_icons/normal/small/bgs/bg_beige.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "5e5b941254f5fe2dde9781200da2f5752fa2ce7e032d44442e7d8e9cfcaa7459",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/frames/frame_gold.png",
+      "source": "assets/visual/skill_icons/normal/small/frames/frame_gold.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "706da73e3f9e6cb9209b7584fe038580c5b59202523c1722b708224d24da4ed6",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/large/bgs/bg_big_light.png",
+      "source": "assets/visual/skill_icons/normal/large/bgs/bg_big_light.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "0d3096e2f0bee07581d3b388d049a13257beb8c115865cd03db74869d0ab9396",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/bgs/bg_light.png",
+      "source": "assets/visual/skill_icons/normal/small/bgs/bg_light.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "959f15b1442b645484871c69a1941d92fb9674ca9139e15bcab7cebeb1d0d9d5",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/frames/frame_blue.png",
+      "source": "assets/visual/skill_icons/normal/small/frames/frame_blue.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "6c11402170d53eed039186e65981adbbfd51f567782304f7113056dc459fe550",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/large/bgs/bg_big_purple.png",
+      "source": "assets/visual/skill_icons/void/large/bgs/bg_big_purple.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "13d5aa7715f853f00920633e92d8981d16c510bdcd520b5ac59ae3b486927ba5",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/large/frames/frame_big_mithril.png",
+      "source": "assets/visual/skill_icons/normal/large/frames/frame_big_mithril.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "1634d63cbb78ebde788a3e280745e2c4aa3b837c589daa011f24b47173dd3b8d",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "2e54c9714add6b5774eae26a8d4c06e6bbe93eb1",
+        "author": "Leon Sandøy",
+        "message": "Replace placeholder skill-tree frames (#28)",
+        "order": 67
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/bgs/bg_purple.png",
+      "source": "assets/visual/skill_icons/void/small/bgs/bg_purple.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "60cbfa899aa3beb6a7361339cdec775364b37306ac269535f6abf4dbf9bb25e4",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/normal/small/frames/frame_green.png",
+      "source": "assets/visual/skill_icons/normal/small/frames/frame_green.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "529e2c8b6e670d1996a33a5b42aece0da6f3b4083b04efe51d1c541d749141fa",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/large/epilogue/question_marks.png",
+      "source": "assets/visual/skill_icons/void/large/epilogue/question_marks.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "f5f1c1168f89ea57a73946ac6e7dad18dec70395a389bc1ea5fb456db75b3e9a",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/large/frames/frame_big_purple.png",
+      "source": "assets/visual/skill_icons/void/large/frames/frame_big_purple.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "b362cdfb64c15c9d38de4bf178f95d896805c998295f827b577a2b8602760745",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_tree/bg_normal.png",
+      "source": "assets/visual/skill_tree/bg_normal.png",
+      "width": 1200,
+      "height": 196,
+      "sha256": "e2f215f278174dcaf7f9f1eb1087120c3100a86929a1fba19b626abc0400a189",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "72a44756f4e52b46b0fc0f3884b1b4ea493df352",
+        "author": "Lemonsaurus",
+        "message": "🎨 Redraw skill-tree background, thin the void-star field\nNew bg_normal art and trim the scattered void stars from 73 down to 22 for a\ncalmer sky.",
+        "order": 94
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/frames/frame_void_4.png",
+      "source": "assets/visual/skill_icons/void/small/frames/frame_void_4.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "603ba620bcc8b7bc29fa499fa283a1831be77804760ae17af96338448a2e04ce",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/frames/frame_void_1.png",
+      "source": "assets/visual/skill_icons/void/small/frames/frame_void_1.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "58085d83ec952bb8d596b40231b796427d1aa903b0cf3a29c3234c09823ac68b",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/frames/frame_void_2.png",
+      "source": "assets/visual/skill_icons/void/small/frames/frame_void_2.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "ca08c57f45281dba73c3db0fab463921866b0459e477bbae3eca238e56a845da",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/frames/frame_void_5.png",
+      "source": "assets/visual/skill_icons/void/small/frames/frame_void_5.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "c891314b3f017a4beb53231fc8409fe5b389ce7aff47e02aa7a16eb0cedb8513",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/skill_icons/void/small/frames/frame_purple_scifi.png",
+      "source": "assets/visual/skill_icons/void/small/frames/frame_purple_scifi.png",
+      "width": 48,
+      "height": 48,
+      "sha256": "baaca0071357afc9535f9b9448975064e0c3c563782d352fd2a229880d94c0da",
+      "provenance": "asset-pack",
+      "commit": {
+        "revision": "254f880e3485029a219cbc66ce67c192d15d61ad",
+        "author": "Lemonsaurus",
+        "message": "♻️ Separate skill icons into normal and void folders\nSplit skill_icons/ from small/large into normal/{small,large} and\nvoid/{small,large}. Void folders: bargain, darkness_grows, end,\nepilogue, game_changer, wisdom, apprentice, hero_blades. Also moved\nindividual void/purple/kingsbane/nightsilver files from mixed folders.\n\nAdded icon_theme export to upgrade_node.gd so the inspector dropdown\nshows only the relevant icon set. Updated scene template paths.",
+        "order": 103
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
+      "src": "/wiki/hammerbound/assets/game/branding/hammerbound_icon/32.png",
+      "source": "assets/visual/branding/hammerbound_icon/32.png",
+      "width": 32,
+      "height": 32,
+      "sha256": "2c5e7721eef640c66ccbe627df8c02ada8afd77c615b810fa7463718eddf79bc",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "2f6518c8116df5d38fff177fc911f60f7f505b8e",
+        "author": "Lemonsaurus",
+        "message": "Brand exported game binaries\nEntire-Checkpoint: 01KYYHN1QZ5WGW97B1DW35P1F9",
+        "order": 49
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    }
+  ],
+  "excluded": [
+    {
+      "source": "assets/visual/forge/food/goblet.png",
+      "commit": {
+        "revision": "0264e4c0495cf2cedd0a3f63fd7f01659e2ae43c",
+        "author": "Lemonsaurus",
+        "message": "chore(cooking): redraw the wine goblet and jug placeholders as drawn neon art\nRefs #14",
+        "order": 15
+      },
+      "reason": "Placeholder art: chore(cooking): redraw the wine goblet and jug placeholders as drawn neon art"
+    },
+    {
+      "source": "assets/visual/forge/food/popcorn.png",
+      "commit": {
+        "revision": "27a79176ef6d8db0fbebaa7804d2f857489030cb",
+        "author": "Lemonsaurus",
+        "message": "chore(cooking): redraw the popcorn kernel placeholders as drawn neon art\nRefs #14",
+        "order": 16
+      },
+      "reason": "Placeholder art: chore(cooking): redraw the popcorn kernel placeholders as drawn neon art"
+    },
+    {
+      "source": "assets/visual/forge/food/roast.png",
+      "commit": {
+        "revision": "dcbecadda3659d4bbfcdc03773c95799d92accb6",
+        "author": "Lemonsaurus",
+        "message": "chore(cooking): redraw the roast placeholder as a tied joint with a bone\nRefs #14",
+        "order": 18
+      },
+      "reason": "Placeholder art: chore(cooking): redraw the roast placeholder as a tied joint with a bone"
+    },
+    {
+      "source": "assets/visual/smashables/bee.png",
+      "commit": {
+        "revision": "a9c3885ceffe89933df262f49c3f662b6f9bffa6",
+        "author": "Lemonsaurus",
+        "message": "feat(forge): let bees loose from a smashed beehive, drop the faberge egg and redo nine placeholders\nBust, hive, lute, teapot, melon, duck, vase, hourglass and pig regenerated to Lemon's notes. smashable_sheet.py keys the background from the border so eyeballs survive, trims neighbouring grid rows, forces black and white into the palette, and takes a fill factor.\n\nRefs #15",
+        "order": 36
+      },
+      "reason": "Placeholder art: feat(forge): let bees loose from a smashed beehive, drop the faberge egg and redo nine placeholders"
+    },
+    {
+      "source": "assets/visual/smashables/hourglass.png",
+      "commit": {
+        "revision": "8160f1973ff65e6c943d942e5569ba3358f497d2",
+        "author": "Lemonsaurus",
+        "message": "feat(forge): leave the duck and melon wrecked on the anvil, randomise chunk grids, carry the crack into the agitated frame\nRefs #15",
+        "order": 31
+      },
+      "reason": "feat(forge): let bees loose from a smashed beehive, drop the faberge egg and redo nine placeholders\nBust, hive, lute, teapot, melon, duck, vase, hourglass and pig regenerated to Lemon's notes. smashable_sheet.py keys the background from the border so eyeballs survive, trims neighbouring grid rows, forces black and white into the palette, and takes a fill factor.\n\nRefs #15"
+    },
+    {
+      "source": "assets/visual/smashables/snow_globe.png",
+      "commit": {
+        "revision": "8160f1973ff65e6c943d942e5569ba3358f497d2",
+        "author": "Lemonsaurus",
+        "message": "feat(forge): leave the duck and melon wrecked on the anvil, randomise chunk grids, carry the crack into the agitated frame\nRefs #15",
+        "order": 31
+      },
+      "reason": "feat(forge): let bees loose from a smashed beehive, drop the faberge egg and redo nine placeholders\nBust, hive, lute, teapot, melon, duck, vase, hourglass and pig regenerated to Lemon's notes. smashable_sheet.py keys the background from the border so eyeballs survive, trims neighbouring grid rows, forces black and white into the palette, and takes a fill factor.\n\nRefs #15"
+    },
+    {
+      "source": "assets/visual/smashables/jewelry_box.png",
+      "commit": {
+        "revision": "8160f1973ff65e6c943d942e5569ba3358f497d2",
+        "author": "Lemonsaurus",
+        "message": "feat(forge): leave the duck and melon wrecked on the anvil, randomise chunk grids, carry the crack into the agitated frame\nRefs #15",
+        "order": 31
+      },
+      "reason": "feat(forge): let bees loose from a smashed beehive, drop the faberge egg and redo nine placeholders\nBust, hive, lute, teapot, melon, duck, vase, hourglass and pig regenerated to Lemon's notes. smashable_sheet.py keys the background from the border so eyeballs survive, trims neighbouring grid rows, forces black and white into the palette, and takes a fill factor.\n\nRefs #15"
+    },
+    {
+      "source": "assets/visual/smashables/lute.png",
+      "commit": {
+        "revision": "8160f1973ff65e6c943d942e5569ba3358f497d2",
+        "author": "Lemonsaurus",
+        "message": "feat(forge): leave the duck and melon wrecked on the anvil, randomise chunk grids, carry the crack into the agitated frame\nRefs #15",
+        "order": 31
+      },
+      "reason": "feat(forge): let bees loose from a smashed beehive, drop the faberge egg and redo nine placeholders\nBust, hive, lute, teapot, melon, duck, vase, hourglass and pig regenerated to Lemon's notes. smashable_sheet.py keys the background from the border so eyeballs survive, trims neighbouring grid rows, forces black and white into the palette, and takes a fill factor.\n\nRefs #15"
+    },
+    {
+      "source": "assets/visual/smashables/beehive.png",
+      "commit": {
+        "revision": "8160f1973ff65e6c943d942e5569ba3358f497d2",
+        "author": "Lemonsaurus",
+        "message": "feat(forge): leave the duck and melon wrecked on the anvil, randomise chunk grids, carry the crack into the agitated frame\nRefs #15",
+        "order": 31
+      },
+      "reason": "feat(forge): let bees loose from a smashed beehive, drop the faberge egg and redo nine placeholders\nBust, hive, lute, teapot, melon, duck, vase, hourglass and pig regenerated to Lemon's notes. smashable_sheet.py keys the background from the border so eyeballs survive, trims neighbouring grid rows, forces black and white into the palette, and takes a fill factor.\n\nRefs #15"
+    },
+    {
+      "source": "assets/visual/smashables/marble_bust.png",
+      "commit": {
+        "revision": "8160f1973ff65e6c943d942e5569ba3358f497d2",
+        "author": "Lemonsaurus",
+        "message": "feat(forge): leave the duck and melon wrecked on the anvil, randomise chunk grids, carry the crack into the agitated frame\nRefs #15",
+        "order": 31
+      },
+      "reason": "feat(forge): let bees loose from a smashed beehive, drop the faberge egg and redo nine placeholders\nBust, hive, lute, teapot, melon, duck, vase, hourglass and pig regenerated to Lemon's notes. smashable_sheet.py keys the background from the border so eyeballs survive, trims neighbouring grid rows, forces black and white into the palette, and takes a fill factor.\n\nRefs #15"
+    },
+    {
+      "source": "assets/visual/smashables/church_bell.png",
+      "commit": {
+        "revision": "8160f1973ff65e6c943d942e5569ba3358f497d2",
+        "author": "Lemonsaurus",
+        "message": "feat(forge): leave the duck and melon wrecked on the anvil, randomise chunk grids, carry the crack into the agitated frame\nRefs #15",
+        "order": 31
+      },
+      "reason": "feat(forge): let bees loose from a smashed beehive, drop the faberge egg and redo nine placeholders\nBust, hive, lute, teapot, melon, duck, vase, hourglass and pig regenerated to Lemon's notes. smashable_sheet.py keys the background from the border so eyeballs survive, trims neighbouring grid rows, forces black and white into the palette, and takes a fill factor.\n\nRefs #15"
+    },
+    {
+      "source": "assets/visual/smashables/safe.png",
+      "commit": {
+        "revision": "8160f1973ff65e6c943d942e5569ba3358f497d2",
+        "author": "Lemonsaurus",
+        "message": "feat(forge): leave the duck and melon wrecked on the anvil, randomise chunk grids, carry the crack into the agitated frame\nRefs #15",
+        "order": 31
+      },
+      "reason": "feat(forge): add snow globe, teapot, watermelon, rubber duck, beehive, marble bust, church bell and faberge egg\nObjects can declare hits instead of hp (each hit counts one) and a hit_sfx. The bell rings chime.ogg and the duck squeaks marble_pop.ogg until real bell and squeak renders exist. smashable_sheet.py keys transparent sources, scales from the intact frame and takes one row of a grid.\n\nRefs #15"
+    }
+  ]
+}
