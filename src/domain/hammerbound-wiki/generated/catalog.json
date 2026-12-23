@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "sourceRevision": "ac6e0a0e26e6328416c000d09b19153916d38d75",
+  "sourceRevision": "0f5a3ff331a283ee8ae3b86dd8ac7eb4aef44969",
   "trees": {
     "skills": {
       "width": 1316,
@@ -21633,14 +21633,26 @@
       },
       "paragraphs": [
         "The bump glows with a cursed light. Hit it and your hammer shatters on the spot, and the run is over.",
-        "Strike the blade beside it instead. One good hit on the blade breaks the sword apart, and that finishes the order."
+        "So strike the blade around it instead."
       ],
-      "capture": "metal-kingsbane",
       "sections": [
+        {
+          "title": "Breaking the blade",
+          "capture": "metal-kingsbane-a",
+          "text": "Strike the blade beside the bump. One good hit breaks the sword apart and finishes the order."
+        },
         {
           "title": "Touching the bump",
           "capture": "metal-kingsbane-shatter",
           "text": "One hit on the cursed bump and the hammer flies apart."
+        },
+        {
+          "title": "Three curses",
+          "captures": [
+            "metal-kingsbane-b",
+            "metal-kingsbane-c"
+          ],
+          "text": "Every Kingsbane sword rolls one of three curses: a violet crackle, a green-black witchfire or a torn pink-white rim. They all glow, smoke and bleed into the blade, and they're all just as deadly."
         }
       ]
     },
@@ -26288,7 +26300,7 @@
     "assets/visual/skill_icons/void/small/game_changer/anvil_creepy.png": "e4846121e5182742a8308355285f4b6b58b9e0fb7e73dbdc790ac51e0ae74055",
     "assets/visual/skill_icons/void/large/apprentice/anvil_big_green.png": "765509b066e94225ca649601b774b2df2cb66ad96fa53a31e68d28a707e33a7d",
     "assets/visual/skill_icons/void/large/apprentice/anvils.png": "2d3d378f8507bc01e3634b2da7b9e844d1038f132d7802f61728e73dbbd90842",
-    "docs/hammers.md": "036bffc3ca256957f7e54dd9224bca9a8caeae654b5aebf8f691683d24648d73",
+    "docs/hammers.md": "20c12e12c7e84a265fa72a57ad21702ed4d6a29ea461df9fc9edb05a701907d3",
     "mechanics/forge/hammers/hammer.gd": "d6b8185f4a88bbd749e68a1b18b94738af902f2e98e80717281cf32225498de8",
     "mechanics/forge/hammers/pennyroyal/pennyroyal.gd": "40e760de3592ab474fb3a88f0a4324ed9c263770d3d531ce457c1fd566eaf3b6",
     "mechanics/forge/hammers/wildfire/wildfire.gd": "82c4049e4f2d11b0b5c8b19252d72f6c10d2a462229a053267b195a96c1d4d90",
@@ -26299,7 +26311,7 @@
     "mechanics/forge/sword/sword.gd": "22dd898bab29840a08fc31d4e20af3cc03e94d08f40d764f51a1658f6144545d",
     "utils/global/game_state_manager.gd": "9b3a18a99d78f60c914331b82daf10d4278361bf30cc845b5179a389f0b23078",
     "docs/metals.md": "e885994426b7bed2e4f81a21d3a4f71b84e1d706b3e31b350ec136e53b81efb0",
-    "levels/forge.gd": "6d4cf5ec9d2076bda386ae980b1e3074acc078db81301a4161505ddb6f4167a4",
+    "levels/forge.gd": "b572392cfc3ba2c4a28075f84feccec686161c653e1b60aeba14ba35b6612d83",
     "mechanics/forge/sword/steel_sword.tscn": "c3af810ee4cbc3fa6291ccc3c4ce291b7b08dd9fa3d5f63cdbe5522d525e2e55",
     "mechanics/forge/sword/steel_sword.gd": "c921d0d93938ba749df92bef9cf8d31e853c7fba7dd38e1a3667948a1ba57f67",
     "mechanics/forge/sword/gold_sword.tscn": "51df8647c99524c5b22fb07b5bea21a5108f1d80e1dbe28de30f718a6712df48",

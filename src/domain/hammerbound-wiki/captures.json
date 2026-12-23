@@ -1,4 +1,104 @@
 {
+  "metal-kingsbane-a": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/metal-kingsbane-a.png",
+      "width": 520,
+      "height": 360
+    },
+    "animation": {
+      "src": "/wiki/hammerbound/captures/metal-kingsbane-a.webp",
+      "width": 520,
+      "height": 360
+    },
+    "caption": "Avoid Kingsbane’s cursed bump and strike the surrounding blade to break and complete the sword. Curse look A.",
+    "callouts": [
+      {
+        "x": 170,
+        "y": 196,
+        "label": "cursed bump"
+      },
+      {
+        "x": 292,
+        "y": 208,
+        "label": "safe blade target"
+      }
+    ]
+  },
+  "metal-kingsbane-b": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/metal-kingsbane-b.png",
+      "width": 520,
+      "height": 360
+    },
+    "animation": {
+      "src": "/wiki/hammerbound/captures/metal-kingsbane-b.webp",
+      "width": 520,
+      "height": 360
+    },
+    "caption": "Avoid Kingsbane’s cursed bump and strike the surrounding blade to break and complete the sword. Curse look B.",
+    "callouts": [
+      {
+        "x": 170,
+        "y": 196,
+        "label": "cursed bump"
+      },
+      {
+        "x": 228,
+        "y": 208,
+        "label": "safe blade target"
+      }
+    ]
+  },
+  "metal-kingsbane-c": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/metal-kingsbane-c.png",
+      "width": 520,
+      "height": 360
+    },
+    "animation": {
+      "src": "/wiki/hammerbound/captures/metal-kingsbane-c.webp",
+      "width": 520,
+      "height": 360
+    },
+    "caption": "Avoid Kingsbane’s cursed bump and strike the surrounding blade to break and complete the sword. Curse look C.",
+    "callouts": [
+      {
+        "x": 170,
+        "y": 196,
+        "label": "cursed bump"
+      },
+      {
+        "x": 228,
+        "y": 208,
+        "label": "safe blade target"
+      }
+    ]
+  },
+  "metal-mithril-problem": {
+    "still": {
+      "src": "/wiki/hammerbound/captures/metal-mithril-problem.png",
+      "width": 570,
+      "height": 285
+    },
+    "animation": {
+      "src": "/wiki/hammerbound/captures/metal-mithril-problem.webp",
+      "width": 570,
+      "height": 285
+    },
+    "caption": "Repeated strikes on the same Mithril bump lower it but raise its partner; the sword stays unfinished.",
+    "callouts": [
+      {
+        "x": 150,
+        "y": 164,
+        "label": "same bump hit repeatedly"
+      },
+      {
+        "x": 255,
+        "y": 144,
+        "label": "partner rises again"
+      }
+    ]
+  },
   "metal-copper": {
     "still": {
       "src": "/wiki/hammerbound/captures/metal-copper.png",
@@ -285,17 +385,17 @@
       "width": 780,
       "height": 540
     },
-    "caption": "A charged Coup de Grâce strike repairs a Copper sword in one blow.",
+    "caption": "A charged Coup de Grâce strike repairs a Copper sword in one blow; its pink stamina bar drains.",
     "callouts": [
       {
-        "x": 333,
+        "x": 387,
         "y": 294,
-        "label": "heavy strike"
+        "label": "strike"
       },
       {
-        "x": 297,
+        "x": 300,
         "y": 513,
-        "label": "stamina"
+        "label": "pink stamina"
       }
     ]
   },
@@ -313,13 +413,13 @@
     "caption": "A failed Coup de Grâce strike shatters the hammer and sword and ends the run.",
     "callouts": [
       {
-        "x": 507,
-        "y": 273,
+        "x": 516,
+        "y": 240,
         "label": "hammer fragments"
       },
       {
-        "x": 426,
-        "y": 357,
+        "x": 504,
+        "y": 348,
         "label": "broken sword"
       }
     ]
@@ -360,17 +460,17 @@
       "width": 520,
       "height": 360
     },
-    "caption": "Hold to fill Singularity’s charge meter and release inside the purple window.",
+    "caption": "Hold to fill Singularity’s charge meter and release inside the cyan superhit band.",
     "callouts": [
       {
-        "x": 200,
-        "y": 342,
-        "label": "purple release window"
+        "x": 258,
+        "y": 196,
+        "label": "strike"
       },
       {
-        "x": 234,
-        "y": 102,
-        "label": "charged hammer"
+        "x": 246,
+        "y": 342,
+        "label": "cyan superhit band"
       }
     ]
   },
@@ -385,17 +485,17 @@
       "width": 520,
       "height": 360
     },
-    "caption": "A release inside Singularity’s purple window delivers a sword-finishing superhit.",
+    "caption": "A release inside Singularity’s cyan band delivers a sword-finishing superhit.",
     "callouts": [
       {
-        "x": 222,
+        "x": 258,
         "y": 196,
         "label": "superhit"
       },
       {
-        "x": 200,
+        "x": 246,
         "y": 342,
-        "label": "charge meter"
+        "label": "cyan superhit band"
       }
     ]
   },
@@ -499,31 +599,6 @@
       }
     ]
   },
-  "metal-kingsbane": {
-    "still": {
-      "src": "/wiki/hammerbound/captures/metal-kingsbane.png",
-      "width": 520,
-      "height": 360
-    },
-    "animation": {
-      "src": "/wiki/hammerbound/captures/metal-kingsbane.webp",
-      "width": 520,
-      "height": 360
-    },
-    "caption": "Avoid Kingsbane’s cursed bump and strike the surrounding blade to break and complete the sword.",
-    "callouts": [
-      {
-        "x": 264,
-        "y": 196,
-        "label": "cursed bump"
-      },
-      {
-        "x": 344,
-        "y": 206,
-        "label": "safe blade target"
-      }
-    ]
-  },
   "metal-kingsbane-shatter": {
     "still": {
       "src": "/wiki/hammerbound/captures/metal-kingsbane-shatter.png",
@@ -535,16 +610,16 @@
       "width": 520,
       "height": 360
     },
-    "caption": "Touching Kingsbane’s cursed bump shatters the hammer and ends the run.",
+    "caption": "Touching Kingsbane’s cursed bump shatters the hammer and ends the run. Curse look C.",
     "callouts": [
       {
-        "x": 264,
-        "y": 198,
+        "x": 170,
+        "y": 196,
         "label": "cursed contact"
       },
       {
-        "x": 262,
-        "y": 176,
+        "x": 170,
+        "y": 168,
         "label": "hammer fragments"
       }
     ]

@@ -189,7 +189,7 @@
 .classic-hook { font-size: 16px; line-height: 1.5; font-weight: 700; }
 .classic-capture { display: flow-root; margin: 4px 0 18px; }
 .classic-mechanic { display: flow-root; }
-.classic-capture-side { float: right; width: min(46%, 400px); margin: 2px 0 14px 22px; }
+.classic-capture-side { float: right; clear: right; width: min(46%, 400px); margin: 2px 0 14px 22px; }
 .classic-capture-side .classic-capture-frame { max-width: 100%; }
 @media (max-width: 760px) { .classic-capture-side { float: none; width: auto; margin: 4px 0 16px; } }
 .classic-capture-frame { position: relative; display: flow-root; width: fit-content; max-width: min(100%, 560px); border: 1px solid var(--line); background: var(--hb-p10); }
