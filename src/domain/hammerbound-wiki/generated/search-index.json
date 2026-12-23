@@ -685,7 +685,7 @@
     "summary": "Spellcasting: collect fire or magic, then cast a spell that fixes the whole sword at once.",
     "section": "Hammers",
     "href": "/wiki/hammerbound/hammers/hex",
-    "keywords": "hex hex hammers spellcasting: collect fire or magic, then cast a spell that fixes the whole sword at once.    fire spell collect 3 fire and hold right click. the sword glows and every bump settles flat. magic spell collect 3 magic and hold right click. lightning strikes every bump and they straighten at once. frost shatters collect 2 frost and the sword freezes solid and shatters. you lose that sword, and the run goes on. too much of a good thing 5 fire melts the hammer, the sword and the anvil. 5 magic blows the hammer apart. either way, the run ends. "
+    "keywords": "hex hex hammers spellcasting: collect fire or magic, then cast a spell that fixes the whole sword at once.    the element bar a cursor sweeps back and forth over a bar split into elements. tap the bump while the cursor is over fire or magic to collect it. collect the same element again and your stack grows. a different element wipes it. with enough of one kind, hold right click to cast. fire spell collect [[element:fire]]×3 and hold right click. the sword glows and every bump settles flat. magic spell collect [[element:magic]]×3 and hold right click. lightning strikes every bump and they straighten at once. frost shatters collect [[element:frost]]×2 and the sword freezes solid and shatters. you lose that sword, and the run goes on. too much of a good thing [[element:fire]]×5 melts the hammer, the sword and the anvil. [[element:magic]]×5 blows the hammer apart. either way, the run ends. "
   },
   {
     "id": "hammers/coup-de-grace",
@@ -733,7 +733,7 @@
     "summary": "Two bumps on a seesaw.",
     "section": "Metals",
     "href": "/wiki/hammerbound/metals/mithril",
-    "keywords": "mithril mithril metals two bumps on a seesaw. toughness 100 worth 1500  hit one bump and it sinks while the other rises, so keep switching sides. once the other bump is low enough, the finishing hit clears both.  "
+    "keywords": "mithril mithril metals two bumps on a seesaw. toughness 100 worth 1500   hammering one side hit one bump and it sinks, but the other one rises. keep hitting the same side and the other bump just keeps coming back up. switch sides go back and forth between the two bumps. once the other bump is low enough, the finishing hit clears both. "
   },
   {
     "id": "metals/kingsbane",

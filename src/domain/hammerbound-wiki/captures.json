@@ -249,31 +249,6 @@
       }
     ]
   },
-  "hammer-hex-overload-fire": {
-    "still": {
-      "src": "/wiki/hammerbound/captures/hammer-hex-overload-fire.png",
-      "width": 520,
-      "height": 360
-    },
-    "animation": {
-      "src": "/wiki/hammerbound/captures/hammer-hex-overload-fire.webp",
-      "width": 520,
-      "height": 360
-    },
-    "caption": "A fifth fire charge overloads Hex and melts the forge equipment.",
-    "callouts": [
-      {
-        "x": 222,
-        "y": 226,
-        "label": "melting equipment"
-      },
-      {
-        "x": 420,
-        "y": 28,
-        "label": "five fire charges"
-      }
-    ]
-  },
   "hammer-hex-overload-magic": {
     "still": {
       "src": "/wiki/hammerbound/captures/hammer-hex-overload-magic.png",

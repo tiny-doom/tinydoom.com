@@ -2,14 +2,18 @@ import Image from "next/image";
 import type { WikiPage } from "../../catalog.types";
 import { getCapture } from "../../lib/captures";
 import { getWikiPageById } from "../../lib/catalog";
-import { FittedSprite, SpriteAnimation, sheetAnimation } from "./catalog-item";
+import { FittedSprite, SpriteAnimation, WikiSprite, sheetAnimation } from "./catalog-item";
 
-const ELEMENTS = { frost: 0, fire: 1, magic: 3 };
-const ELEMENT_SIZE = { width: 14, height: 13 };
 const SHEET_BUTTONS = ["Left", "Left", "Right", "Left"];
 
-function WikiText({ text }: { text: string }) {
+function WikiText({ text, page }: { text: string; page?: WikiPage }) {
 	return text.split(/(\[\[[^\]]+\]\])/).map((part, index) => {
+		const element = part.match(/^\[\[element:(\w+)\]\]$/);
+		if (element) {
+			const asset = page?.elements?.[element[1]];
+			if (!asset) throw new Error(`Wiki copy uses a missing element glyph: ${element[1]}`);
+			return <span className="classic-glyph" key={index} role="img" aria-label={element[1]}><WikiSprite asset={asset} scale={1} /></span>;
+		}
 		const link = part.match(/^\[\[([^|\]]+)\|([^\]]+)\]\]$/);
 		if (!link) return part;
 		const target = getWikiPageById(link[1]);
@@ -23,10 +27,6 @@ export function CaptureFigure({ id, side = false }: { id: string; side?: boolean
 	if (!capture) return null;
 	const media = capture.animation ?? capture.still;
 	return <figure className={`classic-capture${side ? " classic-capture-side" : ""}`}><span className="classic-capture-frame"><img src={media.src} width={media.width} height={media.height} alt={capture.caption} />{media === capture.still && capture.callouts.map((callout) => <span className="classic-callout" key={callout.label} style={{ left: `${(callout.x / media.width) * 100}%`, top: `${(callout.y / media.height) * 100}%` }}>{callout.label}</span>)}</span><figcaption>{capture.caption}</figcaption></figure>;
-}
-
-function ElementStack({ element, count }: { element: keyof typeof ELEMENTS; count: number }) {
-	return <span className="classic-element-stack" aria-label={`${count} ${element}`}>{Array.from({ length: count }, (_, index) => <i key={index} style={{ backgroundPosition: `${-ELEMENTS[element] * ELEMENT_SIZE.width * 3}px 0` }} />)}</span>;
 }
 
 function CrescendoSheet() {
@@ -62,6 +62,6 @@ export function MechanicBody({ page }: { page: WikiPage }) {
 export function MechanicSections({ page }: { page: WikiPage }) {
 	return page.sections?.map((section, index) => {
 		const bar = section.hud ? hudBar(page) : section.bar;
-		return <section className="classic-section classic-mechanic" id={`mechanic-${index + 1}`} key={section.title}><h2>{section.title}</h2>{[section.capture, ...(section.captures ?? [])].filter((id): id is string => Boolean(id)).map((id) => <CaptureFigure id={id} side key={id} />)}{bar && <Bar bar={bar} />}{section.stacks && <p className="classic-element-row">{section.stacks.map((stack) => <ElementStack element={stack.element} count={stack.count} key={stack.element} />)}</p>}<p><WikiText text={section.text} /></p></section>;
+		return <section className="classic-section classic-mechanic" id={`mechanic-${index + 1}`} key={section.title}><h2>{section.title}</h2>{[section.capture, ...(section.captures ?? [])].filter((id): id is string => Boolean(id)).map((id) => <CaptureFigure id={id} side key={id} />)}{bar && <Bar bar={bar} />}<p><WikiText text={section.text} page={page} /></p></section>;
 	});
 }

@@ -42,7 +42,7 @@ const METALS = {
 	copper: { hook: "The plain one: a single bump that stays put.", paragraphs: ["Hit the bump the way your hammer likes until it's flat."] },
 	steel: { hook: "The bump wears armor.", paragraphs: ["A plate of armor sits over the bump. Each hit knocks off one piece, however hard you swing, and it takes {armor} hits to clear it.", "Once the armor is gone the bump is bare, and you fix it like any other."] },
 	gold: { hook: "Springy: right when you finish, the bump can pop back up.", paragraphs: ["Fix the bump as usual. On the finishing hit it may sit flat for a moment, then spring right back up to full.", "Fix it again. Every time it springs back, the next spring gets less likely."] },
-	mithril: { hook: "Two bumps on a seesaw.", paragraphs: ["Hit one bump and it sinks while the other rises, so keep switching sides.", "Once the other bump is low enough, the finishing hit clears both."] },
+	mithril: { hook: "Two bumps on a seesaw.", inlineCapture: false, sections: [{ title: "Hammering one side", capture: "metal-mithril-problem", text: "Hit one bump and it sinks, but the other one rises. Keep hitting the same side and the other bump just keeps coming back up." }, { title: "Switch sides", capture: "metal-mithril", text: "Go back and forth between the two bumps. Once the other bump is low enough, the finishing hit clears both." }] },
 	kingsbane: { hook: "The Evil Bump. Touch it and your hammer shatters.", paragraphs: ["The bump glows with a cursed light. Hit it and your hammer shatters on the spot, and the run is over.", "Strike the blade beside it instead. One good hit on the blade breaks the sword apart, and that finishes the order."], sections: [{ title: "Touching the bump", capture: "metal-kingsbane-shatter", text: "One hit on the cursed bump and the hammer flies apart." }] },
 	nightsilver: { hook: "The Living Bump: it ducks under the blade and pops up somewhere else.", paragraphs: ["A little health bar shows how much the bump has left. When it's idle, it breathes gently up and down.", "Now and then it ducks under the blade and pops back up at a new spot with the same health. Follow it and keep hitting until the bar is empty."] },
 	voidstone: { hook: "Bumpocalypse: five to ten little bumps, one after another. The most valuable metal there is.", paragraphs: ["One or two small bumps show up at a time, in random spots, and one hit flattens each one.", "Another pops up somewhere else until they're all gone."] },
@@ -166,7 +166,7 @@ export async function addPlayerGuides(pages, source) {
 			page.summary = entry.hook;
 			page.paragraphs = entry.paragraphs ?? [];
 			if (entry.visual) page.visual = entry.visual;
-			if (page.section !== "smashing" && (page.section !== "cooksmithing" || page.icon)) page.capture = `${{ hammers: "hammer", metals: "metal", cooksmithing: "dish" }[page.section]}-${page.slug}`;
+			if (entry.inlineCapture !== false && page.section !== "smashing" && (page.section !== "cooksmithing" || page.icon)) page.capture = `${{ hammers: "hammer", metals: "metal", cooksmithing: "dish" }[page.section]}-${page.slug}`;
 			if (entry.sections) page.sections = entry.sections;
 			if (!page.sources.some((source) => source.file === files[page.section])) page.sources.push({ file: files[page.section] });
 		} else if (SYSTEMS[page.id]) {

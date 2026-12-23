@@ -2416,6 +2416,21 @@
       "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
     },
     {
+      "src": "/wiki/hammerbound/assets/game/ui/elements_2.png",
+      "source": "assets/visual/ui/elements_2.png",
+      "width": 41,
+      "height": 26,
+      "sha256": "5420b19b479005b001d7b147a388bd2b306d4ec790335bc8d22b8af71fafda71",
+      "provenance": "game-original",
+      "commit": {
+        "revision": "4c7b405473c77288c951e2e85a767a82bc37ce56",
+        "author": "Lemonsaurus",
+        "message": "feat(hex): repair swords with elemental spells\nRefs #131",
+        "order": 46
+      },
+      "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork."
+    },
+    {
       "src": "/wiki/hammerbound/assets/game/skill_tree/chain.png",
       "source": "assets/visual/skill_tree/chain.png",
       "width": 11,

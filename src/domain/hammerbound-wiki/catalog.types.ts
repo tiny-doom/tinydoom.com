@@ -47,7 +47,6 @@ export interface WikiMechanicSection {
 	text: string;
 	capture?: string;
 	captures?: string[];
-	stacks?: { element: "frost" | "fire" | "magic"; count: number }[];
 	bar?: { src: string; width: number; height: number };
 	hud?: boolean;
 }
@@ -83,6 +82,7 @@ export interface WikiPage extends WikiTooltip {
 	sources: WikiSource[];
 	guide?: { title: string; paragraphs: string[]; sources: WikiSource[] }[];
 	paragraphs?: string[];
+	elements?: Record<string, WikiAsset>;
 	visual?: string;
 	capture?: string;
 	sections?: WikiMechanicSection[];

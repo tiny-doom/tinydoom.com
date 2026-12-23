@@ -140,11 +140,18 @@ export async function addHammerPages(pages, source, images, art) {
 				const frost = Number(text.match(/element == Element.FROST and stored_count == (\d+)/)[1]);
 				const overload = Number(text.match(/if stored_count == (\d+)/)[1]);
 				const hexBar = await hexBars(source, art);
+				const barScene = await source("ui/hex/element_bar.tscn");
+				const sheet = await art.copy("assets/visual/ui/elements_2.png");
+				page.elements = Object.fromEntries(["frost", "fire", "magic"].map((element) => {
+					const [x, y, width, height] = barScene.match(new RegExp(`id="AtlasTexture_${element}_icon"\\]\\natlas = [^\\n]+\\nregion = Rect2\\(([^)]+)\\)`))[1].split(",").map(Number);
+					return [element, { ...sheet, frame: { x, y, width, height } }];
+				}));
 				page.sections = [
-					{ title: "Fire spell", bar: hexBar.fire, stacks: [{ element: "fire", count: charges }], capture: "hammer-hex-fire", text: `Collect ${charges} fire and hold right click. The sword glows and every bump settles flat.` },
-					{ title: "Magic spell", bar: hexBar.magic, stacks: [{ element: "magic", count: charges }], capture: "hammer-hex-magic", text: `Collect ${charges} magic and hold right click. Lightning strikes every bump and they straighten at once.` },
-					{ title: "Frost shatters", bar: hexBar.frost, stacks: [{ element: "frost", count: frost }], capture: "hammer-hex-frost", text: `Collect ${frost} frost and the sword freezes solid and shatters. You lose that sword, and the run goes on.` },
-					{ title: "Too much of a good thing", stacks: [{ element: "fire", count: overload }, { element: "magic", count: overload }], captures: ["hammer-hex-overload-fire", "hammer-hex-overload-magic"], text: `${overload} fire melts the hammer, the sword and the anvil. ${overload} magic blows the hammer apart. Either way, the run ends.` },
+					...(page.sections ?? []),
+					{ title: "Fire spell", bar: hexBar.fire, capture: "hammer-hex-fire", text: `Collect [[element:fire]]×${charges} and hold right click. The sword glows and every bump settles flat.` },
+					{ title: "Magic spell", bar: hexBar.magic, capture: "hammer-hex-magic", text: `Collect [[element:magic]]×${charges} and hold right click. Lightning strikes every bump and they straighten at once.` },
+					{ title: "Frost shatters", bar: hexBar.frost, capture: "hammer-hex-frost", text: `Collect [[element:frost]]×${frost} and the sword freezes solid and shatters. You lose that sword, and the run goes on.` },
+					{ title: "Too much of a good thing", capture: "hammer-hex-overload-magic", text: `[[element:fire]]×${overload} melts the hammer, the sword and the anvil. [[element:magic]]×${overload} blows the hammer apart. Either way, the run ends.` },
 				];
 				stats = [note("A spell needs", `${charges} fire or ${charges} magic`, file, "cast"), friendly("Casting takes", "Cast time", `${fromFact("Cast time").value} seconds`), note("Shatters at", `${frost} frost`, file, "stored_count"), note("Blows up at", `${overload} fire or ${overload} magic`, file, "stored_count")];
 				break;

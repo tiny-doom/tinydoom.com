@@ -20347,20 +20347,19 @@
       "capture": "hammer-hex",
       "sections": [
         {
+          "title": "The element bar",
+          "hud": true,
+          "text": "A cursor sweeps back and forth over a bar split into elements. Tap the bump while the cursor is over fire or magic to collect it. Collect the same element again and your stack grows. A different element wipes it. With enough of one kind, hold right click to cast."
+        },
+        {
           "title": "Fire spell",
           "bar": {
             "src": "/wiki/hammerbound/assets/hex-bar-fire.png",
             "width": 107,
             "height": 16
           },
-          "stacks": [
-            {
-              "element": "fire",
-              "count": 3
-            }
-          ],
           "capture": "hammer-hex-fire",
-          "text": "Collect 3 fire and hold right click. The sword glows and every bump settles flat."
+          "text": "Collect [[element:fire]]×3 and hold right click. The sword glows and every bump settles flat."
         },
         {
           "title": "Magic spell",
@@ -20369,14 +20368,8 @@
             "width": 107,
             "height": 16
           },
-          "stacks": [
-            {
-              "element": "magic",
-              "count": 3
-            }
-          ],
           "capture": "hammer-hex-magic",
-          "text": "Collect 3 magic and hold right click. Lightning strikes every bump and they straighten at once."
+          "text": "Collect [[element:magic]]×3 and hold right click. Lightning strikes every bump and they straighten at once."
         },
         {
           "title": "Frost shatters",
@@ -20385,34 +20378,80 @@
             "width": 107,
             "height": 16
           },
-          "stacks": [
-            {
-              "element": "frost",
-              "count": 2
-            }
-          ],
           "capture": "hammer-hex-frost",
-          "text": "Collect 2 frost and the sword freezes solid and shatters. You lose that sword, and the run goes on."
+          "text": "Collect [[element:frost]]×2 and the sword freezes solid and shatters. You lose that sword, and the run goes on."
         },
         {
           "title": "Too much of a good thing",
-          "stacks": [
-            {
-              "element": "fire",
-              "count": 5
-            },
-            {
-              "element": "magic",
-              "count": 5
-            }
-          ],
-          "captures": [
-            "hammer-hex-overload-fire",
-            "hammer-hex-overload-magic"
-          ],
-          "text": "5 fire melts the hammer, the sword and the anvil. 5 magic blows the hammer apart. Either way, the run ends."
+          "capture": "hammer-hex-overload-magic",
+          "text": "[[element:fire]]×5 melts the hammer, the sword and the anvil. [[element:magic]]×5 blows the hammer apart. Either way, the run ends."
         }
       ],
+      "elements": {
+        "frost": {
+          "src": "/wiki/hammerbound/assets/game/ui/elements_2.png",
+          "source": "assets/visual/ui/elements_2.png",
+          "width": 41,
+          "height": 26,
+          "sha256": "5420b19b479005b001d7b147a388bd2b306d4ec790335bc8d22b8af71fafda71",
+          "provenance": "game-original",
+          "commit": {
+            "revision": "4c7b405473c77288c951e2e85a767a82bc37ce56",
+            "author": "Lemonsaurus",
+            "message": "feat(hex): repair swords with elemental spells\nRefs #131",
+            "order": 46
+          },
+          "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
+          "frame": {
+            "x": 0,
+            "y": 0,
+            "width": 14,
+            "height": 13
+          }
+        },
+        "fire": {
+          "src": "/wiki/hammerbound/assets/game/ui/elements_2.png",
+          "source": "assets/visual/ui/elements_2.png",
+          "width": 41,
+          "height": 26,
+          "sha256": "5420b19b479005b001d7b147a388bd2b306d4ec790335bc8d22b8af71fafda71",
+          "provenance": "game-original",
+          "commit": {
+            "revision": "4c7b405473c77288c951e2e85a767a82bc37ce56",
+            "author": "Lemonsaurus",
+            "message": "feat(hex): repair swords with elemental spells\nRefs #131",
+            "order": 46
+          },
+          "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
+          "frame": {
+            "x": 14,
+            "y": 0,
+            "width": 14,
+            "height": 13
+          }
+        },
+        "magic": {
+          "src": "/wiki/hammerbound/assets/game/ui/elements_2.png",
+          "source": "assets/visual/ui/elements_2.png",
+          "width": 41,
+          "height": 26,
+          "sha256": "5420b19b479005b001d7b147a388bd2b306d4ec790335bc8d22b8af71fafda71",
+          "provenance": "game-original",
+          "commit": {
+            "revision": "4c7b405473c77288c951e2e85a767a82bc37ce56",
+            "author": "Lemonsaurus",
+            "message": "feat(hex): repair swords with elemental spells\nRefs #131",
+            "order": 46
+          },
+          "reason": "No AI-generation evidence in the file history; native game or asset-pack artwork.",
+          "frame": {
+            "x": 28,
+            "y": 0,
+            "width": 13,
+            "height": 13
+          }
+        }
+      },
       "hammer": {
         "image": {
           "src": "/wiki/hammerbound/assets/hammer-hex.png",
@@ -21423,11 +21462,19 @@
           }
         ]
       },
-      "paragraphs": [
-        "Hit one bump and it sinks while the other rises, so keep switching sides.",
-        "Once the other bump is low enough, the finishing hit clears both."
-      ],
-      "capture": "metal-mithril"
+      "paragraphs": [],
+      "sections": [
+        {
+          "title": "Hammering one side",
+          "capture": "metal-mithril-problem",
+          "text": "Hit one bump and it sinks, but the other one rises. Keep hitting the same side and the other bump just keeps coming back up."
+        },
+        {
+          "title": "Switch sides",
+          "capture": "metal-mithril",
+          "text": "Go back and forth between the two bumps. Once the other bump is low enough, the finishing hit clears both."
+        }
+      ]
     },
     {
       "id": "metals/kingsbane",
@@ -26375,6 +26422,7 @@
     "mechanics/forge/hammers/singularity/void_bar.tscn": "468c8c5fc3865675881518b8d787b26110354f056231fb25d4dbcdd2118ad8d5",
     "ui/hex/element_bar.tscn": "c423dd8973fa403659640b3dd51dbe6c86567955e78de33d1a16b8a4870d0d77",
     "utils/vfx/shaders/StaminaIce.gdshader": "3f539dd0dd51d0947a0c78d6e9d0f9d7417f31b8b1968f0751227e459598c2a1",
+    "assets/visual/ui/elements_2.png": "5420b19b479005b001d7b147a388bd2b306d4ec790335bc8d22b8af71fafda71",
     "ui/upgrade_tree/layout.tscn": "56dac7969ddca40daaf2a512b8fb5b8115bc89322ebd48a3152b57cf6d085f64",
     "mechanics/upgrade_tree/skill_chain.gd": "385f2fa555d1e7177db5f3c2b52a746588be300a665187d88e58c358114c2ba1",
     "assets/visual/skill_tree/chain.png": "36677517b97cb8eae2cdb028988022f29d4d9602319071a5e7c353866276fa59",
